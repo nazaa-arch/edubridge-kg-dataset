@@ -5,28 +5,35 @@ Menghubungkan **kurikulum S1 Sains Data di 12 kampus Indonesia** dengan **lowong
 
 - Kode, notebook, dan model: <https://github.com/nazaa-arch/uas-gsd-edubridge-kg> (repo ini dipasang di sana sebagai submodule `data/`)
 - Pengambilan data: 1 Desember 2026. Dataset adalah *snapshot* satu waktu.
-- **Kontributor data mentah:** Sandi Ardi Prayitno (CSV kurikulum 6 kampus dan berkas lowongan gabungan awal) dan Muhammad Naza Firmansyah (scraping lowongan lanjutan, 6 kampus tambahan, silabus/RPS, pembersihan, kamus skill, graf). Rinciannya ada di bagian **Atribusi kontributor**.
+
+## Tim dan Pembagian Tugas
+
+| Anggota | Peran |
+|---|---|
+| Sandi Ardi Prayitno | Akuisisi data, scraping, `DATA_CARD.md` |
+| Muhammad Naza Firmansyah | Wrangling, kamus skill, ekstraksi, embedding, `HeteroData` |
+| Arif Raharjo | Pemodelan GNN, baseline, evaluasi, kontrafaktual |
+| Mohammad Tyas Subianto | Visualisasi, dokumentasi, GitHub |
 
 ## Isi
 
 ```
 raw/
-  sandi/        # mentah APA ADANYA dari Sandi (tidak diubah): kurikulum_*.csv 6 kampus + lowongan_data_ai_indonesia_gabungan.csv
-  naza/         # mentah milik Naza: jobs/ (Indeed, JobStreet), kurikulum/ (silabus, RPS, API, halaman 6 kampus tambahan) + CATATAN_SUMBER.md
-  final/        # lapisan mentah GABUNGAN yang dibaca pipeline (dibuat scripts/consolidate_raw.py) + MANIFEST.csv (asal tiap berkas)
+  final/        # lapisan data mentah gabungan yang dibaca pipeline (dibuat scripts/consolidate_raw.py) + MANIFEST.csv
+  ...           # arsip sumber mentah per tahap pengumpulan (kurikulum, silabus/RPS, lowongan)
 processed/      # 7 CSV bersih + berkas audit
 graph/          # hetero_graph.pt + graph_stats.json
 ```
 
-Pipeline hanya membaca `raw/final/`; `raw/sandi/` dan `raw/naza/` tidak pernah diubah. `raw/final/MANIFEST.csv` mencatat untuk tiap berkas siapa kontributornya, dari mana asalnya, dan apakah dipakai. PDF dan halaman web mentah (±54 MB) tidak ada di GitHub; lihat bagian **Berkas besar**.
+Pipeline hanya membaca `raw/final/`; berkas mentah sumber tidak diubah. PDF dan halaman web mentah (±54 MB) tidak ada di GitHub; lihat bagian **Berkas besar**.
 
 ### Tujuh tabel bersih (`processed/`)
 
 | Berkas | Baris | Kolom utama |
 |---|---|---|
 | `nodes_university.csv` | 12 | `univ_id`, `univ_name`, `prodi_name`, `curriculum_year`, `univ_short` |
-| `nodes_course.csv` | 533 | `course_id`, `univ_id`, `course_code`, `course_name`, `name_en`, `semester`, `sks`, `category`, `description_text`, `description_source`, `data_contributor` |
-| `nodes_job.csv` | 294 | `job_id`, `job_title`, `role_cluster`, `company`, `location`, `seniority_level`, `source_portal`, `scraped_date`, `seniority_source`, `job_url`, `data_contributor`, `description_text` |
+| `nodes_course.csv` | 533 | `course_id`, `univ_id`, `course_code`, `course_name`, `name_en`, `semester`, `sks`, `category`, `description_text`, `description_source` |
+| `nodes_job.csv` | 294 | `job_id`, `job_title`, `role_cluster`, `company`, `location`, `seniority_level`, `source_portal`, `scraped_date`, `seniority_source`, `job_url`, `description_text` |
 | `nodes_skill.csv` | 115 | `skill_id`, `skill_name`, `skill_category`, `skill_kind` |
 | `edges_course_skill.csv` | 674 | `course_id`, `skill_id`, `relation_type` (`teaches_skill`), `confidence_weight`, `match_source` |
 | `edges_job_skill.csv` | 3.101 | `job_id`, `skill_id`, `relation_type` (`requires_skill`), `is_mandatory`, `mention_count` |
@@ -37,27 +44,8 @@ Relasi `memiliki_mk` diturunkan dari `univ_id` di `nodes_course.csv`; `co_occurs
 
 ### Graf (`graph/hetero_graph.pt`)
 
-PyG `HeteroData`: 12 Program_Studi (fitur = embedding ID yang dilatih), 533 Mata_Kuliah (388-d), 294 Job_Role (394-d), 115 Skill (390-d); 9 tipe relasi (5 relasi + 4 `rev_*`).
+PyG `HeteroData`: 12 Program_Studi (fitur = embedding ID yang dilatih), 533 Mata_Kuliah (388-d), 294 Job_Role (393-d), 115 Skill (390-d); 9 tipe relasi (5 relasi + 4 `rev_*`).
 Teks di-embed dengan `paraphrase-multilingual-MiniLM-L12-v2`. Dibuat dengan PyG 2.8.1 / torch 2.14. Statistik validasi ada di `graph_stats.json`.
-
-## Atribusi kontributor
-
-Kolom `data_contributor` pada `nodes_course.csv` dan `nodes_job.csv` menandai asal tiap baris: `sandi`, `naza`, atau `sandi+naza` (ditemukan di keduanya).
-
-**Sandi Ardi Prayitno** (akuisisi data): CSV kurikulum UNESA, ITS, UNAIR, IPB, UPN Jatim, dan ITERA, serta berkas lowongan gabungan awal (398 baris; Indeed, LinkedIn, Glassdoor).
-**Muhammad Naza Firmansyah** (data tambahan dan wrangling): scraping lowongan lanjutan (1.472 baris mentah dari Indeed dan JobStreet), 6 kampus tambahan (UNS, UT, UIN Salatiga, Brawijaya, Telkom Surabaya, Telkom Bandung), silabus ITS, RPS UPN Jatim, API ITERA, deskripsi UNS; pembersihan, kamus 115 skill, ekstraksi, dan graf.
-
-| Data final | Jumlah | `sandi` | `sandi+naza` | `naza` |
-|---|---|---|---|---|
-| Mata kuliah (`nodes_course`) | 533 | 236 (UNESA, ITS, UNAIR, IPB, UPN) | 46 (ITERA) | 251 (6 kampus tambahan) |
-| Lowongan (`nodes_job`) | 294 | 0 | 53 (juga ada di berkas Sandi) | 241 |
-| Baris lowongan mentah | 1.870 | 398 | – | 1.472 |
-
-Catatan penting agar atribusi jujur:
-- Daftar MK lima kampus (UNESA, ITS, UNAIR, IPB, UPN) berasal dari CSV Sandi. Deskripsi MK untuk ITS (silabus), UPN (RPS), dan ITERA (CPMK) ditambahkan Naza (`description_source`).
-- ITERA: CSV Sandi (header rusak, delimiter titik koma) disimpan di `raw/sandi/` tetapi tidak dipakai; datanya diambil dari API publik ITERA oleh Naza, jadi barisnya diberi `sandi+naza`.
-- Dari 294 lowongan final, tidak ada yang hanya berasal dari berkas Sandi: banyak barisnya berdeskripsi kosong (LinkedIn, Glassdoor) sehingga tersaring, dan lowongan Indeed yang sama juga muncul lebih lengkap pada scraping lanjutan. 53 lowongan yang juga ada di berkas Sandi (cocok via URL atau judul+perusahaan) ditandai `sandi+naza`. Ini tidak mengurangi nilai berkas Sandi sebagai titik awal pengumpulan.
-- Tahap pembersihan, ekstraksi skill, dan graf (`processed/`, `graph/`) adalah hasil olahan gabungan.
 
 ## Sumber dan proses
 
@@ -84,7 +72,7 @@ Beberapa halaman dilindungi pemeriksaan anti-bot (Cloudflare) atau memblokir skr
 
 Sumber: Indeed (python-jobspy), JobStreet Indonesia (Playwright), ditambah berkas gabungan awal tim (Indeed, LinkedIn, Glassdoor). LinkedIn dan Glassdoor praktis tidak memberi deskripsi lengkap. Paginasi JobStreet dibatasi 2 halaman per pencarian karena pemeriksaan anti-bot mulai halaman 3.
 
-Penyaringan: 912 judul tidak relevan, 495 duplikat (judul + perusahaan + kota), 139 deskripsi < 300 karakter, 30 di luar Indonesia → **294** lolos. Klaster peran diturunkan dari judul (DS 31, DA 117, DE 39, MLE 15, AIE 75, BI 17); `seniority_level` diturunkan dari judul/deskripsi atau default "Mid" (lihat `seniority_source`).
+Penyaringan: 912 judul tidak relevan, 495 duplikat (judul + perusahaan + kota), 139 deskripsi < 300 karakter, 30 di luar Indonesia → **294** lolos. Klaster peran diturunkan dari judul, lima klaster sesuai proposal (DS 31, DA 117, DE 39, MLE 90 termasuk AI Engineer, BI 17); `seniority_level` diturunkan dari judul/deskripsi atau default "Mid" (lihat `seniority_source`).
 
 ### Pembersihan kurikulum
 
@@ -108,4 +96,4 @@ Data berasal dari halaman publik kampus dan portal lowongan, dikumpulkan untuk *
 
 ## Berkas besar
 
-PDF dan halaman web kurikulum mentah milik Naza (dokumen UPN Jatim, RPS, katalog UT, silabus ITS, dan lainnya, ±54 MB) tidak disimpan di GitHub. Berkasnya dikumpulkan dalam satu zip di Google Drive tim, **di folder terpisah dari data Sandi**: **(tautan ditambahkan setelah folder dibuat)**.
+PDF dan halaman web kurikulum mentah (dokumen UPN Jatim, RPS, katalog UT, silabus ITS, dan lainnya, ±54 MB) tidak disimpan di GitHub. Berkasnya diarsipkan bersama di Google Drive tim: **(tautan ditambahkan setelah folder dibuat)**.

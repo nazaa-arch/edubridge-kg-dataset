@@ -21,7 +21,7 @@ Hasil pengecekan ulang ke situs resmi tiap kampus untuk data yang kosong di CSV 
 | UNESA | Belum terkonfirmasi | Koneksi diputus server (juga untuk halaman RPS per MK) |
 | UNNES, UNM, Brawijaya, Andalas, Jember, Siliwangi, Tadulako, UPN Jakarta, Telkom (3 kampus), Nusa Mandiri, UIN lain | Tidak ditemukan lewat pencarian web | Bukan bukti tidak ada; perlu dicek langsung di situs masing-masing. UNNES menamai prodi "Statistika dan Sains Data" (hanya profil di halaman yang terindeks) |
 
-## Berkas dari Anda (1 Des 2026)
+## Pengumpulan manual gelombang 1 (1 Des 2026)
 
 | Kampus | Hasil |
 |---|---|
