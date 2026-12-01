@@ -1,0 +1,66 @@
+Program Studi Sarjana
+  Fakultas Pertanian
+  Sekolah Kedokteran Hewan dan Biomedis
+  Fakultas Perikanan dan Ilmu Kelautan
+  Fakultas Peternakan
+  Fakultas Kehutanan dan Lingkungan
+  Fakultas Teknik dan Teknologi
+  Fakultas Matematika dan Ilmu Pengetahuan Alam
+  Fakultas Ekonomi dan Manajemen
+  Fakultas Ilmu Sosial dan Ekologi Manusia
+  Sekolah Bisnis
+  Fakultas Kedokteran dan Gizi
+  Sekolah Sains Data, Matematika dan Informatika
+Ilmu Komputer
+Matematika
+Aktuaria
+Statistika Dan Sains Data
+Kecerdasan Buatan
+Profil Umum
+Visi & Misi
+Mata Kuliah
+Capaian Pembelajaran
+Mandat
+Show 
+10
+25
+50
+100
+All
+ entries per page
+Search:
+No	Mata Kuliah	SKS	Prasyarat	Semester	Kategori Mata Kuliah
+Kode	Nama
+1	IPB2101	Agama Kristen	3(2-1)	-	1	PPKU/Common Core Courses
+2	IPB2102	Agama Katolik	3(2-1)	-	1	PPKU/Common Core Courses
+3	IPB2103	Agama Hindu	3(2-1)	-	1	PPKU/Common Core Courses
+4	IPB2104	Agama Buddha	3(2-1)	-	1	PPKU/Common Core Courses
+5	IPB210A	Agama Islam	3(2-1)	-	1	PPKU/Common Core Courses
+6	IPB210B	Agama Khonghucu	3(2-1)	-	1	PPKU/Common Core Courses
+7	IPB210C	Pertanian Inovatif	2(2-0)	-	1	PPKU/Common Core Courses
+8	IPB210D	Pendidikan Pancasila	2(1-1)	-	1	PPKU/Common Core Courses
+9	IPB210E	Pendidikan Kewarganegaraan	2(1-1)	-	1	PPKU/Common Core Courses
+10	IPB210H	Kepercayaan	3(2-1)	-	1	PPKU/Common Core Courses
+11	KIM2100	Kimia Umum	2(2-0)	-	1	PPKU/Common Core Courses
+12	MAT2111	Matematika dan Berpikir Logis	3(2-1)	-	1	PPKU/Common Core Courses
+13	STA2111	Statistika dan Analisis Data	3(3-0)	-	1	PPKU/Common Core Courses
+14	BIO2101	Biologi Umum	2(2-0)	-	2	PPKU/Common Core Courses
+15	EKO2101	Ekonomi Dasar	3(2-1)	-	2	PPKU/Common Core Courses
+16	FIS2105	Fisika Umum	2(2-0)	-	2	PPKU/Common Core Courses
+17	IPB2106	Bahasa Indonesia	2(1-1)	-	2	PPKU/Common Core Courses
+18	IPB210F	Bahasa Inggris	2(1-1)	-	2	PPKU/Common Core Courses
+19	KOM2101	Algoritme dan Dasar Pemrograman	3(2-1)	-	2	PPKU/Common Core Courses
+20	KOM2102	Berpikir Komputasional	2(2-0)	-	2	PPKU/Common Core Courses
+21	KPM2131	Sosiologi	2(2-0)	-	2	PPKU/Common Core Courses
+22	MAT2112	Kalkulus I	3(2-1)	-	2	PPKU/Common Core Courses
+23	KOM2206	Basis data	3(2-1)	-	3	Academic Core Courses
+24	MAT2216	Kalkulus IIA	3(2-1)	-	3	Foundational Literacies
+25	STA2201	Aljabar Matriks	3(2-1)	-	3	Foundational Literacies
+Showing 1 to 25 of 59 entries
+Pertama
+Sebelum
+1
+2
+3
+Selanjutnya
+Terakhir

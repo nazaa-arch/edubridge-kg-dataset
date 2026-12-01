@@ -1,0 +1,51 @@
+tabel,nama,prasyarat,sks,teori,prak
+SMT 1,Pendidikan Agama,,2,2,0
+SMT 1,Dasar Pemrograman,,4,3,1
+SMT 1,Matematika Dasar,,3,3,0
+SMT 1,Organisasi dan Arsitektur Komputer,,3,2,1
+SMT 1,Bahasa Inggris I,,2,2,0
+SMT 1,Statistika Sains Data,,3,2,1
+SMT 1,Bahasa Indonesia,,2,2,0
+SMT 2,Matematika Lanjut,Matematika Dasar,3,3,0
+SMT 2,Perancangan dan Implementasi Basis Data,Dasar Pemrograman,3,2,1
+SMT 2,Aljabar Linier untuk Sains Data,Statistika Sains Data,3,3,0
+SMT 2,Struktur Data dan Algoritma,Dasar Pemrograman ; Organisasi dan Arsitektur Komputer,3,2,1
+SMT 2,Metode Visualisasi Data,Statistika Sains Data,3,2,1
+SMT 2,Pendidikan Kewarganegaraan,,2,2,0
+SMT 2,Sistem Operasi,,2,2,0
+SMT 3,Matematika Diskrit dan Teori Graph,Matematika Lanjut,3,3,0
+SMT 3,Kecerdasan Buatan,,3,3,0
+SMT 3,Sistem Manajemen Basis Data,Perancangan dan Implementasi Basis Data,3,2,1
+SMT 3,Jaringan Komputer,Struktur Data dan Algoritma; Sistem Operasi,3,2,1
+SMT 3,Pancasila,,2,2,0
+SMT 3,Pemodelan dan Simulasi,Metode Visualisasi Data,3,2,1
+SMT 3,Desain dan Analisis Algoritma,Struktur Data dan Algoritma,3,3,0
+SMT 4,Infrastruktur dan Platform Big Data,,3,2,1
+SMT 4,Data Mining,Metode Visualisasi Data; Kecerdasan Buatan,3,2,1
+SMT 4,Manajemen data & Infrastruktur Data Enterprise,Sistem Manajemen Basis Data,3,3,0
+SMT 4,Komputer Terdistribusi,Jaringan Komputer,3,2,1
+SMT 4,Rekayasa Sistem Informasi,Sistem Manajemen Basis Data,3,3,0
+SMT 4,Keamanan Data dan Aplikasinya,Jaringan Komputer,3,3,0
+SMT 4,Etika Profesi Sains Data,,2,2,0
+SMT 5,Knowledge Based and Reasoning,Kecerdasan buatan,3,3,0
+SMT 5,Teknologi Cloud untuk Big Data dan Data Analitik,Infrastruktur dan Platform Big Data,3,2,1
+SMT 5,Machine Learning,Kecerdasan Buatan,3,3,0
+SMT 5,Rekayasa dan Organisasi Sistem Big Data,Infrastruktur dan Platform Big Data,3,3,0
+SMT 5,Desain Aplikasi Big Data,Infrastruktur dan Platform Big Data,3,3,0
+SMT 5,Pilihan Minat 1,Metode Visualisasi Data,3,3,0
+SMT 5,Pilihan Minat 2,,3,3,0
+SMT 6,Metode Penelitian,,3,3,0
+SMT 6,Natural Language Processing,,3,3,0
+SMT 6,Manajemen Proyek,Rekayasa Sistem Informasi; Rekayasa dan Organisasi Sistem Big Data,3,3,0
+SMT 6,KMM,Struktur Data dan Algoritma; Sistem Operasi,3,0,3
+SMT 6,Capstone Project,,3,0,3
+SMT 6,Pilihan Minat 3,,3,3,0
+SMT 6,Pilihan Minat 4,,3,3,0
+SMT 7,KKN,,2,0,2
+SMT 7,kewirausahaan,,2,2,0
+SMT 7,Pilihan Bebas 1,,3,3,0
+SMT 7,Pilihan Bebas 2,,3,3,1
+SMT 7,Pilihan Bebas 3,,3,3,0
+SMT 7,Pilihan Bebas 4,,3,3,0
+SMT 7,Pilihan Bebas 5,,2,2,0
+SMT 8,Skripsi/KM,,6,6,0

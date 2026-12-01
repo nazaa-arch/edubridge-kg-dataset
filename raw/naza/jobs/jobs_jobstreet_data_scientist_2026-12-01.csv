@@ -1,0 +1,3289 @@
+id,site,job_url,title,company,location,date_posted,search_keyword,description,scraped_at
+js-95918022,jobstreet,https://id.jobstreet.com/id/job/95918022,Data Scientist,PT PEFINDO Biro Kredit,"Jakarta Selatan, Jakarta Raya, Indonesia",15 hari yang lalu,Data Scientist,"Key Responsibilities
+
+Deliver advanced data analysis, statistical modeling, and machine learning solutions to support credit analytics, risk assessment, credit scoring, and portfolio performance monitoring.
+
+Design, develop, validate, and continuously improve predictive models related to credit behavior, default risk, fraud indicators, and data quality metrics.
+
+Perform data exploration, experimentation, feature engineering, and model optimization using Python/R and SQL on large-scale, structured, and sensitive credit datasets.
+
+Take full ownership of the analytical model lifecycle, including development, deployment, performance monitoring, stability tracking, recalibration, and documentation.
+
+Ensure high standards of data quality, consistency, confidentiality, and integrity across all analytical processes.
+
+Translate complex analytical results into clear, actionable insights through reports, dashboards, and visualizations using BI tools such as Power BI or Tableau.
+
+Act as a strategic data partner to Risk, Product, Business, and Technology teams, supporting credit product development, risk policy formulation, and enterprise analytics initiatives.
+
+Provide technical guidance and mentorship to junior data scientists and analysts.
+
+Apply and promote best practices in data governance, data privacy, model governance, and regulatory compliance in alignment with financial services regulations.
+
+Contribute to the continuous enhancement of data science standards, methodologies, and analytics frameworks within the organization.
+
+Qualifications
+
+Bachelor’s or Master’s degree in Statistics, Mathematics, Computer Science, Data Science, Economics, Engineering, or a related quantitative field.
+
+Minimum 3 years of relevant experience in data science, advanced analytics, or statistical modeling, with demonstrated senior-level responsibilities.
+
+Strong hands-on expertise in Python and/or R, SQL, and experience working with large-scale structured datasets.
+
+Solid understanding of credit risk concepts, including credit scoring, consumer credit behavior, portfolio analytics, or alternative data, preferably within financial services, banking, fintech, or credit bureau environments.
+
+Proven experience in developing, deploying, and monitoring analytical models in production environments.
+
+Experience with model governance, documentation, and regulatory or audit review processes in a regulated environment.
+
+Strong ability to communicate complex analytical insights clearly and effectively to both technical and non-technical stakeholders.
+
+Ability to work independently, take ownership of analytical outcomes, and provide sound judgment in data-driven decision-making.",2026-12-01T17:02:20
+js-95583314,jobstreet,https://id.jobstreet.com/id/job/95583314,Data Scientist,PT. Berca Hardayaperkasa,"Jakarta Pusat, Jakarta Raya, Indonesia",7 hari yang lalu,Data Scientist,"Job Description:
+
+Integrating Machine Learning (ML) with a focus on real-world data experience adds a significant layer of technical depth to this role.
+
+You will work closely with Team in identifying potential data science solutions.
+
+Consolidate, verifying, analyzing, from operational data, transaction data, marketing data, and external data to develop hypotheses and building potential quick win use case or business improvement recommendation
+
+Hand in hand with data engineering and BI team identifying potential available data, for developing the business DataMart, build the models, train the model, validate, test it and fine tuning on real world use case
+
+In charge and comfortable in model presentation, articulating, communicating in concise, effective and clear communication during the model development towards line of business, risk team, and technical team.
+
+Collaborate with business and tech teams to define data-driven strategies.
+
+Interpret data insights and present findings to non-technical stakeholders.
+
+Training and Certification related to Data Science or Data Analytic.
+
+Recommend platforms, frameworks, and technologies for data science.
+
+Provide input on data strategy and product development decisions.
+
+
+
+
+Qualification:
+
+Bachelor's in Technical Information / Information System / Industry Engineering or any major with minimum GPA 3.00 (on a scale of 4.00).
+
+Minimum +3 years experience in the same field.
+
+Willingness to be deployed/stationed at Client Sites located NTB, Sumbawa for the duration of project assignments.
+
+Have strong knowledge of Java and Python, with hands-on experience applying Machine Learning frameworks and libraries such as TensorFlow, Keras, Spark MLlib, Scikit-learn, and Pandas. Experience with Snowflake is a plus.
+
+Basic to Intermediate knowledge in some of data science methodologies either classic or black box including but not limited to classical regression, neural network, association rules, sequence analysis, classification, cluster analysis, gradient boost, text mining, etc.
+
+Solid analytical and problem-solving skills to interpret, derive and create data-driven insights
+
+Actively contribute in all aspects of ML model development: data wrangling, feature engineering, model selection / architecture, training, offline evaluation, plans A/B experimentation & roll out (production)
+
+Passionate and/or practicing in data technologies (Big Data / ETL / Visualization / AI / ML / Deep Learning, etc) and care with details, numbers, and data quality.",2026-12-01T17:02:20
+js-96122133,jobstreet,https://id.jobstreet.com/id/job/96122133,Data Analyst,PT. Bangkit Lakuliner Indonesia,"Jakarta Selatan, Jakarta Raya, Indonesia",5 hari yang lalu,Data Scientist,"SE’INDONESIA is a local fast-food brand that has popularized the smoked meat dish from East Nusa Tenggara (sei) at affordable prices. Recognized as one of the fastest-growing F&B pioneers, the brand has become a source of national pride after being included in Forbes Asia’s 100 to Watch 2025 list. We are looking for a Talent Acquisition candidate to join the Se'Indonesia team with the following details.
+
+Key Responsibilities
+
+Analyze business performance across sales, operations, inventory, products, and profitability.
+
+Develop and maintain dashboards, reports, and performance monitoring tools.
+
+Identify business trends, anomalies, and opportunities for operational improvement.
+
+Conduct root-cause analysis to understand performance gaps and recommend solutions.
+
+Monitor and evaluate key performance indicators (KPIs) across business functions.
+
+Collaborate with cross-functional teams to understand business challenges and translate them into analytical insights.
+
+Ensure data accuracy, consistency, and reliability through regular validation.
+
+Automate recurring reports and improve analytical workflows.
+
+Present analytical findings and actionable recommendations to management.
+
+Support business planning, forecasting, and strategic initiatives through data-driven analysis.
+
+
+
+
+Requirements
+
+Bachelor’s degree in Statistics, Mathematics, Computer Science, Information Systems, Economics, or a related field.
+
+Minimum 4 years of experience in Data Analytics, Business Intelligence, or a similar role.
+
+Strong proficiency in SQL and Microsoft Excel.
+
+Experience with BI and visualization tools such as Power BI, Tableau, or Metabase.
+
+Knowledge of Python for data processing and analysis is an advantage.
+
+Strong analytical thinking, problem-solving skills, and attention to detail.
+
+Good understanding of business metrics, performance analysis, and financial fundamentals.
+
+Ability to translate complex data into clear, actionable business insights.
+
+Strong communication and presentation skills.
+
+Comfortable working independently and collaborating with cross-functional teams.
+
+Experience in F&B, retail, FMCG, or multi-outlet businesses is highly preferred.",2026-12-01T17:02:20
+js-96089213,jobstreet,https://id.jobstreet.com/id/job/96089213,Data Scientist,PT. Prima Vista Solusi,"Kebayoran Lama, Jakarta Raya, Indonesia",7 hari yang lalu,Data Scientist,"Job Description
+
+Responsible for conducting data research and analyst
+Mining data from primary and secondary sources, then reorganizing data in a format that can be easily read by either human or machine
+Analyze data to drive optimization and improvement of product development, marketing techniques and business strategies
+Ensure and assess the effectiveness and accuracy of data sources and data gathering techniques
+Develop custom data models, process and tools to monitor and analyze model performance and data accuracy
+Coordinate with different functional teams to implement models and monitor outcomes
+Minimum Qualifications
+
+Bachelor’s Degree in Mathematics/Statistic/Computer Science/another quantitative field from reputable university with GPA > 3.00
+Minimum 1-2 years of experience in data scientist/data analyst/related field
+Experience working with and creating data architectures
+Knowledge of advanced statistical techniques and concepts (regression, properties of distributions, statistical test and proper usage, etc.)
+Strong problem-solving skills and analytical thinking
+A drive to learn and master new technologies and techniques
+Adaptable with dynamic work environment",2026-12-01T17:02:20
+js-95734336,jobstreet,https://id.jobstreet.com/id/job/95734336,Machine Learning Engineer,PT Nusantara Compnet Integrator,"Jakarta Barat, Jakarta Raya, Indonesia","25 hari yang lalu
+•
+Segera ditutup",Data Scientist,"Job Description :
+
+⁠Design, develop, and deploy machine learning models from initial research to production.
+
+Own the end-to-end ML pipeline, including data processing, model development, testing, deployment, and continuous optimization.
+
+Work with libraries such as TensorFlow, PyTorch, and Scikit-learn to develop, train, and test models.
+
+Work closely with team of Machine Learning Engineer, Data Scientist and Software Engineer to build powerful and scalable AI based Software.
+
+
+
+
+Qualifications :
+
+⁠Bachelor's Degree (S1) in Informatics, Computer Science, Physics, Mathematics or equivalent
+
+Having good communication in English
+
+⁠Ability to work independently as well as collaboratively within a team.
+
+⁠Having minimum of 2 years experience as Machine Learning Engineer
+
+Hands-on experience in Python with frameworks such as TensorFlow, PyTorch, and Scikit-learn.
+
+Familiarity with data preparation, regression, clustering, classification, and hyperparameter tuning.
+
+Experience deploying Generative AI models with understanding of Retrieval-Augmented Generation (RAG), AI Agents, and expertise in prompt engineering techniques
+
+Familiarity with cloud platforms is a plus
+
+Comfortable with scripting, configuring, and using Linux utilities
+
+Experienced in configuring and deploying virtual machines and containers (Docker, etc)
+
+Proficient in using Git or similar tools for source code management.",2026-12-01T17:02:20
+js-96227341,jobstreet,https://id.jobstreet.com/id/job/96227341,STAFF DATA ANALYST,"PT Surya Timur Sakti Jatim [Distributor Motor Yamaha : Jatim,Kalimantan,NTB,NTT]","Surabaya, Jawa Timur, Indonesia",43 menit yang lalu,Data Scientist,"PT Surya Timur Sakti Jatim, salah satu distributor motor Yamaha terbesar di Indonesia, sedang mencari seorang Staff Data Analyst yang handal untuk bergabung dengan tim kami di Surabaya, Jawa Timur. Dalam peran ini, Anda akan berperan penting dalam menganalisis data pemasaran untuk membantu peningkatan strategi pemasaran dan penjualan kami.
+
+Tanggung Jawab
+
+Mengolah dan menganalisis data aktivitas promosi dari dealer maupun area.
+
+Menganalisis efektivitas kegiatan event, campaign, dan aktivitas promosi.
+
+Melakukan monitoring budget dan realisasi biaya promosi.
+
+Menyusun dashboard dan laporan performa promosi secara berkala.
+
+Memberikan insight serta rekomendasi berbasis data untuk pengembangan strategi promosi.
+
+Persyaratan
+
+Pendidikan minimal S1 Statistik, Matematika, Sistem Informasi, Manajemen, atau bidang terkait.
+
+Menguasai Microsoft Excel (Advanced), Pivot Table, dan pengolahan data.
+
+Memahami Data Analysis, Data Visualization, serta pembuatan dashboard.
+
+Memiliki kemampuan analitis, logika berpikir, dan ketelitian yang baik.
+
+Menguasai Power BI menjadi nilai tambah.
+
+Mampu menyajikan data dalam bentuk laporan dan presentasi yang informatif.",2026-12-01T17:02:20
+js-96203144,jobstreet,https://id.jobstreet.com/id/job/96203144,Data Analyst (Bali),JAPFA FOOD INDONESIA,"Bali, Indonesia",1 hari yang lalu,Data Scientist,"Kualifikasi:
+
+Pendidikan minimal S1 Statistik, Matematika, Teknik Industri, Sistem Informasi, Informatika, atau jurusan terkait.
+
+Pengalaman minimal 3–5 tahun di bidang Data Analytics
+
+Menguasai SQL, Microsoft Excel (Advanced), Power BI, Tableau, atau tools visualisasi data lainnya.
+
+Pengalaman di industri FMCG, Manufacturing atau Supply Chain menjadi nilai tambah
+
+Mengawasi proses pengumpulan, validasi, dan pengolahan data dari berbagai sumber untuk memastikan akurasi dan konsistensi data.
+
+Mengembangkan dan memonitor dashboard, report, serta key metrics yang digunakan oleh manajemen.
+
+Melakukan analisis tren, performa bisnis, serta identifikasi peluang dan risiko berdasarkan data.
+
+Menyusun rekomendasi strategis yang dapat mendukung peningkatan produktivitas, efisiensi operasional, dan profitabilitas perusahaan.
+
+
+
+
+Tanggung Jawab:
+
+Menganalisis data produksi, inventory, sales, dan supply chain untuk mendukung efisiensi operasional.
+
+Menyediakan laporan performa pabrik, yield produksi, waste, dan OEE (Overall Equipment Effectiveness).
+
+Menganalisis demand dan sales trend untuk mendukung perencanaan PPIC dan forecasting.
+
+Mengembangkan query database menggunakan SQL untuk kebutuhan ekstraksi dan analisis data.
+
+Mendokumentasikan proses analisis, metodologi, dan sumber data yang digunakan untuk memastikan transparansi dan kemudahan audit.",2026-12-01T17:02:20
+js-96173917,jobstreet,https://id.jobstreet.com/id/job/96173917,Data Analyst,PT Amber Solusi Internasional,"Jakarta Raya, Indonesia",3 hari yang lalu,Data Scientist,"About the Role:
+
+We are looking for a Data Analyst who will be responsible for fulfilling business data requests, developing and maintaining analytical reports, and supporting report migration activities. 
+
+
+What You Will Do:
+
+Gather and analyze business requirements related to data requests and reporting needs.
+
+Extract, transform, and process data from approved data sources.
+
+Develop, maintain, and enhance analytical reports based on business requirements.
+
+Support report migration activities, ensuring data accuracy and consistency across reporting platforms.
+
+Perform data validation and reconciliation to ensure the accuracy and reliability of reports.
+
+Coordinate with business stakeholders and technical teams to clarify data requirements and resolve data-related issues.
+
+Maintain proper data documentation, reporting specifications, and supporting materials.
+
+
+We Are Expecting Someone Who familiar with the following:
+
+Using SQL for data extraction and transformation.
+
+Using analytical programming tools such as Python, including pandas and NumPy, and SQL based analytics will be preferred.
+
+Using business intelligence (BI) tools such as Microsoft Power BI, including DAX and Power Query will be preferred.
+
+Using Pyspark, Related to Azure Environment Data Pipeline will be preferred. 
+
+Performing deep dive data analysis and data profiling.
+
+Translating raw data into actionable insights and reports
+
+Performing data cleaning and transformation; and developing and applying ETL solutions using enterprise data integration tools
+
+Able to communicate and collaborate effectively with business stakeholders and technical teams.
+
+Contract Duration: 6 Months
+Working Arrangement: Hybrid
+Location: South Jakarta",2026-12-01T17:02:20
+js-95910979,jobstreet,https://id.jobstreet.com/id/job/95910979,Data Analyst,PT Kinarya Alihdaya Mandiri,"Jakarta Selatan, Jakarta Raya, Indonesia",15 hari yang lalu,Data Scientist,"Requirement :
+
+Pendidikan Minimal S1 Teknik Informatika/Sistem Informasi/Teknik Telekomunikasi/Manajemen Informatika/Statistika/Matematika
+
+Memahami pemrograman Python, Shell Script dan SQL, Query Database dan Scipting Unix, Linux
+
+Paham Terkait Pandas
+
+Memiliki Pengalaman kerja minimal 1 Tahun dibidang Data Analyst, Data Scienties
+
+Lebih disukai Memahami Aplikasi Pentaho / Tableau dan HADOOP, Power BI
+
+Paham terkait automations (SSH)
+
+Dapat bekerja dalam team, Komunikatif
+
+Dapat menangani tugas secara bersamaan (multitasking) dan Fast learner
+
+Menguasai MS Office dengan baik
+
+Bersedia berkerja overtime
+
+
+
+
+Responsibilities :
+
+Membuat reporting daily, weekly & monthly
+
+Mengerjakan hal yang berhungan dengan Database
+
+Pengolahan data menggunakan SQL, Data Entry (Excel)
+
+Bertanggungjawab dalam menggabunkan database
+
+Pengolahan Bigdata, membuat dashboard
+
+Melakukan analisa laporan & Membuat Script Query",2026-12-01T17:02:20
+js-96171931,jobstreet,https://id.jobstreet.com/id/job/96171931,Forward Deployed Engineer (AI & Automation),PT Bumi Konawe Minerina,"Setiabudi, Jakarta Raya, Indonesia",4 hari yang lalu,Data Scientist,"About the role
+
+As a Forward Deployed Engineer (AI & Automation), you will identify business and operational challenges across Aquila Nickel Group and develop practical solutions using AI, software engineering, and automation. Working closely with technical and non-technical departments, you will apply technology to solve real business problems, reduce manual workloads, and improve productivity and operational efficiency.
+
+Key responsibilities
+
+Work with different departments to understand business processes, identify challenges, and find opportunities for automation and improvement.
+
+Develop and implement AI-powered applications, AI agents, chatbots, and automated workflows to improve business operations.
+
+Integrate AI solutions with existing systems, including ERP platforms, databases, APIs, and internal applications.
+
+Develop software tools and automation solutions to reduce manual tasks, improve data processing, and support business decision-making.
+
+Manage solution implementation, including testing, deployment, troubleshooting, and continuous improvement.
+
+Provide technical documentation, user guidance, and training to support successful adoption.
+
+Research and recommend new AI technologies and automation opportunities that can benefit the organisation.
+
+What we're looking for
+
+Bachelor’s degree in Computer Science, Information Technology, Software Engineering, Data Science, Artificial Intelligence, or a related field.
+
+Minimum 2–3 years of experience in software engineering, AI development, system integration, business process automation, or a related technology field.
+
+Strong programming skills, particularly in Python.
+
+Familiarity with Large Language Models, Generative AI, AI agents, APIs, and modern AI development frameworks.
+
+Experience developing and deploying AI-powered applications, chatbots, workflow automation, and integrations with existing business systems.
+
+Strong ability to understand business operations, identify process bottlenecks, translate business requirements into technical solutions, and deliver practical improvements.
+
+Familiarity with database management, API integration, ERP systems, workflow automation, and business intelligence tools.
+
+Ability to develop AI solutions for operational monitoring, reporting, predictive maintenance, data processing, forecasting, and process optimisation.
+
+Experience applying technology or AI to industrial operations, particularly mining, manufacturing, marine transportation, or supply chain management, is an advantage.
+
+Strong communication, analytical, problem-solving, and collaboration skills, with the ability to work independently, collaborate with non-technical teams, conduct user training, and support digital transformation initiatives.",2026-12-01T17:02:20
+js-95721038,jobstreet,https://id.jobstreet.com/id/job/95721038,Data Analyst,PT Rexvin Putra Mandiri,"Batam Kota, Kepulauan Riau, Indonesia","26 hari yang lalu
+•
+Segera ditutup",Data Scientist,"Kami mencari Data Analyst yang mampu mengolah data menjadi insight strategis untuk mendukung keputusan bisnis dan pemasaran perusahaan.
+
+Tanggung Jawab:
+
+Mengumpulkan, mengolah, dan menganalisis data market, kompetitor, serta performa marketing.
+
+Membuat dashboard dan laporan analisis menggunakan tools seperti Power BI, Tableau, atau Looker Studio.
+
+Memberikan insight berbasis data untuk mendukung strategi bisnis.
+
+Kualifikasi:
+
+Minimal S1 Statistika, Sistem Informasi, Matematika, Bisnis, atau jurusan terkait.
+
+Pengalaman minimal 2 tahun sebagai Data Analyst / Business Analyst / Marketing Research.
+
+Menguasai Excel, SQL, data visualization, dan memiliki kemampuan analisis yang baik.
+
+Teliti, detail, dan mampu bekerja dengan data dalam jumlah besar.",2026-12-01T17:02:20
+js-96114765,jobstreet,https://id.jobstreet.com/id/job/96114765,Data Analyst,Indofood Group,"Kebayoran Lama, Jakarta Raya, Indonesia",6 hari yang lalu,Data Scientist,"Persyaratan Pekerjaan
+
+Menguasai Microsoft Excel atau Google Sheets tingkat lanjut (seperti Pivot Table, VLOOKUP/XLOOKUP, dan rumus logika) untuk pembersihan serta analisis data cepat. 
+Mampu menulis query SQL (seperti PostgreSQL, MySQL, atau BigQuery) untuk menarik, menggabungkan (join), dan memfilter data.
+Terampil menggunakan perangkat Business Intelligence seperti Tableau, Microsoft Power BI, atau Looker Studio untuk membuat dashboard.
+Memahami tentang Python atau R suntuk analisis statistik lebih dalam menjadi nilai tambah.
+Memiliki skill komunikasi yang baik dan berpikir kreatif.  
+Diutamakan memiliki pengalaman sebagai Data Analyst
+Deskripsi Pekerjaan
+
+Coordinate with area (Distributor/Sales) & IT HO to prepare data for MARS system implementation
+Setting & controll : product, pricing and promo especially for local distributor
+Maintain data and handling troubleshoot (Coordinate with IT HO)
+Develop an integrated system concept for faster & smarter working process",2026-12-01T17:02:20
+js-96200876,jobstreet,https://id.jobstreet.com/id/job/96200876,Data Collectors - Robotics AI,RoboMetrics AI,"Yogyakarta, DI Yogyakarta, Indonesia",1 hari yang lalu,Data Scientist,"Deskripsi Pekerjaan:
+
+RoboMetrics sedang mencari AI Data Collector untuk mendukung proyek pengumpulan data untuk pengembangan teknologi AI.
+
+Sebagai AI Data Collector, kamu akan melakukan pengumpulan data secara langsung di lokasi proyek yang telah ditentukan, seperti pabrik, toko retail, pusat logistik, perkantoran, dan lokasi lapangan lainnya di area Yogyakarta.
+
+Training akan diberikan sebelum mulai bekerja, sehingga pengalaman sebelumnya di bidang AI tidak wajib.
+
+Posisi ini sepenuhnya dilakukan secara ON-SITE. Tidak tersedia pilihan WFH atau remote working.
+
+Tanggung Jawab:
+
+Melakukan pengumpulan data AI secara langsung di lokasi proyek.
+
+Mengambil data menggunakan perangkat dan peralatan yang disediakan oleh proyek.
+
+Mengikuti SOP dan instruksi pengumpulan data.
+
+Memastikan data yang dikumpulkan lengkap, akurat, dan memenuhi standar kualitas.
+
+Melakukan berbagai aktivitas atau tugas sesuai kebutuhan proyek.
+
+Melakukan aktivitas yang bersifat berulang apabila diperlukan dalam proses pengumpulan data.
+
+Berkoordinasi dengan supervisor terkait aktivitas dan kebutuhan proyek.
+
+Beradaptasi dengan berbagai lingkungan dan lokasi proyek.
+
+Memenuhi target proyek dengan tetap menjaga kualitas data.
+
+Kualifikasi:
+
+Minimal SMK dari jurusan Teknik Informatika/IT, Ilmu Komputer, Teknik/Engineering, Geomatika, atau bidang terkait lainnya.
+
+Fresh graduate dipersilakan melamar.
+
+Pengalaman sebagai Data Collector, Data Annotator, proyek AI, atau bidang terkait menjadi nilai tambah.
+
+Teliti dan memiliki perhatian terhadap detail.
+
+Mampu menjaga akurasi data.
+
+Mampu mengikuti SOP dan instruksi secara detail.
+
+Nyaman dengan pekerjaan on-site dan berbasis lapangan.
+
+Bersedia berpindah ke berbagai lokasi proyek di area Yogyakarta.
+
+Bersedia dengan sistem rolling night shift dan kemungkinan bekerja pada akhir pekan (weekend) sesuai kebutuhan project.
+
+Bersedia bergabung secepatnya.
+
+Berkesempatan diangkat menjadi karyawan PKWT 3 bulan
+
+Kompensasi:
+
+Rp30.000 per 1 jam video yang lolos QC, untuk night shift Rp. 40.000 per 1 jam video
+
+Estimasi sekitar Rp.2.500.000 - Rp3.000.000/bulan berdasarkan jam kerja penuh.
+
+Sistem kerja Mitra / Berbasis Proyek.
+
+Training disediakan.
+
+Sistem Kerja
+
+100% on-site — tidak tersedia WFH atau remote working.
+
+Mayoritas jadwal kerja adalah Senin–Jumat, pukul 09.00–15.00 dan 15:00 - 21:00.
+
+Jadwal dapat menyesuaikan kebutuhan proyek.
+
+Lokasi proyek dapat berbeda-beda di area Yogyakarta.
+
+Pekerjaan dapat melibatkan berdiri, berjalan, berpindah area, dan melakukan aktivitas tertentu secara berulang.",2026-12-01T17:02:20
+js-95471789,jobstreet,https://id.jobstreet.com/id/job/95471789,Lead Data Scientist (Analytics) - Digital Marketing,PT Solusi Transportasi Indonesia,"Jakarta Raya, Indonesia",30+ hari yang lalu,Data Scientist,"Company Description
+
+
+About Grab and Our Workplace
+
+Grab is Southeast Asia's leading superapp. From getting your favourite meals delivered to helping you manage your finances and getting around town hassle-free, we've got your back with everything. In Grab, purpose gives us joy and habits build excellence, while harnessing the power of Technology and AI to deliver the mission of driving Southeast Asia forward by economically empowering everyone, with heart, hunger, honour, and humility.
+
+Job Description
+
+
+Get to Know the Team
+
+The Growth Data Science team is a key component of our regional growth strategy. We focus on creating and implementing innovative approaches to drive growth through performance marketing automation, machine learning models, geospatial insights, user lifecycle and funnel optimisation, behavioural forecasting, and other advanced analytics methods. Our work spans across transportation, food, fintech, logistics, and platform services.
+
+Get to Know the Role
+
+We are seeking Data Scientist with deep expertise in paid marketing measurement, AI-driven analytics, and operations to join our growing team. In this role, you'll collaborate with marketing leaders, analytics teams, and cross-functional stakeholders to solve complex digital marketing challenges using advanced measurement science, artificial intelligence, and data-driven approaches. You'll work on end-to-end paid marketing analytics initiatives.
+
+You will directly report to the Senior Manager. You will be based onsite.
+
+The Critical Tasks You Will Perform
+
+Partner with marketing stakeholders to align measurement strategies with business goals, channels, and data constraints.
+Select and apply attribution, incrementality, and causal inference methods, explaining trade-offs and recommendations.
+Design and run experiments—including A/B tests, holdouts, matched markets, and geo-lift studies—to measure campaign impact.
+Build and maintain Media Mix Models (MMM) to assess channel effectiveness, guide budget allocation, and forecast performance.
+Develop AI and machine learning solutions to improve campaign targeting, bidding, experimentation, and measurement workflows.
+Build scalable data pipelines integrating paid media, conversion, and internal data using SQL, Spark, and cloud technologies.
+Create analytics tools and dashboards to track campaign performance, acquisition costs, and marketing ROI.
+Conduct exploratory analysis and statistical modeling; validate models and translate findings into actionable recommendations.
+Manage project plans, document methodologies, and communicate insights clearly to technical and non-technical stakeholders.
+Collaborate across marketing, analytics, product, and engineering teams; mentor junior analysts and data scientists.
+Qualifications
+
+
+What Essential Skills You Will Need
+
+6+ years in data science and analytics, including 3+ years in paid marketing measurement and operations.
+Expertise in attribution modeling, including multi-touch, algorithmic, and rule-based approaches.
+Experience designing incrementality studies, A/B tests, holdout analyses, and geo-lift studies.
+Strong background in Media Mix Modeling (MMM) or marketing mix optimization.
+Hands-on experience building, optimizing, and deploying machine learning models for marketing.
+Proficiency in Python, SQL, Pandas, Scikit-learn, and Spark; familiarity with causal inference tools such as CausalML, DoWhy, or EconML.
+Experience with cloud data platforms, marketing datasets, ad platform APIs, and ETL pipelines.
+Familiarity with generative AI and LLMs for automating insights and reporting.
+Additional Information
+
+
+Life at Grab
+
+We care about your well-being at Grab, here are some of the global benefits we offer:
+
+We have your back with Term Life Insurance and comprehensive Medical Insurance.
+With GrabFlex, create a benefits package that suits your needs and aspirations.
+Celebrate moments that matter in life with loved ones through Parental and Birthday leave, and give back to your communities through Love-all-Serve-all (LASA) volunteering leave
+We have a confidential Grabber Assistance Programme to guide and uplift you and your loved ones through life's challenges.
+Balancing personal commitments and life's demands are made easier with our FlexWork arrangements such as differentiated hours
+
+What We Stand For At Grab
+
+We are committed to building an inclusive and equitable workplace that provides equal opportunity for Grabbers to grow and perform at their best. We consider all candidates fairly and equally regardless of nationality, ethnicity, race, religion, age, gender, family commitments, physical and mental impairments or disabilities, and other attributes that make them unique.",2026-12-01T17:02:20
+js-96068200,jobstreet,https://id.jobstreet.com/id/job/96068200,Data Scientist,PT Global Digital Niaga,"Kemayoran, Jakarta Raya, Indonesia",11 hari yang lalu,Data Scientist,"About the Role
+
+Blibli is accelerating its transformation into a data-driven digital ecosystem where analytics, machine learning, and technology play a critical role in driving business growth. As part of this journey, the Data Science team empowers decision-making through advanced analytics, predictive modeling, and AI-powered solutions across key business domains.
+
+The Data Scientist is responsible for identifying business opportunities, translating complex problems into analytical solutions, and developing machine learning models that create measurable business impact. This role works closely with Product, Commercial, Supply Chain, and Technology teams to deliver data-driven insights and scalable solutions across areas such as revenue optimization, personalization, pricing, and operational efficiency. The ideal candidate combines strong technical expertise with business acumen, enabling them to not only build models but also understand the reasoning behind business decisions and drive tangible outcomes.
+
+What You’ll Do
+
+Develop and maintain machine learning models to solve business problems across Revenue Intelligence, Supply Chain, and Personalization.
+Analyze large datasets and generate actionable insights to support business growth.
+Build predictive models for pricing optimization, recommendation systems, advertising optimization, and revenue uplift initiatives.
+Collaborate with business stakeholders to translate requirements into data-driven solutions.
+Work closely with Data Engineers and ML Engineers to support model deployment and automation.
+Qualifications
+
+Bachelor's Degree in Computer Science (preferred), Statistics, Mathematics, Data Science, or related quantitative fields.
+Minimum 2-3 years of experience in Data Science or Machine Learning.
+Strong proficiency in Python and SQL.
+Experience building machine learning models end-to-end.
+Familiar with cloud platforms (AWS, GCP, or Azure).
+Strong analytical thinking and problem-solving skills.
+Preferred background from e-commerce, marketplace, technology, or digital companies.
+
+Why You’ll Love Working Here
+
+We believe growth happens where people feel supported, trusted, and encouraged to improve continuously. At Blibli, you’ll work in a collaborative environment with teams that value care, integrity, and learning. This role offers hands-on exposure to HR operations while allowing you to apply your healthcare knowledge in a meaningful way — helping Bliblioneers stay healthy as we continue growth — transforming together.",2026-12-01T17:02:20
+js-96122000,jobstreet,https://id.jobstreet.com/id/job/96122000,Data Analyst,PT Hireup Solusi Talenta,"Cengkareng, Jakarta Raya, Indonesia",6 hari yang lalu,Data Scientist,"Mengumpulkan, membersihkan, mengolah, dan menganalisis data dari aplikasi bisnis inti maupun non-inti untuk menghasilkan insight yang dapat ditindaklanjuti bagi para pemangku kepentingan
+
+Menganalisis metrik bisnis utama, termasuk kinerja penjualan, demografi pelanggan, tren pasar, dan efektivitas kanal pemasaran
+
+Merancang, membangun, dan memelihara dashboard serta laporan otomatis untuk Manajemen Eksekutif dan Dewan Direksi
+
+Mendorong transformasi dari pelaporan manual dan ad-hoc menjadi dashboard otomatis yang skalabel serta analitik mandiri (self-service analytics)
+
+Berkolaborasi secara erat dengan pemangku kepentingan bisnis untuk memahami kebutuhan data dan menerjemahkannya menjadi solusi analitik
+
+Melakukan exploratory data analysis (EDA) untuk mengidentifikasi tren, pola, dan anomali yang mendukung pencapaian tujuan bisnis
+
+Memastikan kualitas, akurasi, dan konsistensi data melalui implementasi proses validasi dan monitoring data
+
+Mendokumentasikan definisi data, alur data, serta metodologi analitik untuk membangun basis pengetahuan data yang solid dalam tim",2026-12-01T17:02:20
+js-96196084,jobstreet,https://id.jobstreet.com/id/job/96196084,Data Analyst Supply Chain,PT Inti Everspring Indonesia (Jakarta branch),"Jakarta Selatan, Jakarta Raya, Indonesia",1 hari yang lalu,Data Scientist,"Minimal pendidikan Sarjana Tehnik Industri , Tehnik Kimia , Matematika
+
+Minimal berpengalaman 2 tahun sebagai Data Analyst & Supply Chain Management
+
+Memiliki pengalaman dalam mengoperasikan Microsoft Office , Dashboard Control Tower dengan baik .
+
+Dapat bekerja dengan tim maupun individu
+
+Memiliki kemampuan berpikir kritis
+
+Hanya pelamar yang memenuhi syarat yang akan diproses",2026-12-01T17:02:20
+js-96055546,jobstreet,https://id.jobstreet.com/id/job/96055546,AI Engineer,Pengiklan Anonim,"Tangerang Selatan, Banten, Indonesia",8 hari yang lalu,Data Scientist,"Job Responsibilities
+
+Merancang, mengembangkan, melatih, dan mengimplementasikan model AI/Machine Learning.
+
+Melakukan riset, eksperimen, dan optimalisasi model AI.
+
+Mengolah data, melakukan preprocessing, dan feature engineering.
+
+Mengintegrasikan solusi AI ke dalam sistem dan proses bisnis perusahaan.
+
+Berkolaborasi dengan tim lintas divisi untuk mengidentifikasi peluang penerapan AI.
+
+Qualifications
+
+Pendidikan minimal S1 di bidang Computer Science, IT, Mathematics, Statistics, atau bidang relevan.
+
+Menguasai Python dan framework AI/ML seperti TensorFlow, PyTorch, atau Scikit-learn.
+
+Memahami konsep Machine Learning dan Deep Learning, termasuk CNN, RNN, LSTM, dan Transformer.
+
+Berpengalaman dalam data preprocessing, model training, dan evaluation.
+
+Familiar dengan API development dan deployment tools seperti Docker, FastAPI, atau Flask.
+
+Memiliki kemampuan problem-solving, analytical thinking, dan komunikasi yang baik.
+
+Pengalaman menggunakan cloud AI platforms (AWS, GCP, atau Azure) menjadi nilai tambah.
+
+Sertifikasi AI/ML dan portofolio proyek yang relevan menjadi nilai tambah.
+
+Fresh graduates dengan portofolio kuat dipersilakan melamar. Pengalaman 2–5 tahun dalam pengembangan AI/ML menjadi nilai tambah untuk kandidat level mid-senior.",2026-12-01T17:02:20
+js-96021919,jobstreet,https://id.jobstreet.com/id/job/96021919,Middle Data Analyst,Pengiklan Anonim,"Jakarta Pusat, Jakarta Raya, Indonesia",11 hari yang lalu,Data Scientist,"Mengumpulkan, mengintegrasikan, dan memvalidasi data dari berbagai sistem perbankan untuk memastikan akurasi, kelengkapan, dan konsistensi data.
+
+Melakukan pengolahan, pembersihan, dan analisis data menggunakan tools analisis seperti SQL, Python, Excel, atau tools lainnya.
+
+Menganalisis tren transaksi, perilaku nasabah, performa produk perbankan, serta aktivitas bisnis untuk menghasilkan insight yang mendukung strategi perusahaan.
+
+Membuat dashboard, laporan berkala, dan visualisasi data menggunakan Power BI, Tableau, atau tools Business Intelligence lainnya.
+
+Melakukan analisis terhadap performa bisnis, termasuk pertumbuhan nasabah, penghimpunan dana (Funding), penyaluran kredit (Lending), transaksi, dan profitabilitas.",2026-12-01T17:02:20
+js-95988206,jobstreet,https://id.jobstreet.com/id/job/95988206,"Senior Associate, Data Scientist Campaign Management",PT Bank DBS Indonesia,"Kebayoran Lama, Jakarta Raya, Indonesia",12 hari yang lalu,Data Scientist,"Position Summary
+Data Scientist - Campaign Management
+
+Responsible for leveraging data, analytics, and predictive modeling to improve Campaign effectiveness, Customer engagement, and Business Outcomes. The role supports campaign strategy development by Identifying Target customers, Generating Actionable Insights, and Optimizing Marketing Performance.
+
+Key Responsibilities
+
+Customer Analytics & Segmentation
+
+1. Develop customer segmentation frameworks based on behavior, demographics, transaction patterns, and product holdings.
+2. Identify optimal Campaign channels to maximize revenue and Customer Engagement
+3. Analyze customer journeys and identify opportunities for Acquisition, Cross-Sell, Up-sell, Retention, and Reactivation Campaigns.
+4. Generate actionable insights to support business and marketing strategies.
+
+
+Campaign Planning & Execution
+
+1. Manage end-to-end campaign execution across multiple products, channels, and  customer segments.
+2. Translate business requirements into campaign logic, target criteria, and execution plans.
+3. Prepare campaign schedules and coordinate campaign deployment timelines.
+4. Ensure campaign activities are executed accurately and within agreed SLAs.
+
+
+Predictive Modeling
+1. Build and maintain predictive models such as:
+Propensity-to-Buy
+Propensity-to-Churn
+Next Best Offer (NBO)
+Customer Lifetime Value (CLV)
+Response/Uplift Models
+2. Continuously monitor model performance and recommend enhancements.
+
+
+Education Preference
+Bachelor Degrees in : Mathematics, Statistics, Data Science
+
+Programming :
+Python
+SQL
+
+Analytics & Machine Learning
+Predictive modeling
+Customer segmentation
+Classification and regression models
+Forecasting models
+Recommendation engines
+Model performance evaluation
+
+Visualization Tools
+Power BI
+Tableau
+
+Soft Skills
+1. Good communication and stakeholder management skills.
+2. Ability to manage multiple projects and deadlines.
+
+Location:
+
+Capital Place Branch
+
+Job:
+
+Analytics
+
+Schedule:
+
+Regular
+
+Employee Status:
+
+Full time",2026-12-01T17:02:20
+js-95837913,jobstreet,https://id.jobstreet.com/id/job/95837913,Data Analis,Pengiklan Anonim,"Jakarta Timur, Jakarta Raya, Indonesia",19 hari yang lalu,Data Scientist,"Kesempatan
+
+Kami Perusahaan yang bergerak di bidang Distribusi, mencari seorang Data Analis untuk bergabung dengan tim kami Data Analis. Posisi ini memainkan peran strategis dan mendorong pertumbuhan bisnis melalui analisis data yang mendalam. Perusahaan berbasis di Jakarta Timur.
+
+
+Ruang Lingkup Pekerjaan
+
+Mengembangkan dan memelihara dashboard interaktif serta laporan analitik yang membantu stakeholder dalam pemantauan kinerja bisnis secara real-time.
+
+Melakukan analisis data mendalam untuk mendukung strategi pemasaran, operasional, dan pengembangan produk perusahaan.
+
+Berkolaborasi dengan tim lintas fungsi, termasuk tim penjualan, pemasaran, dan operasional, untuk memahami kebutuhan data mereka dan memberikan solusi analitik yang efektif.
+
+Membangun dan mengoptimalkan query database serta stored procedures untuk meningkatkan efisiensi pengambilan dan pemrosesan data.
+
+Melakukan validasi data dan quality assurance untuk memastikan akurasi dan integritas informasi yang dianalisis.
+
+Menyajikan temuan analisis dalam format yang mudah dipahami melalui visualisasi data dan presentasi kepada manajemen senior.
+
+Mengidentifikasi peluang untuk otomasi dan peningkatan proses analitik yang dapat meningkatkan produktivitas tim.
+
+
+
+
+Keterampilan, Kualifikasi, dan Pengalaman yang Dibutuhkan
+
+Pendidikan Sarjana (S1) dalam bidang Ilmu Data, Teknik Informatika, Statistika, Matematika, atau bidang terkait.
+
+Pengalaman Kerja 2-5 tahun sebagai Data Analyst, Sales Analyst, atau Sales Support, terutama di industri Fast-Moving Consumer Goods (FMCG), retail, perusahaan distribusi.
+
+
+
+
+Keahlian Teknis (Hard Skills)
+
+Advanced Microsoft Excel, (termasuk pivot table, formula kompleks, dan analisis data lanjutan).
+
+Manajemen & Pengolahan Data Besar : Kemampuan mengumpulkan, membersihkan (data cleaning), dan mengintegrasikan data penjualan, area, serta data Account Officer (AO) ke dalam sistem monitoring.
+
+Alat Visualisasi Data & CRM: Pemahaman atau penguasaan terhadap tools seperti Tableau, Power BI, sistem CRM (seperti Salesforce atau HubSpot), serta perangkat lunak sales forecasting.
+
+Dasar SQL & Database: Memahami, pengelolaan basis data (database management) untuk menarik data penjualan langsung dari server internal perusahaan.
+
+Pemahaman yang kuat tentang konsep statistika dan metodologi penelitian untuk interpretasi data yang akurat.
+
+
+
+
+Keahlian Analisis & Bisnis (Business Acumen)
+
+Pemahaman KPI Penjualan: Mampu membaca dan menganalisis metrik penjualan seperti pencapaian target, pertumbuhan penjualan (growth), profitabilitas, sisa stok di distributor, hingga Return on Investment (ROI).
+
+Analisis Tren & Prediksi: Kemampuan memproyeksikan tren penjualan berdasarkan industri, wilayah, atau musim guna membantu tim sales menentukan metode penjualan yang efektif.
+
+
+
+
+Interpersonal (Soft Skills)
+
+Komunikasi & Presentasi: Mampu menerjemahkan angka-angka rumit menjadi laporan insight yang mudah dipahami (data storytelling) untuk disajikan kepada manajer sales, tim keuangan, atau jajaran eksekutif.
+
+Ketelitian Tinggi (Attention to Detail)
+
+Kemampuan Pemecahan Masalah: Mampu mengidentifikasi area atau distributor yang performanya menurun dan merekomendasikan solusi taktis jangka panjang.
+
+
+
+
+Manfaat Utama yang akan diterima
+
+Gaji yang kompetitif dan sesuai dengan pengalaman serta kualifikasi Anda.
+
+Program pensiun dengan kontribusi perusahaan yang menarik untuk keamanan finansial jangka panjang.
+
+Cuti tahunan yang generous termasuk cuti sakit, cuti pribadi, dan hari libur nasional.
+
+Peluang pengembangan karier
+
+Lingkungan kerja yang kolaboratif dan inovatif
+
+Kesempatan untuk berkembang dan berkontribusi pada proyek-proyek strategis yang berdampak langsung pada kesuksesan bisnis.
+
+
+
+
+Lamar Sekarang
+Jika Anda adalah seorang Data Analis yang passionate tentang mengubah data menjadi strategi bisnis yang powerful, Silahkan kirimkan CV terbaru Anda, kepada tim Talent Acquisition kami. Bergabunglah dengan tim kami dan jadilah bagian dari perjalanan inovasi dan pertumbuhan Perusahaan.",2026-12-01T17:02:20
+js-96150618,jobstreet,https://id.jobstreet.com/id/job/96150618,Senior Data Scientist,PT Optus Solution,"Tanah Abang, Jakarta Raya, Indonesia",4 hari yang lalu,Data Scientist,"Optus Solution is looking for talented and creative Senior Data Scientists to work on cutting edge machine learning models. Ideal candidate should be highly skilled in all aspects of data analytics, including processing, mining, model generation, and visualization. The candidate must possess excellent written and verbal communication skills with the ability and knowhow to collaborate effectively with domain experts and IT leadership team. Ultimately, we are after someone who is flexible, fast learner, result-focused, innovative, and enjoying data.
+
+Optus Solution is a private high growth organization headquartered in Jakarta and is a leading consulting firm for Data, Analytics & Decisioning solution in Asia-Pacific region. Our next-generation digital-enabler consultancy is the ideal place for you to grow your career. Are you up for the challenge? Read on!
+
+Responsibilities
+
+Well versed with Data Science and Machine learning based solutions and frameworks
+Work on a large dataset on financial services domain, do number crunching, need to see through the data and analyze it to find conclusion.
+Gather, manage, and scrub data collected from various data platforms, to be used as training and test data to develop the ML System.
+Ability to interpret the logical side of the data, demonstrate expertise in advanced analytics and support analytics project implementation.
+Collaborate with Data Engineer and other Business Unit Leads to determine the system technical and functional specification.
+Researching & Development on how to improve models, by using vast amount and unique set of data.
+Requirements
+
+Preferably Bachelor’s Degree in mathematics, computer science, statistics, engineering, and related major
+Have more than 3 years of experience as Data Scientist
+Experience in leading team or project
+Passionate about Machine Learning and be an expert with Auto ML, ML Ops, and data science on ML platform.
+Good in applying statistics skills, such as distributions, statistical testing, regression, etc.
+Data-oriented personality and has passion in big data.
+Solid analytical and problem-solving skills to create data-driven insights.
+Excellent communication skills both verbal and written.
+Exceptional at collaborating with both technical and business people.
+Highly organized with a strong eye for detail
+We offer:
+
+Attractive salary including THR
+Work in dynamic environment
+Health Insurance (after passing 3-month probation)
+Work in a startup with rapid innovation and experimentation
+Out-of-town, transportation and mobile phone allowance
+Quarterly company gathering
+Annual company outing within Indonesia and ASEAN region
+
+We will give you chance to grow, and if you demonstrate high performance during 1-year contract based, you will be promoted to permanent employee and entitled annual performance bonus for the next year.
+
+Next step !
+
+
+If you think you are the right person for this position, then we want to hear from you. Please email us your CV/resume or portfolio",2026-12-01T17:02:20
+js-96081814,jobstreet,https://id.jobstreet.com/id/job/96081814,AI Engineer,PT Inovasi Daya Solusi,"Jakarta Selatan, Jakarta Raya, Indonesia",7 hari yang lalu,Data Scientist,"KEY RESPONSIBILITIES
+
+Data Analysis: Analyze datasets to identify patterns, trends, and actionable insights.
+
+AI/ML Development: Design, develop, and optimize machine learning models and AI-powered solutions.
+
+LLM Solutions: Build and implement applications using LLMs, RAG, NLQ/Text-to-SQL, or equivalent technologies.
+
+Model Deployment: Deploy and integrate AI models into production environments, including self-hosted LLM solutions.
+
+Technical Documentation: Maintain documentation of AI development processes, experiments, and implementations.
+
+Cross-Functional Collaboration: Collaborate with Engineering and Product teams to deliver AI solutions aligned with business needs.
+
+
+
+
+JOB SPECIFICATION
+
+Professional Experience: Minimum 2 years of relevant experience in AI Engineering, Machine Learning, or related fields.
+
+Programming Skills: Proficient in Python and relevant AI/ML libraries and frameworks.
+
+AI/ML Knowledge: Strong understanding of machine learning concepts, model development, and evaluation.
+
+Generative AI: Hands-on experience with LLMs, RAG, NLQ/Text-to-SQL, or similar AI technologies.
+
+LLM Deployment: Familiar with local or self-hosted LLM deployment using Ollama or equivalent tools.
+
+Software Development: Experience with REST APIs, Git, and software development best practices.
+
+Soft Skills: Strong analytical, problem-solving, communication, and collaboration skills.",2026-12-01T17:02:20
+js-96024002,jobstreet,https://id.jobstreet.com/id/job/96024002,Data Science Analyst,PT ABISHAR TECHNOLOGIES INDONESIA,"Jakarta Raya, Indonesia",11 hari yang lalu,Data Scientist,"Work Location : SouthJakarta
+Work Type : Onsite (WFO)
+Contract : 12 months
+
+Requirements
+
+Bachelor's Degree in Computer Science, Information Technology or related field
+
+Has experience as Data Science Analyst min. 2 years of experience
+
+Strong SQL skills for data extraction and transformation.
+
+Experience with data analysis and data profiling.
+
+Experience working with large datasets.
+
+Strong knowledge of Statistics, Machine Learning, Predictive Analytics, Data Mining
+
+Experience using Python, Pandas, NumPy, Scikit-Learn
+
+Strong hands-on experience in developing Power BI dashboards is mandatory, including dashboard development, data modeling, DAX, and report optimization.
+
+Familiarity with Power Apps and Power Automate is preferred to support business process automation, low-code application development, and workflow automation
+
+Experience working with one or more: Microsoft Fabric, Azure Data Platform, SQL Server, Data Warehouse, Data Lake
+
+Experience in Data Validation, Data Cleansing, Data Reconciliation, Data Quality Monitoring, Data Governance awareness
+
+Can join immediately (at least 2 weeks notice)
+
+
+Key Responsibilities
+
+Data Analytics & Business Insight
+
+·       Analyze operational and business data to identify trends, anomalies, opportunities, and business insights.
+
+·       Translate business requirements into analytical solutions and recommendations.
+
+·       Develop ad-hoc analysis and periodic reporting for business stakeholders.
+
+·       Perform root cause analysis on operational and business issues.
+
+Data Quality & Governance Support
+
+·       Assess and identify data quality issues across enterprise datasets.
+
+·       Develop data validation and data quality monitoring mechanisms.
+
+·       Support implementation of data quality rules, scorecards, and monitoring dashboards.
+
+·       Collaborate with Data Stewards and Data Owners to improve data quality.
+
+Data Visualization & Reporting
+
+·       Develop dashboards and analytical reports using Power BI and related tools.
+
+·       Automate recurring reports and analytical processes.
+
+·       Present findings and recommendations to business and management teams.
+
+Data Science & Machine Learning
+
+·       Build, evaluate, and improve predictive and statistical models.
+
+·       Develop machine learning and AI use cases to support business optimization.
+
+·       Conduct data exploration, feature engineering, and model validation.
+
+·       Support proof-of-concept and pilot projects related to AI and Advanced Analytics.
+
+·       Monitor and improve model performance over time.
+
+ITM One Data (IOD) Enablement
+
+·       Utilize data available within ITM One Data (IOD) for analytics and AI initiatives.
+
+·       Understand enterprise data architecture, integration patterns, and data lineage.
+
+·       Support adoption of data-driven practices across business units.
+
+·       Document analytical methodologies, business logic, and data definitions.",2026-12-01T17:02:20
+js-95954821,jobstreet,https://id.jobstreet.com/id/job/95954821,Senior Data Scientist (Analytics) - Transaction Platform,PT Solusi Transportasi Indonesia,"Jakarta Raya, Indonesia",14 hari yang lalu,Data Scientist,"Company Description
+
+
+About Grab and Our Workplace
+
+Grab is Southeast Asia's leading superapp. From getting your favourite meals delivered to helping you manage your finances and getting around town hassle-free, we've got your back with everything. In Grab, purpose gives us joy and habits build excellence, while harnessing the power of Technology and AI to deliver the mission of driving Southeast Asia forward by economically empowering everyone, with heart, hunger, honour, and humility.
+
+Job Description
+
+
+Get to Know the Team
+
+We drive innovation and operational excellence by turning data into actionable strategies that elevate the end-to-end experience for consumers, driver-partners, and merchant-partners. From optimizing transaction flows and platform efficiency to enhancing reliability, we strive to make Grab the first choice, every time.
+
+Get to Know the Role
+
+You will report to the Product Analytics Manager, BTP and you'll have the unique opportunity to collaborate across disciplines (Product, Business, Engineering, Design, Data Science) to transform data into dynamic solutions. Your insights will directly contribute to developing groundbreaking products and initiatives, setting new benchmarks for excellence. This isn't just any role; it's a chance to make a tangible impact on millions of lives every day. You will report to Analytics Manager and based in Jakarta office.
+
+The Critical Tasks You Will Perform
+
+You will understand our requirements and outcomes to ensure data-driven decision-making.
+You will conduct tailored analyses for specific products and operations, define critical business metrics, track them rigorously, and recommend continuous improvements.
+You will frame business scenarios and propose features that impact critical business processes and decisions.
+You will transform requirements into concise insights through reports, presentations, and dashboards, and consolidate data from multiple sources to create comprehensive views for decision-making.
+You will develop data pipelines and custom data science models to solve identified problems.
+You will launch A/B tests, analyze the results, and provide recommendations based on your findings.
+Qualifications
+
+
+What Essential Skills You Will Need
+
+You have at least 4 years of experience in data-related or quantitative fields such as Analytics, Science, Statistics, or Mathematics.
+You are fluent with SQL, Python, R or other scripting/programming languages.
+You are experienced in handling large datasets and maintaining complex Extract, Transform and Load (ETL) processes.
+You have solid statistical knowledge and hands-on experience running and analysing controlled experiments.
+You are proficient in creating dashboards using Tableau, PowerBI or other visualisation tools.
+Additional Information
+
+
+Life at Grab
+
+We care about your well-being at Grab, here are some of the global benefits we offer:
+
+We have your back with Term Life Insurance and comprehensive Medical Insurance.
+With GrabFlex, create a benefits package that suits your needs and aspirations.
+Celebrate moments that matter in life with loved ones through Parental and Birthday leave, and give back to your communities through Love-all-Serve-all (LASA) volunteering leave
+We have a confidential Grabber Assistance Programme to guide and uplift you and your loved ones through life's challenges.
+Balancing personal commitments and life's demands are made easier with our FlexWork arrangements such as differentiated hours
+
+What We Stand For At Grab
+
+We are committed to building an inclusive and equitable workplace that provides equal opportunity for Grabbers to grow and perform at their best. We consider all candidates fairly and equally regardless of nationality, ethnicity, race, religion, age, gender, family commitments, physical and mental impairments or disabilities, and other attributes that make them unique.",2026-12-01T17:02:20
+js-95741318,jobstreet,https://id.jobstreet.com/id/job/95741318,"Data Scientist | Senior Analyst - Model, Data, and AI Risks Internal Audit",Macquarie Group,"Indonesia, Indonesia",25 hari yang lalu,Data Scientist,"Additional office locations
+
+Sydney
+
+Job ID
+
+24988
+
+Date
+
+06-Nov-2026
+
+Permanent - Full time, Mid-level
+
+Job category
+
+Risk Management, Technology - Data Analytics, Technology - Data Scientist
+
+As the analytical engine within the Model, Data and AI Audit team, you will conduct audit testing across all dimensions of data risk, including data quality, data sovereignty, privacy, and records retention. You will also perform reviews of both traditional and AI models, covering all stages of the model lifecycle across Macquarie. You will play a key role in uplifting the model risk internal audit strategy and capability by strengthening our audit testing techniques used to assess the effectiveness of risk management controls. You will be responsible for performing deep dives into model and data risk controls, identifying control weaknesses, sharing insights and recommendations for improvement, and supporting the team in preparing high‑quality audit reports for Senior Management and the Board Audit Committee. Through these reviews, you will gain exposure to a wide range of data infrastructure, business processes, and model types, including Treasury, Market Risk, Credit Risk, and AI and machine learning models.
+
+As the analytical engine within the Model, Data and AI Audit team, you will conduct audit testing across all dimensions of data risk, including data quality, data sovereignty, privacy, and records retention. You will also perform reviews of both traditional and AI models, covering all stages of the model lifecycle across Macquarie. You will play a key role in uplifting the model risk internal audit strategy and capability by strengthening our audit testing techniques used to assess the effectiveness of risk management controls. You will be responsible for performing deep dives into model and data risk controls, identifying control weaknesses, sharing insights and recommendations for improvement, and supporting the team in preparing high‑quality audit reports for Senior Management and the Board Audit Committee. Through these reviews, you will gain exposure to a wide range of data infrastructure, business processes, and model types, including Treasury, Market Risk, Credit Risk, and AI and machine learning models.",2026-12-01T17:02:20
+js-96025240,jobstreet,https://id.jobstreet.com/id/job/96025240,Data Science Analyst,PT ABISHAR TECHNOLOGIES INDONESIA,"Jakarta Selatan, Jakarta Raya, Indonesia",11 hari yang lalu,Data Scientist,"Notes:
+
+Bersedia untuk onsite (Full WFO) di Pondok Indah, Jakarta Selatan
+
+Bersedia untuk join secepatnya atau 2 minggu notice (max)
+
+Jika sudah apply di lowongan/job posting ini, mohon untuk tidak apply di posisi yang serupa di AbiShar Technologies untuk menghindari double process
+
+Overview:
+
+We are looking for a Data Science Analyst to support our Data & AI Department. The role will be responsible for transforming business data into actionable insights, developing analytical models, supporting data quality improvement, and delivering data-driven solutions leveraging ITM One Data (IOD) and modern analytics technologies.
+
+The candidate will collaborate with Business Users, Data Owners, Data Stewards, and cross-functional IT teams to deliver data-driven solutions, analytical insights, and support various business and technology initiatives across the organization.
+
+Requirements:
+
+Bachelor degree in Information Technologies/Computer Science/Mathematics/Statistics/Related disciplines
+
+Has min. 3 years' experience in Data Science/Data Analytics/Business Intelligence/Advanced Analytics
+
+Experience in Mining Industry/Heavy Equipment Industry/Energy Sector/Enterprise Data Platform implementations (Mandatory)
+
+Strong hands-on experience in developing Power BI dashboards is mandatory, including dashboard development, data modeling, DAX, and report optimization
+
+Strong SQL skills for data extraction and transformation
+
+Skilled in Statistics, Machine Learning, Predictive Analytics, Data Mining
+
+Familiar with tools: Python, Pandas, NumPy, Scikit-Learn
+
+Experience working with one or more: Microsoft Fabric, Azure Data Platform, SQL Server, Data Warehouse, Data Lake
+
+Skilled in Data Validation, Data Cleansing, Data Reconciliation, Data Quality Monitoring, Data Governance awareness",2026-12-01T17:02:20
+js-95639575,jobstreet,https://id.jobstreet.com/id/job/95639575,Associate Data Scientist,Enterprise Digital Technology Services Edts,"Jakarta Raya, Indonesia",29 hari yang lalu,Data Scientist,"What you will do
+
+Strategic Insights: Collaborate with business stakeholders to identify critical business questions and translate them into actionable insights using a range of machine learning techniques.
+Model Development & Deployment: Build and deploy efficient, robust, and scalable machine learning models with a focus on reliable architecture and production-ready solutions.
+End-to-End Storytelling: Craft compelling narratives, analyses, and presentations to effectively communicate complex data insights to diverse audiences, including technical and non-technical stakeholders.
+Data Expertise: Champion data quality and integrity across all stages of the data lifecycle, leading data collection, cleaning, and preparation efforts.
+Client Engagement: Collaborate with clients to understand their needs, manage timelines, and ensure smooth project execution.
+Mentorship & Collaboration: Mentor and empower junior data scientists and trainees, fostering a culture of continuous learning and development.
+Technological Foresight: Stay abreast of emerging technologies and trends within the data science landscape, including new model building methods, AI, computer vision, and generative AI.
+Person we are looking for:
+
+Proven Expertise: Minimum 1-2 years of progressively responsible experience as a Data Scientist, demonstrating a strong track record of delivering impactful results.
+Academic Foundation: Minimum Bachelor's degree in Statistics, Mathematics, Computer Science, Physics, Information Technology, Engineering, or a related field.
+Communication: Highly effective communicator with strong written and verbal skills, capable of conveying information clearly and persuasively.
+Problem-Solving & Analytical Thinking: The ability to think critically, structure analyses, and formulate well-reasoned conclusions is highly valued.
+Self-Motivation & Ownership: High degree of self-motivation, strong work ethic, and commitment to delivering high-quality results while taking ownership of assigned tasks.
+Passion & Growth Mindset: Unwavering passion for data, a continuous learner, and a desire to stay at the forefront of the data science landscape.
+Specific Skills / Competencies: Technical Proficiency: Deep understanding of statistical concepts and proficiency in using SQL, Python, Javascript, and other relevant data science tools and libraries (e.g., scikit-learn, TensorFlow, PyTorch) — Proven experience in developing and implementing generative AI projects is essential — Cloud Service: Demonstrated experience managing AI models in production, on cloud platforms like AWS, Azure, or GCP, is essential — Visualization & Communication: Able to effectively communicate data insight and build compelling data stories using BI visualization tools (Tableau, Looker, Power BI)
+Apply now",2026-12-01T17:02:20
+js-96036170,jobstreet,https://id.jobstreet.com/id/job/96036170,Data Support Spv - FMCG,Pengiklan Anonim,"Jakarta Raya, Indonesia",10 hari yang lalu,Data Scientist,"Deskripsi Pekerjaan:
+
+Mengolah data dan menyajikan laporan untuk management & user
+
+Menganalisis dan menafsirkan kumpulan data yang berkaitan dengan bisnis perusahaan
+
+Menganalisa data untuk pendukung pengambilan keputusan
+
+Berkoordinasi dengan divisi lain untuk menghasilkan laporan yang dibutuhkan
+
+Membantu menerjemahkan data ke dalam visualisasi, metrik, dan tujuan
+
+
+Kualifikasi:
+
+Pendidikan minimal S1 Jurusan Statistik/ Matematika (IPK minimal 3.00)
+
+Berpengalaman bekerja minimal 5 tahun sebagai Data Analis di industri FMCG
+
+Mahir Mengoperasikan Microsoft Excel
+
+Kemampuan riset dan analisa yang tajam
+
+Teliti, cekatan, jujur, dan pekerja keras
+
+Berpikir kritis saat memecahkan berbagai solusi dari permasalahan yang ada
+
+Berpikir logis dengan memanfaatkan berbagai metode",2026-12-01T17:02:20
+js-95853761,jobstreet,https://id.jobstreet.com/id/job/95853761,data analyst,PT Intikom Berlian Mustika - Talent Acquisition,"Jakarta Selatan, Jakarta Raya, Indonesia",19 hari yang lalu,Data Scientist,"Menganalisis perilaku pengguna dan tren transaksi untuk membangun model prediktif yang akurat. Bertanggung jawab atas seluruh siklus hidup model machine learning mulai dari pembersihan data, ekstraksi fitur, pelatihan model, hingga deployment. Menyajikan insight bisnis yang kompleks menjadi dashboard yang mudah dipahami oleh pemangku kepentingan.
+
+
+
+
+Persyaratan:
+
+Pengalaman di bidang credit scoring atau fraud detection",2026-12-01T17:02:20
+js-96113796,jobstreet,https://id.jobstreet.com/id/job/96113796,Staff Data Analyst,Ocean Space Group,"Jakarta Utara, Jakarta Raya, Indonesia",6 hari yang lalu,Data Scientist,"Staff Data Analyst
+
+Kualifikasi
+
+Pendidikan minimal S1 dari semua jurusan, diutamakan dari bidang yang relevan seperti Statistika, Matematika, Sistem Informasi, Teknik, Ekonomi, atau bidang terkait.
+
+Menguasai Microsoft Excel tingkat lanjut, termasuk penggunaan formula dan fungsi kompleks.
+
+Memiliki kemampuan logika, analisis, dan problem solving yang baik.
+
+Memiliki kemampuan komunikasi yang baik, baik secara lisan maupun tulisan.
+
+Berorientasi pada hasil serta memiliki tingkat ketelitian dan perhatian terhadap detail yang tinggi.
+
+Mampu bekerja dengan data dalam jumlah besar dan memiliki kemampuan mengorganisasi data dengan baik.
+
+Mampu beradaptasi dengan lingkungan kerja dan perubahan yang dinamis.
+
+Memiliki attitude yang baik, jujur, disiplin, dan bertanggung jawab.
+
+Mampu bekerja secara individu maupun dalam tim.",2026-12-01T17:02:20
+js-96225543,jobstreet,https://id.jobstreet.com/id/job/96225543,Senior Machine Learning Engineer – Sports Prediction & Odds Modeling,Box Billiards,"Jakarta Utara, Jakarta Raya, Indonesia",1 jam yang lalu,Data Scientist,"About Us and the Role
+
+TRUESCORE provides sports data and AI platforms to B2B partners. We are looking for a Senior Machine Learning Engineer to design, build and operate the company's core probabilistic prediction system.
+
+You will own the full model lifecycle: data, research, training and evaluation through to real-time deployment in production. The models serve both pre-match and in-play markets, with the goal of well-calibrated probabilities that beat the market closing line.
+
+Key Responsibilities
+
+1. Predictive ML models (pre-match)
+
+Build match outcome probability models across multiple markets (1X2, Asian Handicap, Over/Under, etc.)
+
+Develop rating systems (Elo, Glicko, Pi-rating) and expected goals models
+
+Engineer features from event data, lineups, injuries, fixture congestion and weather
+
+Calibrate probabilities and evaluate models with log-loss, Brier score and CLV
+
+2. Real-time models (in-play)
+
+Build models that update probabilities as the match unfolds, with sub-second latency
+
+Automate market suspension and reopening on key events (goals, red cards, penalties)
+
+3. Market analysis and anomaly detection
+
+Remove bookmaker margins, build sharp reference lines and monitor odds movements
+
+Build anomaly detection models that flag integrity risks
+
+Design leakage-free backtesting workflows
+
+4. LLM / GenAI
+
+Apply LLMs to generate match previews and explain predictions
+
+Build grounding/RAG mechanisms with strict hallucination controls
+
+5. Data pipelines and MLOps
+
+Build pipelines that ingest and normalize data from multiple providers
+
+Set up CI/CD for models: automated testing, validation and versioning before each release
+
+Roll out new models safely through shadow deployment and A/B testing against the current production model
+
+Monitor models in production (data and concept drift, latency, calibration, accuracy) and set up alerting
+
+Run scheduled retraining and recalibration as new matches and seasons come in
+
+Work with Backend, Data and Trading teams to ship models into the product
+
+6. Technical leadership
+
+Own the architecture of the modeling platform and make key technical decisions on model design, tooling and trade-offs
+
+Mentor junior and mid-level engineers; set standards for code, model and experiment reviews
+
+Translate business and trading needs into a modeling roadmap together with Product, Trading and Data leads
+
+Drive best practices in reproducibility, documentation and model governance
+
+Requirements
+
+Experience
+
+4+ years as an AI/ML Engineer or Data Scientist, including 2+ years in sports prediction or odds pricing
+
+A portfolio of models backtested over at least 2 seasons of data
+
+Proven experience shipping and operating models in production
+
+ML and statistics foundations
+
+Bachelor's degree or higher in Mathematics, Statistics, Computer Science or a related field
+
+Strong probability and statistics: Poisson variants, Bayesian methods, calibration
+
+Solid understanding of evaluating probabilistic models and preventing data leakage
+
+Technical skills
+
+Advanced Python and SQL
+
+Hands-on with ML libraries such as scikit-learn, XGBoost/LightGBM, PyTorch and statsmodels/PyMC
+
+Experience with MLOps tooling: experiment tracking and model registry (e.g. MLflow), workflow orchestration (e.g. Airflow), CI/CD for models
+
+Experience building LLM-powered features in production, including RAG, prompt design, output evaluation and hallucination control
+
+Time-series databases, streaming (e.g. Kafka) and low-latency APIs (e.g. FastAPI)
+
+Docker, Kubernetes, Git, Linux; experience with a major cloud (AWS or GCP)
+
+Strong English reading skills for technical material
+
+Domain knowledge
+
+Deep understanding of betting markets: odds formats, margin removal, EV, Kelly, CLV
+
+Strong knowledge of top European and Asian football leagues
+
+Nice to Have
+
+Experience with in-play pricing or direct data feed integration
+
+Multi-sport modeling experience
+
+Experience in anomaly detection / integrity monitoring
+
+LLM fine-tuning on sports data
+
+Published research, technical blog posts or open-source projects
+
+Sports data visualization skills
+
+
+
+
+Benefits
+
+Top-of-market salary
+
+Performance bonus tied to model accuracy and CLV, year-end bonus, on-call allowance
+
+Access to premium data, compute resources and an AI model budget
+
+Sponsorship for industry conferences
+
+Statutory insurance plus private healthcare
+
+12+ days of paid leave per year
+
+Career path to Lead Quant / Head of Modeling
+
+Hiring Process
+
+CV and portfolio screening
+
+60-minute technical assessment: odds conversion, margin removal, EV, Asian Handicap settlement
+
+5-day take-home: build a predictive model with a calibration report
+
+Technical interview: take-home defense, real-time system design, football deep-dive
+
+Interview with the CTO/leadership, then offer",2026-12-01T17:02:20
+js-96047089,jobstreet,https://id.jobstreet.com/id/job/96047089,Data Science Analyst,PT ABISHAR TECHNOLOGIES INDONESIA,"Jakarta Selatan, Jakarta Raya, Indonesia",8 hari yang lalu,Data Scientist,"WE'RE HIRING!
+Data Science Analyst
+
+
+
+
+Client : Mining Company
+
+Placement: WFO at Pondok Indah, South Jakarta
+Experience: 3–5 Years
+
+Job Requirements
+
+Bachelor's Degree (S1) in Computer Science, IT, Information Systems, Statistics, Mathematics, Data Science, or related fields.
+
+Minimum 3–5 years of experience in Data Analytics, Business Intelligence, or Data Science.
+
+Strong SQL skills and experience handling large datasets.
+
+Proficient in Python (Pandas, NumPy, Scikit-Learn).
+
+Strong knowledge of Statistics, Machine Learning, and Predictive Analytics.
+
+Hands-on experience with Power BI is mandatory, including DAX, data modeling, and dashboard development.
+
+Familiar with Microsoft Fabric, Azure Data Platform, SQL Server, or Data Warehouse.
+
+Understanding of Data Validation, Data Cleansing, and Data Quality Management.
+
+
+
+
+Preferred Qualifications
+
+Familiarity with Power Apps, Power Automate, Generative AI, or Azure OpenAI.
+
+Experience in Mining, Heavy Equipment, or Energy industries is a plus.
+
+Good analytical thinking, problem-solving, and communication skills.",2026-12-01T17:02:20
+js-95780025,jobstreet,https://id.jobstreet.com/id/job/95780025,Data Analyst Specialist,DUA PENDEKAR AYAM,"Malang, Jawa Timur, Indonesia",22 hari yang lalu,Data Scientist,"WE’RE HIRING!
+
+Data Analyst Specialist
+
+📍 Location: Malang, East Java
+
+
+
+
+ABOUT US:
+
+Established in 2024 in Malang, Indonesia, PT Dua Pendekar Ayam is the powerhouse behind Dikichi — a bold fried chicken brand on a mission to serve high-quality, affordable fried chicken to the masses.
+
+Our ambition? To become Indonesia’s No. 1 fried chicken brand and take it global.
+
+At PT Dua Pendekar Ayam, culture is everything. We’re bold, fun, and impact-driven. Speed, resilience, agility, collaboration, and extreme ownership are not just values — they’re how we win. Here, people don’t just work. They grow, lead, and thrive.
+
+
+
+ABOUT THE ROLE :
+
+We’re looking for an analytical, proactive, and business-oriented Data Analyst Specialist who understands that reliable data and meaningful insights are essential to driving business growth and making informed decisions in a fast-paced F&B company.
+
+This role is more than just collecting and analyzing data. You’ll be responsible for leading and executing end-to-end data analytics projects, developing interactive dashboards and automated reports, ensuring data quality and integrity, and translating complex analytical findings into actionable business recommendations.
+
+You’ll work closely with cross-functional teams, particularly Operations and Marketing, to identify business needs, translate them into analytical solutions, and provide insights that support strategic and operational decisions. If you enjoy solving business problems through data, leading analytical projects, and turning numbers into meaningful insights, this role is for you.
+
+
+WHAT YOU'LL DO:
+
+Lead End-to-End Data Analytics Projects – Plan, coordinate, and execute data analytics projects from initial requirements gathering and data exploration to analysis, presentation, and implementation of insights.
+
+Develop Interactive Dashboards & Reports – Build, maintain, and optimize interactive dashboards and automated reporting systems to provide timely and relevant business performance insights.
+
+Conduct Business & Operational Analysis – Analyze business performance, operational trends, and relevant metrics to identify patterns, opportunities, and areas for improvement.
+
+Collaborate with Cross-Functional Teams – Work closely with Operations, Marketing, and other departments to understand business challenges, identify data requirements, and develop analytical solutions.
+
+Ensure Data Quality & Integrity – Maintain data accuracy, consistency, and reliability across internal systems through data validation, monitoring, and documentation.
+
+Develop Data Models & Analytical Solutions – Create and maintain data models, queries, and analytical frameworks to support efficient data processing and reporting.
+
+Translate Data into Business Recommendations – Interpret analytical findings and communicate actionable recommendations that support business growth, operational efficiency, and management decision-making.
+
+Manage Data Documentation & Standards – Establish and maintain proper documentation of data sources, definitions, analytical processes, and reporting methodologies.
+
+Coordinate Analytical Priorities – Manage project timelines, coordinate analytical deliverables, and ensure data initiatives are aligned with business priorities.
+
+Present Insights to Stakeholders – Communicate analytical results and business implications clearly to both technical and non-technical stakeholders.
+
+
+
+YOU'RE A GREAT FIT IF YOU:
+
+Hold a minimum Bachelor’s degree (S1) in Statistics, Computer Science, Mathematics, Data Science, or a related field.
+
+Have at least 2 years of total experience in Data Analysis, with approximately 1–2 years of experience in a team leadership or coordination role.
+
+Have strong technical expertise in dashboard development, data scripting, and data modeling.
+
+Are proficient in SQL and Microsoft Excel; experience with Python or R is a strong advantage.
+
+Have experience developing interactive dashboards and automated reporting systems.
+
+Understand data management, data validation, data integrity, and analytical documentation.
+
+Possess strong business acumen and the ability to connect data insights with business objectives.
+
+Have excellent communication and presentation skills, with the ability to bridge technical and non-technical teams.
+
+Demonstrate strong analytical thinking, problem-solving skills, and attention to detail.
+
+Are proactive, adaptable, and able to work independently with minimal supervision in a fast-paced environment.
+
+Have experience in the F&B, retail, FMCG, or other high-volume operational industries is highly preferred.
+
+Are willing to be based in Malang, East Java, and available to join as soon as possible.
+
+
+
+WHY THIS ROLE MATTERS:
+
+As Dikichi continues to grow and expand its restaurant network, the ability to leverage data effectively becomes increasingly important. With business operations generating large volumes of data across outlets, Operations, Marketing, and other functions, accurate analysis is essential to identifying opportunities and improving business performance.
+
+As a Data Analyst Specialist, you’ll play a key role in transforming business data into actionable insights. Through dashboard development, analytical projects, and cross-functional collaboration, your work will help management monitor performance, identify operational challenges, evaluate business opportunities, and make more informed decisions.
+
+This is an opportunity to take ownership of meaningful data initiatives and contribute directly to Dikichi’s growth by helping build a stronger, more integrated, and data-driven business.",2026-12-01T17:02:20
+js-95948412,jobstreet,https://id.jobstreet.com/id/job/95948412,Data Analyst Specialist,PT Panca Budi Pratama,"Tangerang Selatan, Banten, Indonesia",13 hari yang lalu,Data Scientist,"Tanggungjawab:
+
+Mengumpulkan, memvalidasi, dan memastikan keakuratan data transaksi, penjualan, stok, serta perilaku pelanggan.
+
+Melakukan pembersihan dan analisis data untuk mengidentifikasi pola, anomali, tren, serta perputaran stok.
+
+Memantau KPI penjualan, kinerja produk, distribusi, dan tren pasar sebagai dasar evaluasi bisnis.
+
+Menyusun laporan dan dashboard interaktif menggunakan Power BI, Tableau, atau Excel untuk menyajikan metrik bisnis kepada manajemen.
+
+Mengolah hasil analisis menjadi rekomendasi bisnis untuk mendukung pengambilan keputusan operasional dan strategis.
+
+  Kualifikasi:
+
+Pendidikan min. S1 Data/Computer Science, Statistik, Matematika, Ekonomi, Bisnis Administrasi, atau Teknik Industri
+
+Memiliki pengalaman min. 2 tahun sebagai Data Analyst.
+
+Mampu mengelola data menggunakan Google Sheets, AI Tools, serta mengembangkan sistem analisis data.
+
+Terbiasa menyusun laporan Business dan Operational serta memiliki kemampuan analisis yang baik.
+
+Teliti, kritis, komunikatif, mampu melakukan presentasi, dan menguasai bahasa Inggris (Mandarin menjadi nilai tambah).
+
+Penempatan di BSD, Tangerang Selatan.",2026-12-01T17:02:20
+js-95842282,jobstreet,https://id.jobstreet.com/id/job/95842282,Senior Data Scientist,PT Sari Murni Abadi,"Jakarta Raya, Indonesia",19 hari yang lalu,Data Scientist,"Job Description:
+
+Develop analytical and machine learning models to support decision making (forecasting, segmentation, optimization)
+
+Process and analyze data from various sources (sales, marketing, supply chain, finance) to generate business insights
+
+Build predictive and prescriptive analytics to improve demand planning accuracy and operational efficiency
+
+Identify patterns, trends, and opportunities from data to support growth strategy
+
+Collaborate with Marketing, Sales, Supply Chain, and Finance teams to translate business needs into data solutions
+
+Develop dashboards and data visualizations for stakeholders
+
+Improve data quality, governance, and pipeline for scalable analytics
+
+Communicate insights clearly to non-technical stakeholders
+
+
+
+
+Requirements:
+
+5–7 years of experience as Data Scientist/Data Analyst
+
+Strong in statistical analysis, machine learning, and data modeling
+
+Proficient in Python, SQL, and BI tools (Power BI/Tableau)
+
+Experience handling large-scale data (big data is a plus)
+
+Strong problem solving and business acumen
+
+Able to communicate insights clearly and effectively
+
+Experience in FMCG, retail, or manufacturing industry is a plus",2026-12-01T17:02:20
+js-96150653,jobstreet,https://id.jobstreet.com/id/job/96150653,Data Analyst,SkytreeDGTL,"Jakarta Raya, Indonesia",4 hari yang lalu,Data Scientist,"Data Analyst
+
+
+ This position is suitable for anyone who are obsessed in finding hidden answers and patterns behind numbers.
+
+
+RESPONSIBILITIES
+
+You will be in charge in managing datas from primary and secondary sources.
+You will be responsible in managing the organization’s analytics dashboard.
+You can interpret the datas, find patterns or trends, and gain meaningful insights from it.
+You must also be able to create data reports and present it to the team.
+
+
+REQUIREMENTS
+
+You can come from any educational background, as long as you have the right attitude and experience.
+Fresh graduate may apply, but past exposure in data analytics is a huge plus.
+You’re familiar with data analytics process; analytics tools e.g. Google Analytics, Facebook Pixel, etc; and also with Google Data Studio.
+You’re good in data visualization.
+You have good communication and presentation skills.
+You’re a self starter and you can work in multiple projects at one time, you’re also able to work independently under high pressure.",2026-12-01T17:02:20
+js-95995778,jobstreet,https://id.jobstreet.com/id/job/95995778,Appointed Actuary – General Insurance (FSAI),Pengiklan Anonim,"Jakarta Raya, Indonesia",12 hari yang lalu,Data Scientist,"Spesifikasi
+
+Pendidikan minimal S1 Aktuaria, Matematika, Statistika, atau bidang relevan.
+
+Wajib memiliki gelar profesi Fellow of the Society of Actuaries of Indonesia (FSAI).
+
+Memiliki pengalaman di industri asuransi umum (general insurance).
+
+Menguasai pricing, reserving, actuarial valuation, dan analisis risiko.
+
+Memahami ketentuan OJK terkait fungsi aktuaria perusahaan asuransi.
+
+Memiliki kemampuan analisis, kepemimpinan, dan komunikasi yang baik.
+
+Tugas 
+
+Membuat rencana bisnis , merancang produk dan menetapkan tingkat premi. 
+
+• Menghitung berbagai risiko keuangan agar dapat membayar klaim dan memberi manfaat pada nasabah. 
+
+• Mengumpulkan data statistik untuk di analisa secara rutin maupun non rutin yang diperlukan untuk mendukung kelancaran operasional. 
+
+• Bertugas melakukan evaluasi terhadap kewajiban perusahaan kepada pemegang polis, tertanggung / peserta dan aspek teknis aktuaria lainnya.
+
+• Membuat desain,menguji dan mengelola kebijakan untuk meminimalkan risiko dan memaksimalkan keuntungan.
+
+ • Memperkirakan probabilitas dan kemungkinan kerugian untuk suatu kejadian , misalnya kecelakaan, kematian, bencana alam, atau penyakit.
+
+ • Memonitor regulasi yang terkait dengan aktuaria , baik dalam reserving, pricing, dan risk management 
+
+• Melakukan pelaporan kepada OJK terkait aspek aktuaris.",2026-12-01T17:02:20
+js-96026102,jobstreet,https://id.jobstreet.com/id/job/96026102,Data Analyst,Sherman Mineral Indonesia,"Konawe Utara, Sulawesi Tenggara, Indonesia",10 hari yang lalu,Data Scientist,"Job Responsibilities
+
+1. Responsible for the daily collection, organization, entry, and consolidation of mine production data, ensuring clear data sources and complete records.
+
+2. Establish and maintain production statistical ledgers, updating data on a daily, weekly, and monthly basis to ensure alignment with actual operations.
+
+3. Verify weighbridge data, including weighing records and documentation, and promptly identify and report any discrepancies.
+
+4. Verify and report vessel loading data, ensuring that loaded quantities, supporting documents, and statistical ledgers are consistent.
+
+5. Prepare and submit statistical reports on schedule, and collaborate with the production, sales, logistics, and finance departments to reconcile data.
+
+6. Organize, archive, and maintain statistical documents, reports, and ledgers to ensure they remain accessible and traceable.
+
+7. Perform other statistics-related tasks as assigned by management.
+
+Job Requirements
+
+1. At least 1 year of experience in data statistics; prior experience in the mining, logistics, or manufacturing sectors is preferred.
+
+2. Proficient in office software, with the ability to use standard functions, data filtering, and pivot tables for data organization and reconciliation.
+
+3. Meticulous and responsible, with a keen sensitivity to data and a strong commitment to accuracy and verification.
+
+4. Possess strong communication and coordination skills, with the ability to effectively interface with on-site operations, weighbridge stations, loading teams, and other relevant departments.
+
+5. Able to adapt to a mine-site working environment; must demonstrate resilience under pressure and a strong sense of responsibility.",2026-12-01T17:02:20
+js-95657084,jobstreet,https://id.jobstreet.com/id/job/95657084,Data Analytics,Lion Parcel,"Kalideres, Jakarta Raya, Indonesia",28 hari yang lalu,Data Scientist,"Deskripsi Pekerjaan
+
+Analyze large datasets to identify and find insights for the product and business team
+Collaborate with cross-functional teams to understand business pain points and explore opportunities for data analytics applications and data-driven solutions
+Prototyping, developing, and deploying advanced analytic data models or machine learning solutions to production by collaborating with software developers and engineers
+Presenting data insights or analytical findings to stakeholders with clear business narratives and actionable recommendations
+As a proactive and self-starter mindset person with a desire to keep updated with new technologies and implement it to generate new insight.
+Kualifikasi Minimum
+
+A minimum of a Bachelor's degree in Data Science, Statistics, Computer Science, or related field
+Min. 2 years of experience in data science or a related field
+Proven track record of developing and implementing machine learning algorithms
+Proficiency in programming languages such as SQL, Python, and R
+Familiarity with business intelligence tools like Tableau, Power BI, QuickSight, etc
+Experience developing AI products is a plus (e.g NLP, TensorFlow)",2026-12-01T17:02:20
+js-95910114,jobstreet,https://id.jobstreet.com/id/job/95910114,DATA ANALYST STAFF,"PT Delta Giri Wacana, Tbk.","Jakarta Utara, Jakarta Raya, Indonesia",15 hari yang lalu,Data Scientist,"REQUIREMENT/ KRITERIA:
+
+Strong mathematical skills to help collect, measure, organize and analyze data
+
+Technical proficiency regarding database design development, data models, techniques for data mining, and segmentation.
+
+Experience in handling reporting packages
+
+Problem-solving skills
+
+Accuracy and attention to detail
+
+Adept at queries, writing reports, and making presentations
+
+Verbal and Written communication skills
+
+Proven working experience in data analysis
+
+JOB DESCRIPTION/ TANGGUNG JAWAB:
+
+Using automated tools to extract data from primary and secondary sources
+
+Processing data and fixing errors and related problems
+
+Developing and maintaining databases, data systems – reorganizing data in a readable format
+
+Performing analysis to assess quality and meaning of data
+
+Filter Data by reviewing reports and performance indicators to identify and correct problems
+
+Using statistical tools to identify, analyze, and interpret patterns and trends in complex data sets that could be helpful for the diagnosis and prediction
+
+Assigning numerical value to essential business functions so that business performance can be assessed and compared over periods of time.
+
+Analyzing local, national, and global trends that impact both the organization and the industry
+
+Preparing reports for the management stating trends, patterns, and predictions using relevant data
+
+Working with management heads to identify process improvement opportunities
+
+Preparing final analysis reports for the stakeholders to understand the data-analysis steps, enabling them to take important decisions based on various facts and trends.",2026-12-01T17:02:20
+js-95795475,jobstreet,https://id.jobstreet.com/id/job/95795475,Staff Data Analyst,PT Lamcos Mitra Jaya,"Jakarta Utara, Jakarta Raya, Indonesia",21 hari yang lalu,Data Scientist,"Deskripsi Pekerjaan :
+
+Melakukan pengumpulan data dan mapping data yang berhubungan dengan sales & stock
+
+Melakukan pengumpulan data eksternal untuk research kebutuhan support marketing & sales
+
+Membuat report / dashboard dari hasil pengolahan data penjualan dan data stock cabang
+
+Melakukan monitoring dan check data incentive salesman, supervisor dan branch manager cabang
+
+
+Kualifikasi :
+
+Pendidikan minimal S1 jurusan Teknologi Komputer / Statistika / Matematika
+
+Pengalaman minimal 1 tahun sebagai Staff Marketing Analyst / Data Analyst di perusahaan Retail / FMCG
+
+Advance dalam menggunakan MS. Office Excel (Formula Komplek, Pivot, Slicer dan Macro)
+
+Nilai plus mengerti SQL, Query, BI Tools (Power BI, Data Studio, Tablue, Metabase, Googlet Analystic)
+
+Mengerti Data Pipeline, Database / Struktur Data
+
+Memahami alur proses data dan terbiasa mengelola banyak data
+
+Memiliki kemampuan Visualisasi
+
+Bersedia ditempatkan di Kelapa Gading - Jakarta Utara",2026-12-01T17:02:20
+js-96178482,jobstreet,https://id.jobstreet.com/id/job/96178482,Senior Data Scientist,PT. IDX CONSULTING,"Jakarta Raya, Indonesia",15 hari yang lalu,Data Scientist,"id/x partners is looking for talented and creative Senior Data Scientists to work on cutting edge machine learning models. Ideal candidate should be highly skilled in all aspects of data analytics, including processing, mining, model generation, and visualization. The candidate must possess excellent written and verbal communication skills with the ability and knowhow to collaborate effectively with domain experts and IT leadership team. Ultimately, we are after someone who is flexible, fast learner, result-focused, innovative, and enjoying data.
+
+Responsibilities
+
+Well versed with Data Science and Machine learning based solutions and frameworks
+Work on a large dataset on financial services domain, do number crunching, need to see through the data and analyze it to find conclusion.
+Gather, manage, and scrub data collected from various data platforms, to be used as training and test data to develop the ML System.
+Ability to interpret the logical side of the data, demonstrate expertise in advanced analytics and support analytics project implementation.
+Collaborate with Data Engineer and other Business Unit Leads to determine the system technical and functional specification.
+Researching & Development on how to improve models, by using vast amount and unique set of data.
+Requirements
+
+Preferably Bachelor’s Degree in mathematics, computer science, statistics, engineering, and related major
+Have more than 3 years of experience as Data Scientist
+Experience in leading team or project
+Passionate about Machine Learning and be an expert with Auto ML, ML Ops, and data science on ML platform.
+Good in applying statistics skills, such as distributions, statistical testing, regression, etc.
+Data-oriented personality and has passion in big data.
+Solid analytical and problem-solving skills to create data-driven insights.
+Excellent communication skills both verbal and written.
+Exceptional at collaborating with both technical and business people.
+Highly organized with a strong eye for detail
+We offer:
+
+Attractive salary including THR
+Work in dynamic environment
+Health Insurance (after passing 3-month probation)
+Work in a startup with rapid innovation and experimentation
+Out-of-town, transportation and mobile phone allowance
+Quarterly company gathering
+Annual company outing within Indonesia and ASEAN region
+
+We will give you chance to grow, and if you demonstrate high performance during 1-year contract based, you will be promoted to permanent employee and entitled annual performance bonus for the next year.",2026-12-01T17:02:20
+js-95840989,jobstreet,https://id.jobstreet.com/id/job/95840989,Machine Learning Engineer,PT SEDAAP SEJAHTERA BERSAMA,"Karanganyar, Jawa Tengah, Indonesia",21 hari yang lalu,Data Scientist,"Description
+
+Job Description
+
+• Mengembangkan dan mengelola pipeline data (ETL) yang mendukung pelatihan dan inferensi model AI.
+• Berkoordinasi dengan Supervisor Software dalam integrasi model AI ke dalam aplikasi dan sistem SSB.
+• Mengidentifikasi dan memetakan use case AI yang bernilai tinggi bagi bisnis SSB bersama Manager Digital Transformation.
+• Menyusun dokumentasi teknis: model card, pipeline documentation, dan user guide solusi AI.
+• Mengikuti perkembangan teknologi AI terkini dan merekomendasikan adopsi teknologi yang relevan kepada Manager.
+• Merancang, mengembangkan, dan melatih model machine learning untuk prediksi demand, forecast penjualan, dan analitik outlet.
+• Berkoordinasi dengan Supervisor Data Management dalam pengelolaan data training dan data pipeline.
+• Mengimplementasikan solusi Natural Language Processing (NLP) untuk chatbot, analisis ulasan pelanggan, dan asisten digital.
+• Mengeksplorasi penerapan computer vision untuk quality control produk dan monitoring outlet.
+• Melakukan evaluasi performa model secara berkala dan melakukan retraining apabila diperlukan.
+
+Job Requirement
+
+Job Requirement
+
+• Pendidikan minimal S1
+• Min. S1 Informatika atau bidang terkait.
+• Jurusan pendidikan salah satu dari: Informatika
+• Memahami framework AI seperti TensorFlow, PyTorch, atau sejenisnya.
+• Menguasai bahasa pemrograman dan memahami konsep AI/Machine Learning.
+
+Nilai Plus : 
+• Memiliki portofolio atau pengalaman di bidang AI menjadi nilai tambah.
+• Familiar dengan ekosistem teknologi Generative AI (LLM, Ollama, LangChain, dll.) dan pengembangan API menjadi nilai tambah.
+
+""HiredToday adalah situs lowongan kerja terpercaya di Indonesia sejak 2016, yang telah membantu ribuan orang mencari kerja melalui kolaborasi dengan ratusan perusahaan dari berbagai industri. HiredToday menawarkan lowongan kerja eksklusif yang mendukung aspirasi karier Anda""
+
+""Pihak HiredToday.com dan Perusahaan tidak akan meminta biaya dalam bentuk apapun pada saat melakukan proses recruitment. Mohon segera melaporkan kepada kami, apabila Anda jika pada saat diundang untuk interview dan diminta untuk melakukan pembayaran dengan sejumlah uang.""
+
+""HiredToday.com and the Company will not ask for any form of payment during the recruitment process. Please report to us immediately, if you are invited for an interview and asked to make a payment with a sum of money.""",2026-12-01T17:02:20
+js-95927843,jobstreet,https://id.jobstreet.com/id/job/95927843,Senior Data Analyst,PT Trinusa Travelindo,"Banten, Indonesia",14 hari yang lalu,Data Scientist,"Job Description
+
+We are looking for a Senior Data Analyst to be a key thinking partner for business stakeholders and product teams across our business and product domains. You will use data to drive insights, guide decisions, and make actionable recommendations that shape our products and business strategy. You will own analytical problems from start to finish, set a high bar for analytical rigor, and mentor other analysts. Your key responsibilities will include:
+
+Data foundations: Design, test, and work with Product Engineering and Data Engineering to enable, extract, and enrich data and data pipelines.
+Reporting: Design, build, and share dashboards and other self-serve data products that help stakeholders track business performance, explore data, and get quick insights.
+Analysis: Lead descriptive and diagnostic analyses that turn findings into clear, actionable insights about the business.
+Experimentation: Design, analyze, and share experiments and causal-impact studies that test hypotheses, variants, and initiatives, and recommend the best option based on the right success metrics.
+Modeling: Develop supervised and unsupervised models and work with Product Engineering, Machine Learning Engineers, and Data Scientists to deploy them where they improve business performance.
+Leadership: Shape the analytics roadmap with stakeholders, influence decisions with data storytelling, and coach junior analysts.
+
+Job Requirements
+
+Bachelor's or Master's degree in Statistics, Mathematics, Physics, Computer Science/Informatics, Engineering, Economics, or a related field.
+5+ years of full-time experience as a data analyst, data scientist.
+5+ years of hands-on experience with SQL, spreadsheets, and R or Python.
+Strong experience building dashboards with BI or data visualization tools such as Tableau, Looker Studio, or Domo.
+Proven experience designing and analyzing statistical experiments or A/B tests.
+Strong communication, presentation, and storytelling skills, with a track record of influencing senior stakeholders.
+High curiosity and a genuine passion for data, analysis, and insights.
+Experience developing supervised or unsupervised models
+Experience with cloud platforms such as GCP, AWS, or Azure is a plus.",2026-12-01T17:02:20
+js-96135609,jobstreet,https://id.jobstreet.com/id/job/96135609,Data Analyst,CV Cahaya maju,"Surabaya, Jawa Timur, Indonesia",5 hari yang lalu,Data Scientist,"Pendidikan minimal S1 Matematika, Statistika, Teknik Informasi, Sistem Informasi, Ekonomi, atau bidang terkait
+
+Memiliki pemahaman kuat tentang konsep dasar statistika (distribusi, uji hipotesis, regresi, dan probabilitas)
+
+Mampu menggunakan SQL serta Phyton atau R
+
+Terbiasa menggunakan tools seperti Tableau, Google Data Studio (Looker), dsb
+
+Mampu mengoperasikan Microsoft Excel (pivot, table, vlookup, dsb)
+
+Mampu mengolah data besar
+
+Sangat teliti dalam memvalidasi data",2026-12-01T17:02:20
+js-95938543,jobstreet,https://id.jobstreet.com/id/job/95938543,Solution Architect - Platform Technology,PT IT Group Indonesia,"Tangerang, Banten, Indonesia",14 hari yang lalu,Data Scientist,"SOLUTION ARCHITECT
+Job Description
+
+We are looking for a passionate, innovative, and technology-driven individual to join our team as a Solution Architect.
+
+This position offers an exciting opportunity to participate in conceptualizing, designing, and developing innovative enterprise technology products by combining leading enterprise technologies, open-source platforms, and emerging Artificial Intelligence (AI) capabilities.
+
+The role will focus on exploring how different technologies can be integrated into a unified, intelligent, scalable, and enterprise-ready solution. The successful candidate will leverage AI not only as a potential component of the product but also as an enabler to accelerate product research, design, development, automation, and testing.
+
+We welcome fresh graduates and young technology enthusiasts who have a strong interest in AI, enjoy experimenting with emerging technologies, and have the passion to turn innovative ideas into working applications or prototypes.
+
+Key Responsibilities
+
+1. Product Architecture & Solution Design
+
+Participate in conceptualizing and designing new enterprise technology products.
+
+Research and evaluate existing technologies to identify suitable components for product development.
+
+Explore opportunities to combine different technologies and platforms into integrated solutions.
+
+Translate business requirements and product concepts into technical designs and architectures.
+
+Develop and validate Proofs of Concept (PoCs) and prototypes.
+
+2. AI Research & Development
+
+Explore and leverage AI technologies to accelerate product design, development, and implementation.
+
+Experiment with Generative AI, Large Language Models (LLMs), AI Agents, and Retrieval-Augmented Generation (RAG).
+
+Identify opportunities to incorporate AI capabilities into enterprise technology products.
+
+Utilize AI-powered development tools to improve software engineering productivity.
+
+Research and evaluate emerging AI technologies, frameworks, and development methodologies.
+
+3. Enterprise Technology Integration
+
+Explore integration opportunities between different enterprise technology platforms and solutions.
+
+Understand and work with technologies covering operating systems, infrastructure, containerization, DevSecOps, databases, software testing, API management, and automation.
+
+Participate in designing integration frameworks, APIs, and application architectures.
+
+Help ensure that integrated solutions are scalable, secure, and maintainable.
+
+4. Technology Research & Innovation
+
+Continuously research emerging technologies, particularly AI and enterprise IT solutions.
+
+Evaluate new tools, frameworks, and platforms for potential adoption.
+
+Participate in technical discussions, brainstorming, and product development initiatives.
+
+Collaborate with developers, engineers, and other technical teams to transform ideas into practical solutions.
+
+Qualifications
+
+Bachelor's degree or final-year student in Computer Science, Information Technology, Software Engineering, Computer Engineering, or a related field.
+
+Fresh graduates are welcome to apply.
+
+Good understanding of Artificial Intelligence, particularly AI Agents and LLMs.
+
+Basic knowledge of programming, preferably Python, and software development concepts.
+
+Understanding of APIs, databases, and application architecture.
+
+Good command of written and spoken English.
+
+Strong analytical, problem-solving, and communication skills.
+
+Self-motivated, positive attitude, curious, innovative, proactive, and enthusiastic about exploring new technologies.
+
+Committed to continuous learning and staying up to date with the latest trends, tools, and best practices.
+
+Ability to work in a deadline-focused environment, consistently producing deliverables within agreed-upon timeframes.
+
+Practical experience developing AI-related applications, prototypes, academic projects, or PoCs is highly desirable.
+
+Preferred Qualifications
+
+Experience with AI frameworks such as LangChain, LangGraph, LlamaIndex, or Hugging Face.
+
+Familiarity with AI Agents and local LLM deployment.
+
+Exposure to Linux, Kubernetes, Docker, GitLab, databases, API management, and cloud technologies.
+
+A portfolio of AI-related projects or working prototypes.
+
+Participation in AI-related competitions, hackathons, or technology communities.",2026-12-01T17:02:20
+js-95589863,jobstreet,https://id.jobstreet.com/id/job/95589863,Data Scientist,PT WEGO MEDIKA INDONESIA,"Jakarta Raya, Indonesia",30+ hari yang lalu,Data Scientist,"We’re on a mission to help people discover the real value of travel — to inspire, to give more reasons, to make it easy — for you to go. Our company was founded back in 2005, and since then, we’ve imagined and created some of the most well-loved products for travelers all around the world.
+
+Today, Wego is used by millions of people every month — people who travel for adventure, work, family, and for many other reasons. That’s why we work tirelessly to make your experience of planning & booking flights, hotels, and trips as seamless as possible.
+Team Description:
+
+You'll join Wego's Data Analytics & Data Science team, which works across our Flights and Hotels products, from the metasearch marketplace and ad units to our OTA business, in markets worldwide.
+
+Our roadmap has more high-impact projects than ever, and we're growing the team to deliver the core Flights and Hotels work that needs strong data science and statistical skills.
+
+The Role:
+
+You will build statistical models that guide pricing, bidding and conversion decisions across Wego's metasearch marketplace and our hotel and flight products. Causal inference is central to the role: you'll separate the effect of a decision from changes in users, markets and measurement.
+
+We value modeling experience from risk, insurance, actuarial or other fields where calibrated probabilities and uncertainty affect real decisions. You'll own the statistical reasoning, validation and interpretation, and partner with engineering to put models into production.
+
+What you will be working on:
+
+Designing experiments and quasi-experimental analyses that show the real effect of pricing, bidding and conversion decisions
+
+Estimating price response and gain/loss tradeoffs, and turning them into pricing and bidding decisions with clear objectives and constraints
+
+Building calibrated probability models that hold up under sparse data and changing conditions
+
+Finding opportunities in product behavior and business performance, and carrying them through to an evaluated outcome
+
+Core Responsibilities:
+
+Make identification assumptions explicit, test their plausibility and explain what the evidence supports
+
+Quantify uncertainty using scenario analysis and sensitivity checks
+
+Compare methods against useful baselines and check calibration, bias and stability across segments
+
+Distinguish predictive performance from evidence about the effect of a decision
+
+Partner with engineers to ship models, define monitoring and investigate performance changes
+
+Document assumptions and limitations so others can use models correctly
+
+Validate the value of new opportunities with stakeholders and define success upfront
+
+Help analysts and product teams frame testable questions, and explain uncertainty and tradeoffs in practical terms
+
+Skills and experience:
+
+3–8 years of experience in data science, applied statistics or a related field, with practical experience in causal inference
+
+Strong grounding in experimental and quasi-experimental design, probability calibration and statistical model evaluation
+
+A record of using models to inform decisions and evaluate their impact
+
+Experience developing models for production and working with engineers on deployment and monitoring
+
+Fluency in SQL and Python
+
+Practical experience with causal inference and Bayesian modeling, including confounding, selection effects and limited data
+
+Ability to choose interpretable statistical methods that fit the problem and explain their assumptions
+
+Experience with cloud platforms for data access, model development and deployment
+
+Fluency with AI coding and analysis tools, such as Claude Code or Codex, combined with independent statistical judgment
+
+You spot worthwhile problems without waiting to be assigned, validate why they matter and own the solution through to measurable impact
+
+You align priorities with stakeholders, then work independently through ambiguity and missing context
+
+You use AI fluently but own the output: you check generated analysis against the data and challenge a convincing result when the evidence doesn't support it
+
+You make analyses reproducible and own defects in the models and conclusions you deliver
+
+You communicate with precision, share knowledge and learn new domains quickly
+
+Additional Info:
+
+Experience with risk or actuarial modeling, insurance analytics or comparable work involving uncertainty and decision consequences is a strong plus
+
+Travel, pricing, marketplace, ranking or personalization experience is a plus",2026-12-01T17:02:20
+js-96226214,jobstreet,https://id.jobstreet.com/id/job/96226214,AI & Data Optimization,PT Main Games Indonesia (Jakarta),"Jakarta Selatan, Jakarta Raya, Indonesia",1 jam yang lalu,Data Scientist,"Responsibility:
+
+Data Gathering & Labeling: Improve AI by collecting and labeling gameplay data, identifying key moments, and ensuring accurate highlight detection.
+
+Product Testing: Test Eklipse.gg across games, platforms, and devices to identify bugs and improve AI-driven highlights.
+
+AI Performance Evaluation: Analyze AI-generated highlights for accuracy and relevance, and provide feedback for improvement.
+
+Prompt Engineering: Optimize AI prompts for creating high-quality content tailored to platforms like TikTok and YouTube.
+
+Collaboration: Work with other teams (Data, Marketing, AI) on data tasks, testing, and platform optimization.
+
+Automation: Streamline processes by automating data handling, testing, and maintenance tasks.
+
+
+
+
+Qualifications: 
+
+Bachelor's Degree in Computer Science, Informatics, Math, Statistics and related field.
+
+Proficiency in English is a must, as this role requires collaboration with a global team.
+
+Fresh Graduates or 1 year experience are welcome.
+
+Passionate about gaming, streaming, and online content creation.
+
+Strong analytical and problem-solving skills. 
+
+Detail-oriented and highly organized.
+
+Basic understanding of data analysis and manipulation.
+
+Basic programming/scripting skills (Python or similar preferred) for automation tasks are a plus.
+
+Familiarity with AI concepts and machine learning is highly advantageous.
+
+Excellent communication and teamwork skills.
+
+Ability to work independently and as part of a collaborative team.",2026-12-01T17:02:20
+js-94956293,jobstreet,https://id.jobstreet.com/id/job/94956293,Senior Data Scientist - Lending,GoTo Financial,"Jakarta Raya, Indonesia",30+ hari yang lalu,Data Scientist,"What You Will Do
+
+Drive End-to-End Impact: Take complete ownership of the machine learning lifecycle. You will conceptualize, build, deploy, and monitor data models that directly influence key business metrics and bottom-line results.
+Innovate Credit Risk Strategy: Lead the development of advanced consumer credit risk models. Apply rigorous statistical analysis and ML techniques to optimize lending decisions, balance risk, and fuel sustainable business growth.
+Partner with Product & Business: Act as a strategic bridge between data and business strategy. Collaborate closely with cross-functional teams to translate ambiguous business challenges into scalable, production-ready data science solutions.
+Champion Technical Excellence: Set the standard for robust model evaluation and clear documentation. You will advocate for data science best practices and distill complex technical concepts into actionable insights for non-technical leadership.
+
+
+What You Will Need
+
+Bachelor degree or above in science and engineering related majors such as statistics, mathematics, physics, computer science, etc.
+At least 3 years of hands-on experience in building, evaluating, and monitoring credit risk models.
+Excellent understanding of machine learning techniques and algorithms.
+Comfortable using Python, SQL, and UNIX Shell.
+Understand business concerns and formulate them as technical problems that can be solved using data and math/stats/ML.
+Self-driven and entrepreneurial with a strong sense of ownership, and thrive in a fast-paced environment.
+Good communication skills and ability to present technical concepts to a non-technical audience.
+Able to write model documentation clearly and concisely and support recommendations with research and data.
+
+
+
+About the Team
+
+Our team leverages big data from the GoTo universe, as well as external data, to build various predictive models to support the risk strategy team in real-time credit underwriting and management of the customer lifecycle Cicil (BNPL) and Pinjam (cash loans) products. As our model scores are key inputs to risk decisioning (e.g. approval/rejection of loans, credit limit adjustments), we are also able to see the direct impact of our models on the business and our customers.
+
+We are a growing team and are constantly looking for opportunities to use data science to enhance our credit and fraud risk management capabilities. We are focused on growth and efficiency. We are all about open knowledge sharing and self-improvement. We believe that “Data Science is a team sport.”
+
+About GoTo Group
+
+GoTo is the largest digital ecosystem in Indonesia. GoTo's mission is to 'empower progress' by offering technology infrastructure and solutions that help everyone to access and thrive in the digital economy.
+
+The GoTo ecosystem provides a wide range of services, including mobility, delivery, payments, financial services, and technology solutions for merchants. The ecosystem also provides e-commerce services through Tokopedia and banking services through its partnership with Bank Jago.
+
+About Gojek 
+
+Gojek is Southeast Asia’s leading on-demand platform and pioneer of the multi-service ecosystem with over 2.5 million driver partners across the regions offering a wide range of services such as transportation, food delivery, logistics and more. With its mission to create impact at scale, Gojek is committed to resolving consumer problems and raising standards of living by connecting consumers to the best providers of goods and services in the market.
+
+About GoTo Financial
+
+GoTo Financial accelerates financial inclusion through its leading financial services and merchants solutions. Its consumer services include GoPay and GoPayLater and serve businesses of all sizes through Midtrans, Moka, GoBiz Plus, GoBiz, and Selly. With its trusted and inclusive ecosystem of products, GoTo Financial is open to new growth opportunities and aims to empower everyone to Make It Happen, Make It Together, Make It Last.
+
+GoTo and its business units, including Gojek and GoToFinancial (""GoTo"") only post job opportunities on our official channels on our respective company websites and on LinkedIn. GoTo is not liable for any job postings or job offers that did not originate from us. You should conduct your own due diligence to prevent being victims of any fake job scams, if they did not originate from GoTo's official recruitment channels.
+
+#LI-ONSITE",2026-12-01T17:02:20
+js-95964538,jobstreet,https://id.jobstreet.com/id/job/95964538,Service Data Analyst (Mandarin Speaker),PT. XCMG GROUP INDONESIA - 徐工印尼公司,"Jakarta Utara, Jakarta Raya, Indonesia",13 hari yang lalu,Data Scientist,"Key Responsibilities:
+
+Develop and maintain a regional service indicator data dashboard.
+
+Maintain service information data and make real-time adjustments based on the actual business situation.
+
+Submit work orders to address information and data issues in the Zhakou region.
+
+Coordinate with service and sales teams to ensure data accuracy and timely reporting.
+
+Requirements:
+
+Bachelor's degree or above, preferably in IT, Computer Science, Statistics, Data Analytics, or related fields.
+
+Proficient in using BI data software (Power BI / Tableau / FineBI) and advanced Excel.
+
+Proficient in Chinese (Mandarin) listening, speaking, reading, and writing (Indonesian citizen with excellent Mandarin communication skills)
+
+Work diligently, meticulously, and with a strong sense of responsibility.
+
+Able to work under pressure and respond quickly to data changes.
+
+Experience working in a Chinese company or heavy equipment / automotive industry will be point plus
+
+Full WFO, placement at Marunda Office, Cilincing, Jakarta Utara",2026-12-01T17:02:20
+js-95494262,jobstreet,https://id.jobstreet.com/id/job/95494262,Data Scientist,PT Modal Rakyat Indonesia,"Setiabudi, Jakarta Raya, Indonesia",30+ hari yang lalu,Data Scientist,"Menguasai bahasa pemrograman Python dan R
+Menguasai Microsoft Excel, CSV dan Macro
+Menguasai RDBMS database yakni MySQL, PostgreSQL dan Microsoft SQL Server
+Menguasai No SQL database dan storage yakni MongoDB dan Redis
+Memahami Dashboard Metabase, Power BI dan Tableau
+Memiliki pengetahuan yang baik dalam bidang matematika dan statistik
+Memiliki pengalaman dalam bidang yang sama minimal 2 tahun
+Minimal lulusan Sarjana S1 atau lebih tinggi",2026-12-01T17:02:20
+js-95846356,jobstreet,https://id.jobstreet.com/id/job/95846356,Data Analyst,PT Indowooyang,"Cirebon, Jawa Barat, Indonesia",19 hari yang lalu,Data Scientist,"Lulusan: Matematika & Fisika
+
+Memahami IT & Programmer
+
+Mengumpulkan data operasional dari seluruh departemen perusahaan
+
+Memeriksa keakuratan, kelengkapan, dan konsistensi data
+
+Mengolah data menjadi laporan yang sistematis dan informatif
+
+Menganalisis tren, pencapaian KPI, serta penyimpangan dari target
+
+Membuat dashboard monitoring kinerja perusahaan
+
+Memberikan rekomendasi perbaikan berdasarkan hasil analisis data
+
+Melakukan monitoring dan evaluasi terhadap efektivitas proses bisnis
+
+Menyediakan laporan berkala untuk kebutuhan manajemen",2026-12-01T17:02:20
+js-96150616,jobstreet,https://id.jobstreet.com/id/job/96150616,Data Engineer,PT Optus Solution,"Tanah Abang, Jakarta Raya, Indonesia",4 hari yang lalu,Data Scientist,"Optus Solution provide consulting services that specializes in utilizing data mining solutions combined with an integrated risk management and marketing discipline to help clients optimize the portfolio profitability and business process. We want you to be part of our team, in which you will play a major role helping us to fundamentally aspect of our solutions.
+
+As a you needed for this position, you will have the opportunity to build effective and efficient process for our software solutions.
+
+You will be responsible:
+
+
+Working in a project team to solve data issues from quality, integration to transformation. Variety of projects with structured and unstructured data types on many technologies and/or platforms.
+
+Perform ETL (Extract, Transform, Load)
+Models data structure from product needs to database tables
+Perform query testing on large datasets, and define the best practices of data query style to meets business requirement
+Define best practices for data migration and convertion
+Requirements:
+
+D3/S1 graduate from reputable university in IT or IS majors
+Minimum GPA of 3.0
+Experience in SSIS, Talend, Data Stage or other data integration tools
+Knowledge in Data Warehouse & Big Data is a plus
+Fast learner and hard working
+Strong analytical skill
+Able to speak/write in English
+Preferred 2 year or more of relevant working experience.
+We offer:
+
+Attractive salary including THR
+Work in dynamic environment
+Health Insurance (after passing 3-month employment)
+Work in a startup with rapid innovation and experimentation
+Out-of-town, transportation and mobile phone allowance
+Quarterly company gathering
+Annual company outing within Indonesia and ASEAN region
+
+We will give you chance to grow, and if you demonstrate high performance during 1-year contract based, you will be promoted to permanent employee and entitled annual performance bonus for the next year.
+
+Next step!
+
+
+If you think you are the right person for this position, then we want to hear from you. Please email us your CV/resume or portfolio",2026-12-01T17:02:20
+js-96096224,jobstreet,https://id.jobstreet.com/id/job/96096224,Data Engineer,PT Indonesia Indicator,"Kecamatan Tangerang, Banten, Indonesia",19 hari yang lalu,Data Scientist,"We’are looking junior-level Data Engineer to join our team
+
+Indonesia Indicator is a company focused on decision-making and data. The page states: “A place where you grow, learn, and forge meaningful connections.” The company says it empowers people to revolutionize decision making, enabling them to confidently and precisely navigate challenges.",2026-12-01T17:02:20
+js-95819610,jobstreet,https://id.jobstreet.com/id/job/95819610,Data Analyst,PQM Consultants,"Jakarta Pusat, Jakarta Raya, Indonesia",20 hari yang lalu,Data Scientist,"PQM Consultants is the leading consulting, training, and research institution specializing in productivity and quality improvement through people.
+
+Founded in 1987, PQM Consultants has a proven track record of success in working with clients from various industries to align their people and processes to compete through high speed, excellent quality, and low cost.
+
+To support the growth of our business, we are looking for : Data Analyst
+
+
+
+
+About the role
+
+Join the team as a Data Analyst and help transform data into actionable insights that support informed business decisions. You will manage and maintain databases, prepare structured datasets, develop reporting workflows, and collaborate with multiple departments to improve data-driven initiatives.
+
+Roles & Responsibilities :
+
+Managing and maintain database
+
+Interpret data and analyse result using advanced excel and statistical methods to uncover actionable insights
+
+Built ETL workflows (Extract, Transform, Load) to deliver structured datasets for reporting and dashboarding
+
+Updating database by collaborating with other departments
+
+Preparing data to be used by other departments
+
+Propose initiatives actions based on historical data
+
+Make database report progress regularly
+
+Requirements :
+
+Bachelor Degree in related field study from reputable university with GPA min. 3,00.
+
+Minimum 1 year experience, has experience in data analytic is an advantage
+
+Technical Skill : Advance Excel, Google Spreadsheet, Query & SQL
+
+Preferably has understanding in data analysis tools
+
+Strong analytical, problem solving, critical thinking and decision making skills
+
+Excellent interpersonal skills and enjoy dealing with people
+
+Innovative with fresh ideas
+
+Proactive and high initiative
+
+Leadership experience in student organization or other non-curricular activities
+
+Previous internship experience is an asset
+
+Fluent in English, both oral and written.
+
+Able to work personally as well as in a team",2026-12-01T17:02:20
+js-95471791,jobstreet,https://id.jobstreet.com/id/job/95471791,Data Scientist (Product Analytics) - Financial Services,PT Solusi Transportasi Indonesia,"Jakarta Raya, Indonesia",30+ hari yang lalu,Data Scientist,"Company Description
+
+
+About Grab and Our Workplace
+
+Grab is Southeast Asia's leading superapp. From getting your favourite meals delivered to helping you manage your finances and getting around town hassle-free, we've got your back with everything. In Grab, purpose gives us joy and habits build excellence, while harnessing the power of Technology and AI to deliver the mission of driving Southeast Asia forward by economically empowering everyone, with heart, hunger, honour, and humility.
+
+Job Description
+
+
+Get to Know the Team
+
+GrabFin Analytics team supports the GFin product and business organisations, across Payments, Lending, Insurance, and Kios. As a Senior Data Scientist (Analytics), you will be part of the Lending tech family where we strive to be the best FinTech company in the region. Our team is focused on understanding user experiences and partnering with Business, Product, Design, and Tech teams to achieve the right outcomes. We are integral to product development, from understanding user journeys with UX designers, to developing hypotheses, through to post-rollout optimisation.
+
+Get to Know the Role
+
+In this role, you'll partner closely with Product Managers to turn product and business questions into clear hypotheses, thoughtfully designed experiments, and actionable insights. You'll build a deep understanding of users—their needs, pain points, and behaviours—while keeping business goals in view. As a strategic analytics partner throughout the product development lifecycle, you'll support teams from early ideation through execution, helping shape product direction and prioritize features based on evidence and expected impact.
+
+The Critical Tasks You Will Perform
+
+Partner with cross-functional teams to identify data requirements and design innovative analytical solutions or insights to address complex challenges effectively.
+Conduct in-depth analyses of operational data, including business/impact analysis and text analysis, to identify areas for improvement and process optimization.
+Develop dashboards to monitor the performance of Grab Support operations, support specialists, and the business overall.
+Utilize advanced statistical and machine learning techniques, such as quasi-experimental methods, NLP & LLM, to analyze large datasets and derive meaningful insights that drive business decisions, improve support performance, and mitigate risks.
+Stay up-to-date with industry trends, emerging technologies, and best practices in analytics and data science, leveraging this knowledge to enhance the organization's data-driven capabilities.
+Collaborate with data engineering teams to ensure data quality, integrity, and accessibility, while building data pipelines and infrastructure for analytics projects.
+Communicate complex analytical findings to all stakeholders, including senior management, through concise reports, presentations, and visualizations.
+Qualifications
+
+
+What Essential Skills You Will Need
+
+A minimum of Bachelor's degree in Analytics, Statistics, or Engineering or any related field.
+At least 2+ years of experience in Analytics, Business Intelligence, or Data Science roles, preferably in an Internet or ""Direct-to-Consumer"" company with large, complex, high-velocity data.
+Proficiency in Big Data technologies such as Spark, PySpark, and Databricks.
+Strong foundation in data query/manipulation using SQL and data visualization tools like Power BI.
+Experience in Snowflake and multidimensional modeling .
+Additional Information
+
+
+Life at Grab
+
+We care about your well-being at Grab, here are some of the global benefits we offer:
+
+We have your back with Term Life Insurance and comprehensive Medical Insurance.
+With GrabFlex, create a benefits package that suits your needs and aspirations.
+Celebrate moments that matter in life with loved ones through Parental and Birthday leave, and give back to your communities through Love-all-Serve-all (LASA) volunteering leave
+We have a confidential Grabber Assistance Programme to guide and uplift you and your loved ones through life's challenges.
+Balancing personal commitments and life's demands are made easier with our FlexWork arrangements such as differentiated hours
+
+What We Stand For At Grab
+
+We are committed to building an inclusive and equitable workplace that provides equal opportunity for Grabbers to grow and perform at their best. We consider all candidates fairly and equally regardless of nationality, ethnicity, race, religion, age, gender, family commitments, physical and mental impairments or disabilities, and other attributes that make them unique.",2026-12-01T17:02:20
+js-95655045,jobstreet,https://id.jobstreet.com/id/job/95655045,AI / Machine Learning Engineer,PT INTELIGENSIA TRANSFORMASI BANGSA,"Bandung, Jawa Barat, Indonesia","28 hari yang lalu
+•
+Segera ditutup",Data Scientist,"PT Inteligensia Transformasi Bangsa adalah perusahaan teknologi yang berfokus pada Artificial Intelligence (AI), Cybersecurity, Data, dan Digital Transformation.
+Deskripsi Pekerjaan
+
+Kami mencari AI / Machine Learning Engineer untuk merancang, mengembangkan, dan mengintegrasikan solusi AI ke dalam platform digital perusahaan. Kandidat akan terlibat dalam machine learning, analitik data, LLM/RAG, dan sistem rekomendasi.
+
+Tanggung Jawab
+
+·         Mengembangkan model Machine Learning untuk analisis dan prediksi berbasis data.
+
+·         Melakukan data preprocessing, feature engineering, dan model evaluation.
+
+·         Mengembangkan fitur AI untuk aplikasi web dan platform digital.
+
+·         Mengembangkan atau mengintegrasikan LLM dan Retrieval-Augmented Generation (RAG).
+
+·         Mengembangkan sistem rekomendasi dan intelligent analytics.
+
+·         Menggunakan Python untuk pengembangan model dan AI services.
+
+·         Membangun API untuk integrasi model AI dengan aplikasi web.
+
+·         Melakukan eksperimen, pengujian, evaluasi, dan optimasi model.
+
+·         Bekerja sama dengan Full Stack Developer dalam implementasi solusi.
+
+Kualifikasi
+
+·         Pendidikan minimal S1 Informatika, Ilmu Komputer, Data Science, atau bidang terkait.
+
+·         Pengalaman 2–5 tahun di bidang AI, Machine Learning, atau Data Science.
+
+·         Menguasai Python serta Pandas, NumPy, dan Scikit-learn.
+
+·         Memahami supervised dan unsupervised machine learning.
+
+·         Memahami data preprocessing dan model evaluation.
+
+·         Memiliki pengalaman dengan TensorFlow atau PyTorch.
+
+·         Memahami REST API dan integrasi sistem.
+
+·         Memahami konsep dasar LLM dan Generative AI.
+
+Nilai Tambah
+
+·         Pengalaman mengembangkan RAG dan semantic search.
+
+·         Familiar dengan LangChain, LlamaIndex, atau framework sejenis.
+
+·         Pengalaman menggunakan ChromaDB atau FAISS.
+
+·         Memahami PostgreSQL dan data engineering.
+
+·         Pengalaman predictive analytics atau recommendation systems.
+
+·         Familiar dengan Docker atau cloud infrastructure.
+
+Ketentuan Kontrak
+
+Posisi ini merupakan kontrak proyek selama 6 bulan. Perpanjangan kontrak dapat dipertimbangkan berdasarkan kebutuhan proyek, kinerja individu, dan kebutuhan bisnis, tetapi tidak dijamin. Kirimkan CV terbaru serta portfolio atau GitHub profile (jika tersedia) melalui JobStreet.",2026-12-01T17:02:20
+js-96117189,jobstreet,https://id.jobstreet.com/id/job/96117189,Data Analis Intern (Paid),PT Dwipakencana Lestari Prima,"Jakarta Selatan, Jakarta Raya, Indonesia",6 hari yang lalu,Data Scientist,"Kesempatan
+PT Dwipakencana Lestari Prima, mencari Data Analis Intern berbakat dan bersemangat untuk bergabung dengan tim kami di Jakarta Selatan. Sebagai Data Analis Intern, Anda akan memiliki kesempatan unik untuk mengembangkan keterampilan analisis data sambil berkontribusi pada proyek-proyek penting dalam organisasi kami. Posisi ini menawarkan pengalaman praktis dalam pemrosesan data, pengelolaan informasi, dan dukungan administrasi yang akan membangun fondasi karir Anda di bidang analisis data. Jabatan ini bersifat paruh waktu, memberikan fleksibilitas untuk menyeimbangkan pembelajaran dan pengembangan profesional Anda.
+
+Tanggung Jawab
+
+Melakukan entri data dan verifikasi akurasi informasi dalam sistem database perusahaan dengan perhatian tinggi terhadap detail.
+
+Membantu dalam pengumpulan, pengorganisasian, dan dokumentasi data dari berbagai sumber untuk mendukung analisis lebih lanjut.
+
+Memproses dan membersihkan dataset untuk memastikan kualitas dan konsistensi data yang optimal.
+
+Mendukung tim dalam pembuatan laporan dan visualisasi data dasar menggunakan tools yang tersedia.
+
+Membantu mengidentifikasi pola dan tren dalam data untuk mendukung pengambilan keputusan bisnis.
+
+Melakukan tugas administrasi pendukung termasuk pengelolaan file, dokumentasi, dan pengarsipan data.
+
+Berkolaborasi dengan anggota tim lainnya untuk memastikan semua data dikelola dengan efisien dan sesuai standar perusahaan.
+
+Persyaratan
+
+Sedang menempuh atau telah menyelesaikan pendidikan di bidang Data Science, Statistik, Administrasi, Bisnis, Teknologi Informasi, atau bidang terkait.
+
+Memiliki keterampilan dasar dalam Microsoft Excel termasuk penggunaan formula, pivot table, dan pengolahan data.
+
+Familiar dengan penggunaan aplikasi perkantoran standar seperti Microsoft Word dan aplikasi manajemen database.
+
+Memiliki kemampuan komunikasi verbal dan tulisan yang baik dalam Bahasa Indonesia dan/atau Bahasa Inggris.
+
+Menunjukkan ketelitian tinggi, perhatian terhadap detail, dan kemampuan untuk bekerja dengan data yang kompleks.
+
+Memiliki kemampuan organisasi yang baik dan dapat mengelola beberapa tugas secara bersamaan.
+
+Bersikap proaktif, cepat belajar, dan antusias terhadap pengembangan keterampilan analisis data.
+
+Pengalaman sebelumnya dalam entri data, dukungan administratif, atau peran intern terkait adalah nilai tambah.
+
+Manfaat
+
+Kompensasi upah yang kompetitif untuk posisi paruh waktu.
+
+Kesempatan untuk memperoleh pengalaman praktis yang berharga di bidang analisis data dan administrasi.
+
+Pelatihan dan bimbingan dari tim profesional yang berpengalaman.
+
+Kesempatan pengembangan keterampilan melalui keterlibatan dalam proyek-proyek nyata perusahaan.
+
+Fleksibilitas jadwal kerja yang memungkinkan Anda untuk menyeimbangkan pekerjaan dengan komitmen lainnya.
+
+Lingkungan kerja yang mendukung dengan budaya kolaborasi dan inovasi.
+
+Potensi untuk transisi menjadi posisi tetap berdasarkan kinerja dan kebutuhan perusahaan.
+
+Tentang Kami
+PT Dwipakencana Lestari Prima adalah perusahaan yang berkomitmen untuk memberikan solusi berkualitas tinggi dan layanan terbaik kepada klien kami. Dengan tim yang berdedikasi dan profesional, kami terus berinovasi dan berkembang di industri kami. Perusahaan kami menghargai integritas, keunggulan, dan kolaborasi tim dalam setiap aspek operasional kami. Kami menciptakan lingkungan kerja yang inklusif dan mendukung di mana setiap individu memiliki kesempatan untuk berkembang, belajar, dan mencapai potensi penuh mereka. Bergabunglah dengan kami dan jadilah bagian dari tim yang membuat perbedaan nyata.
+
+Cara Melamar
+Jika Anda tertarik dengan posisi ini dan memenuhi persyaratan yang disebutkan, kami mengundang Anda untuk lamar sekarang. Kirimkan CV Anda, surat lamaran, dan portofolio atau referensi yang relevan melalui portal aplikasi kami. Kami menantikan untuk mengenal Anda lebih baik dan mempertimbangkan Anda sebagai bagian dari tim PT Dwipakencana Lestari Prima'.",2026-12-01T17:02:20
+js-96087863,jobstreet,https://id.jobstreet.com/id/job/96087863,Data Analyst,PT. Prakasa Makmur Kencana,"Tangerang Selatan, Banten, Indonesia",7 hari yang lalu,Data Scientist,"Key Responsibilities
+
+Collect, integrate, and consolidate data from all company divisions to ensure accurate, consistent, and centralized data availability.
+
+Develop and maintain interactive dashboards that provide key insights into sales performance, revenue, profitability, inventory, operational productivity, and departmental KPI achievement.
+
+Conduct regular data analysis to identify business trends, sales patterns, growth opportunities, and potential issues that may impact company performance.
+
+Automate data processing and reporting using formulas in Google Sheets and Microsoft Excel to improve work efficiency.
+
+Prepare regular analytical reports (daily, weekly, and monthly) to evaluate business performance and support management decision-making.
+
+Monitor the performance of products, customers, sales channels, and distribution to identify opportunities for revenue growth, operational efficiency, and inventory optimization.
+
+Provide data-driven insights and recommendations to management and relevant departments to support business planning, strategy evaluation, and overall company performance improvement.
+
+Qualifications
+
+Minimum Diploma (D3) or Bachelor's degree (S1) in Statistics, Mathematics, Information Systems, Information Technology, Data Analytics, Industrial Engineering, or a related field.
+
+Minimum 1–2 years of experience as a Data Analyst, Reporting Analyst, Business Intelligence Analyst, or in a related role. Candidates with strong technical skills and a relevant portfolio may also be considered.
+
+Proficient in Microsoft Excel and Google Sheets, including advanced formulas and the ability to process and consolidate large datasets.
+
+Experienced in integrating and consolidating data from multiple departments or sources to produce structured and easy-to-understand reports.
+
+Strong analytical skills with the ability to present data clearly and effectively.",2026-12-01T17:02:20
+js-96090683,jobstreet,https://id.jobstreet.com/id/job/96090683,Data Scientist,PT Bagus Harapan Tritunggal,"Kemayoran, Jakarta Raya, Indonesia",30+ hari yang lalu,Data Scientist,"Data Scientist
+Data
+
+Data & AI SolutionsJakarta PusatMin. 3 Years
+
+Menganalisis dataset kompleks, merancang model machine learning prediktif, dan menghasilkan actionable insights bernilai tinggi untuk klien enterprise.
+
+Persyaratan Kunci:
+
+Lulusan S1/S2 Ilmu Data / Statistik / Matematika / Teknik Informatika
+Usia maksimal 35 tahun
+Mahir menggunakan Python (Pandas, Scikit-learn, PyTorch/TensorFlow) dan SQL
+▼ + 4 Persyaratan Lainnya
+
+Lihat Detail Lengkap",2026-12-01T17:02:20
+js-94285179,jobstreet,https://id.jobstreet.com/id/job/94285179,Data Scientist,CMLabs,"Malang, Jawa Timur, Indonesia",30+ hari yang lalu,Data Scientist,"Company Description
+
+cmlabs is a brand under PT CMLABS INDONESIA DIGITAL, specializes in the SEO field, and was established in 2019. We use to stand in a new term as Software as a Service (SaaS) and located in two big cities in Indonesia, Jakarta, and Malang. This company was initiated with an idea to help companies or enterprises increase the visibility of their brand on the internet. cmlabs serve users in SEO Consultant, Content Writing, Content Marketing, and also have a product such SERPs Tracker and SEO Tools. SEO Tools are free and available for users who focus on webmaster and SEO writing. cmlabs will expand to a bigger market to present SEO product and serve SEO activities on a global scale for enterprises.
+
+Job Description
+
+Cooperate with stakeholders to identify opportunities for business through the use of data
+Analyze the company database for optimization and improvement of the company's business
+Assess the effectiveness and accuracy of new data sources and data collection
+Develop algorithms
+Test the quality of the company model
+Develop tools to analyze and monitor data accuracy and model performance
+Qualification
+
+Experience as a Data Scientist or Data Analyst
+Experience in data mining
+Understanding of machine-learning and operations research
+Strong math skills
+Experience using business intelligence tools and statistical computer languages
+Excellent written and verbal communication skills for coordinating across teams
+Personality Trait
+
+Result oriented 
+Critical thinking
+Analytical thinking 
+Data-Driven
+Have a good endurance 
+Fast learned 
+Tend to detail
+Structural",2026-12-01T17:02:20
+js-96154862,jobstreet,https://id.jobstreet.com/id/job/96154862,Presales AI Engineer,"PT. Metrodata Electronics, Tbk","Kalideres, Jakarta Raya, Indonesia",4 hari yang lalu,Data Scientist,"Job Description
+
+
+• Work with the sales team to identify customer needs and pain points (in banking, education, healthcare, etc.) and translate them into GenAI/Agentic AI use cases with clear business value.
+• Host AI workshops and design thinking sessions with customers to facilitate discovery, ideation, use case prioritization, and the development of an AI roadmap.
+• Design AI solutions on Google Cloud: Gemini Enterprise, GE Agent Platform, RAG/knowledge assistant, AI agents, voice AI, and document AI.
+• Rapidly build end-to-end POCs/MVPs (prompts, grounding, API/telephony integration, deployment on Cloud Run) until they’re ready for demo.
+• Presenting and demonstrating GenAI solutions to audiences ranging from C-level executives to technical staff, including at events such as Solution Day.
+• Drafting technical proposals, solution architectures, and GCP sizing/cost estimates.
+
+Minimum Qualifications
+
+
+• At least 2 years of experience in AI/ML or data, preferably with Google Cloud.
+
+• Hands-on experience with Gemini models, the GE Agent Platform, Agent Builder/ADK, RAG, vector search, and prompt engineering.
+
+• Understanding of the GCP data stack (BigQuery, Cloud Storage, Looker) as the foundation for AI solutions.
+
+• Ability to code in Python and build API integrations; experience with Cloud Run or serverless is a plus.
+
+• Strong communication and sales skills: able to conduct discovery, build value propositions and business cases/ROI, handle objections, and close deals alongside the sales team.
+
+• Confident in facilitating workshops and giving presentations to audiences at various levels.
+
+• A plus: experience with voice AI (speech-to-text, Twilio/telephony), agentic workflows, or MCP.
+
+• A plus: Google Cloud certifications (Professional ML Engineer, Generative AI Leader, or Data Engineer).",2026-12-01T17:02:20
+js-96172918,jobstreet,https://id.jobstreet.com/id/job/96172918,AI Engineer,PT Autopedia Sukses Lestari Tbk.,"Jakarta Selatan, Jakarta Raya, Indonesia",4 hari yang lalu,Data Scientist,"Job Description
+
+Develop, implement, and maintain AI/ML models and solutions to support business processes and operational efficiency.
+
+Build AI-powered applications using Generative AI, Large Language Models (LLM), NLP, and machine learning technologies.
+
+Develop AI integration with internal systems, APIs, databases, and business applications.
+
+Conduct data processing, model testing, evaluation, deployment, and performance optimization.
+
+Implement prompt engineering, RAG (Retrieval-Augmented Generation), and AI agents for business use cases.
+
+Collaborate with cross-functional teams to identify business needs and develop AI-driven solutions.
+
+Requirements
+
+Bachelor's degree in Computer Science, Informatics, Information Technology, Data Science, AI, or a related field.
+
+Minimum 1 year of experience as an AI Engineer, Machine Learning Engineer, Data Scientist, or related role.
+
+Proficient in Python and familiar with AI/ML frameworks such as TensorFlow, PyTorch, or Scikit-learn.
+
+Familiar with Generative AI, LLM, prompt engineering, RAG, and AI agent development.
+
+Experience working with APIs, databases (SQL/NoSQL), and data processing.
+
+Strong analytical thinking, problem-solving skills, and ability to collaborate with cross-functional teams.",2026-12-01T17:02:20
+js-96063836,jobstreet,https://id.jobstreet.com/id/job/96063836,Data Analyst,Kay Collection,"Jakarta Barat, Jakarta Raya, Indonesia",7 hari yang lalu,Data Scientist,"Kualifikasi:
+
+Memiliki background pendidikan yang relevan yaitu Matematika, sistem informatika, dll
+
+Memiliki pengalaman min. 2 tahun sebagai Electronic Data Processing dengan system (IT EDP)
+
+Memahami dasar bahasa pemrogramman
+
+Memiliki kemampuan analisis data yang baik
+
+Memahami IT Hardware support
+
+
+
+
+Tugas & Tanggungjawab:
+
+Melakukan input, pengolahan, validasi, dan pemeliharaan data perusahaan secara akurat
+
+Memastikan sistem EDP (Electronic Data Processing) berjalan dengan baik untuk mendukung operasional perusahaan
+
+Melakukan monitoring, maintenance, dan troubleshooting terhadap sistem aplikasi perusahaan
+
+Memastikan database dan data operasional perusahaan tersimpan dengan baik serta melakukan backup secara berkala
+
+Melakukan instalasi, konfigurasi, dan pembaruan software maupun perangkat IT
+
+Membantu pengembangan dan penyempurnaan sistem sesuai kebutuhan operasional perusahaan
+
+Melakukan pengecekan sistem dan perangkat IT di toko/cabang melalui kunjungan langsung jika diperlukan
+
+Membuat laporan terkait kendala IT, hasil perbaikan, dan aktivitas maintenance sistem
+
+Berkoordinasi dengan departemen terkait untuk memastikan kebutuhan sistem dan teknologi informasi terpenuhi",2026-12-01T17:02:20
+js-91402143,jobstreet,https://id.jobstreet.com/id/job/91402143,Data Scientist - AI,Maekersuite,"Denpasar, Bali, Indonesia",30+ hari yang lalu,Data Scientist,"We are looking for a Data Scientist with expertise in AI and machine learning to help us enhance our AI-powered video creation platform. You will be responsible for analyzing data, developing models, and implementing algorithms to improve the user experience.",2026-12-01T17:02:20
+js-95782291,jobstreet,https://id.jobstreet.com/id/job/95782291,AI Engineer,PT. Warlbor International Indonesia,"Batam, Kepulauan Riau, Indonesia",22 hari yang lalu,Data Scientist,"About the role
+
+Lead the development and implementation of AI and machine learning solutions that address business and operational needs across manufacturing. This role will help improve product quality, production efficiency, process optimisation, and supply chain performance by turning complex data into practical business outcomes. You will work closely with cross-functional teams to deliver reliable AI applications from concept through deployment and continuous improvement.
+
+Key responsibilities
+
+Develop and implement AI and machine learning solutions to support business and operational needs.
+
+Develop predictive analytics and AI models to improve product quality, production efficiency, and process optimisation.
+
+Develop computer vision solutions for defect detection, quality inspection, and process monitoring.
+
+Analyse production, quality, and operational data to identify business insights, optimisation opportunities, and potential risks.
+
+Develop AI solutions for demand forecasting, production planning, inventory management, and supply chain optimisation.
+
+Collaborate with Production, R&D, Quality, Engineering, and IT teams to translate business requirements into practical AI solutions.
+
+Develop, deploy, monitor, and continuously improve AI and machine learning models and applications to ensure accuracy, reliability, and business impact.
+
+Identify opportunities for process automation, productivity improvement, cost reduction, and quality enhancement through AI technology.
+
+Research and evaluate emerging technologies, including generative AI, computer vision, machine learning, and data analytics, for potential business applications.
+
+Prepare technical documentation and reports related to AI projects, model performance, and implementation.
+
+What we're looking for
+
+Bachelor’s degree in Computer Science, Artificial Intelligence, Data Science, Information Technology, Mathematics, Statistics, or a related field.
+
+Experience in AI engineering, machine learning, data science, or a related field.
+
+Strong programming skills in Python.
+
+Familiarity with AI and machine learning frameworks such as TensorFlow, PyTorch, or Scikit-learn.
+
+Strong analytical, problem-solving, and communication skills.
+
+Experience with computer vision, predictive analytics, or manufacturing data analytics is an advantage.
+
+Knowledge of generative AI, large language models, retrieval-augmented generation, or AI agents is a plus.
+
+Mandarin proficiency is preferred.
+
+Ability to work independently and collaboratively with cross-functional teams.",2026-12-01T17:02:20
+js-94941595,jobstreet,https://id.jobstreet.com/id/job/94941595,Lead Data Scientist - Lending,GoTo Financial,"Jakarta Raya, Indonesia",30+ hari yang lalu,Data Scientist,"What You Will Do
+
+
+Own end-to-end modeling modeling initiatives and business outcomes / metrics.
+
+Work with the business/product team in defining, prototyping, and implementing data science models and other supporting DS initiatives.
+
+Recruit, mentor, and develop a high-performing data science team, fostering a culture of collaboration and innovation.
+
+Oversee the development of consumer credit risk models and statistical analyses to optimize decision-making and business outcomes.
+
+
+
+What You Will Need
+
+
+Bachelor degree or above in science and engineering related majors such as statistics, mathematics, physics, computer science, etc.
+
+At least 6-7 years of hands-on experience in building, evaluating, and monitoring risk models.
+
+Excellent understanding of machine learning techniques and algorithms.
+
+Comfortable using Python, SQL, and UNIX Shell.
+
+Understand business concerns and formulate them as technical problems that can be solved using data and math/stats/ML.
+
+Self-driven and entrepreneurial with a strong sense of ownership, and thrive in a fast-paced environment.
+
+Good communication skills and ability to present technical concepts to a non-technical audience.
+
+Able to write model documentation clearly and concisely and support recommendations with research and data.
+
+
+
+
+About the Team
+
+Our team leverages big data from the GoTo universe, as well as external data, to build various predictive models to support the risk strategy team in real-time credit underwriting and management of the customer lifecycle Cicil (BNPL) and Pinjam (cash loans) products. As our model scores are key inputs to risk decisioning (e.g. approval/rejection of loans, credit limit adjustments), we are also able to see the direct impact of our models on the business and our customers.
+
+We are a growing team and are constantly looking for opportunities to use data science to enhance our credit and fraud risk management capabilities. We are focused on growth and efficiency. We are all about open knowledge sharing and self-improvement. We believe that “Data Science is a team sport.”
+
+About GoTo Group
+
+GoTo is the largest digital ecosystem in Indonesia. GoTo's mission is to 'empower progress' by offering technology infrastructure and solutions that help everyone to access and thrive in the digital economy.
+
+The GoTo ecosystem provides a wide range of services, including mobility, delivery, payments, financial services, and technology solutions for merchants. The ecosystem also provides e-commerce services through Tokopedia and banking services through its partnership with Bank Jago.
+
+About Gojek 
+
+Gojek is Southeast Asia’s leading on-demand platform and pioneer of the multi-service ecosystem with over 2.5 million driver partners across the regions offering a wide range of services such as transportation, food delivery, logistics and more. With its mission to create impact at scale, Gojek is committed to resolving consumer problems and raising standards of living by connecting consumers to the best providers of goods and services in the market.
+
+About GoTo Financial
+
+GoTo Financial accelerates financial inclusion through its leading financial services and merchants solutions. Its consumer services include GoPay and GoPayLater and serve businesses of all sizes through Midtrans, Moka, GoBiz Plus, GoBiz, and Selly. With its trusted and inclusive ecosystem of products, GoTo Financial is open to new growth opportunities and aims to empower everyone to Make It Happen, Make It Together, Make It Last.
+
+GoTo and its business units, including Gojek and GoToFinancial (""GoTo"") only post job opportunities on our official channels on our respective company websites and on LinkedIn. GoTo is not liable for any job postings or job offers that did not originate from us. You should conduct your own due diligence to prevent being victims of any fake job scams, if they did not originate from GoTo's official recruitment channels.
+
+#LI-ONSITE",2026-12-01T17:02:20
+js-95974499,jobstreet,https://id.jobstreet.com/id/job/95974499,Data Analyst Supervisor,PT Star Sparta Indonesia,"Jakarta Utara, Jakarta Raya, Indonesia",13 hari yang lalu,Data Scientist,"Deskripsi Pekerjaan:
+
+Memberikan rekomendasi dan membuat konsep laporan standart sesuai kebutuhan user.
+
+Mengumpulkan, menganalisis dan menginterpretasikan data dari berbagai sumber yang diperlukan untuk membuat laporan serta dashboard yang dibutuhkan oleh user.
+
+Membuat standart format laporan juga dashboard untuk organisasi, serta menjaganya tetap up to date dan akurat untuk memantau business performance.
+
+Berkolaborasi dan melakukan follow up dengan tim lintas departemen untuk memastikan data yang diperlukan untuk dianalisa sudah lengkap dan tepat waktu.
+
+Bekerja sama dan berkoordinasi dengan tim lintas departemen untuk memahami kebutuhan data dan menerjemahkannya ke dalam solusi data yang efektif.
+
+Menerjemahkan dan mempresentasikan data ke dalam visualisasi, metrik, dan tujuan yang mudah dimengerti untuk kebutuhan pengembangan bisnis.
+
+Melakukan analisis ad-hoc dan menghasilkan laporan terperinci untuk mendukung inisiatif bisnis dan proses pengambilan keputusan stake holders.
+
+
+
+
+Kualifikasi:
+
+Pendidikan S1 Statistics, Mathematics, Computer Science atau jurusan yang related dengan posisi ini.
+
+Memiliki pengalaman sebagai Data Analyst Supervisor minimal 3 th, di Perusahaan distribusi untuk automotive battery/automotive sparepart/FMCG lebih diutamakan.
+
+Mahir menggunakan program Microsoft Office (Excel, Word, Power Point) dan tools data analyst.
+
+Memiliki kemampuan komunikasi yang baik, analisa yang kuat, berpikir logis, detail, terstruktur, cepat belajar, aktif dan problem solver.
+
+Mampu bekerjasama dan berkoordinasi dalam tim.
+
+
+
+
+Penempatan di Pegangsaan Dua – Jakarta Utara.",2026-12-01T17:02:20
+js-96087589,jobstreet,https://id.jobstreet.com/id/job/96087589,Business Intelligence,PT. Prakasa Makmur Kencana,"Tangerang Selatan, Banten, Indonesia",7 hari yang lalu,Data Scientist,"Key Responsibilities
+
+Build automated dashboards for all departments and develop a centralized reporting system to ensure management has access to accurate, consistent, and easily accessible business information.
+
+Collect and integrate data from various sources, including marketplaces, POS systems, accounting software, Shopify, Warehouse Management Systems (WMS), and Google Sheets. Develop data processing workflows using Google Sheets, Google Apps Script, and other supporting tools to improve reporting efficiency.
+
+Prepare and automate monthly reports covering business performance summaries, Key Performance Indicators (KPIs), and management reporting requirements.
+
+Develop and implement Standard Operating Procedures (SOPs) for reporting workflows and data management.
+
+Continuously evaluate and improve reporting systems, data integration processes, and operational workflows.
+
+Qualifications
+
+Minimum Diploma (D3) or Bachelor's degree (S1) in Information Systems, Information Technology, Statistics, or a related field.
+
+Previous experience in Business Intelligence, Data Analytics, or Reporting is an advantage.
+
+Proficient in Microsoft Excel and Google Sheets, including advanced formulas and automation.
+
+Familiar with data integration, Google Apps Script, and dashboard tools such as Looker Studio or Power BI.
+
+Detail-oriented, analytical, and capable of troubleshooting technical issues.",2026-12-01T17:02:20
+js-96057125,jobstreet,https://id.jobstreet.com/id/job/96057125,Instruktur/tenaga pelatih,PT Multiartha Prima Sejahtera,"Jakarta Raya, Indonesia",2 hari yang lalu,Data Scientist,"Kualifikasi Umum:
+
+Pendidikan minimal S1 Teknik Informatika / Ilmu Komputer / Pendidikan Komputer atau jurusan relevan.
+
+Diutamakan pengalaman Guru Honorer/Dosen bidang komputer/informatika yang memiliki minat kuat dalam pengembangan teknologi AI dan digital marketing
+
+Memiliki pengalaman mengajar atau membimbing peserta pelatihan/mahasiswa minimal 1 tahun.
+
+Komunikatif, ramah, dan mampu menyampaikan materi teknis secara sederhana dan menarik.
+
+Memiliki skill public speaking yang baik.
+
+Kualifikasi Khusus:
+
+Memahami konsep dasar Artificial Intelligence, Machine Learning, dan Data Science.
+
+Menguasai minimal satu bahasa pemrograman seperti Python (diutamakan).
+
+Familiar dengan tools/framework seperti:
+
+Jupyter Notebook, Google Colab
+
+scikit-learn, TensorFlow, Keras, Pandas, NumPy (nilai tambah)
+
+Visual studio code
+
+Text Editor
+
+Mampu menyusun silabus dan modul pelatihan dasar AI.
+
+Terbiasa menggunakan platform digital untuk pembelajaran (Zoom, Google Meet, LMS, dll).
+
+Bersedia mengikuti pelatihan internal dan pembaruan kurikulum secara berkala.
+
+Waktu kerja:
+
+Senin - jumat : 08:30 - 17:00
+
+Sabtu : 08:30 - 12:00",2026-12-01T17:02:20
+js-95972920,jobstreet,https://id.jobstreet.com/id/job/95972920,Marketing Insight Executive,Pengiklan Anonim,"Tangerang Selatan, Banten, Indonesia",13 hari yang lalu,Data Scientist,"Job Descriptions:
+
+Melakukan Consumer Research serta mengumpulkan data dari berbagai sumber, termasuk database, spreadsheet, dan sumber data lainnya.
+
+Melakukan analisis data dengan menggunakan alat dan teknik statistik tertentu sesuai dengan kebutuhan
+
+Menyiapkan laporan dan presentasi yang efektif untuk menyampaikan temuan dari analisis data yang sudah dilakukan
+
+Membina hubungan baik dengan pemangku kepentingan terkait data-data perusahaan (pimpinan perusahaan, kepala departemen, programmer, IT Developer, etc.) untuk mengidentifikasi kebutuhan data agar analisis data relevan dengan kebutuhan
+
+Memastikan data terstruktur dengan baik agar mudah diakses dan mudah dibaca
+
+
+
+
+Qualifications:
+
+S1 Teknik industri/Statistika/Matematika atau jurusan terkait lainnya
+
+Pengalaman di bidang yang sama minimal 3 tahun lebih diutamakan
+
+Pemahaman yang sangat baik dalam mengoperasikan Ms. Excel
+
+Memahami sistem database semisal: SQL, Oracle, SAP, etc.
+
+Memahami cara menggunakan Analytical Tools semisal: Power BI, Phyton, R, SPSS, tABLEAU, etc.",2026-12-01T17:02:20
+js-96162674,jobstreet,https://id.jobstreet.com/id/job/96162674,Junior Analyst,PT ACE INDEX IDN,"Jakarta Selatan, Jakarta Raya, Indonesia",4 hari yang lalu,Data Scientist,"Responsibilities
+
+1- Industry Dynamics Tracking and Analysis
+
+Monitor industry market trends, identify and analyze real-time hotspots, and provide in-depth interpretations.
+
+2- Market Communication and Research
+
+Maintain and expand market networks, foster long-term positive relationships with research targets, and gather necessary market information and data.
+
+3- Data Collection and Analysis
+
+Organize and analyze information through market research and desktop studies, leverage AI technologies to update and improve the database system.
+
+4- Application of Industry Research Methods
+
+Proficiently apply industry research methodologies to study industry fundamentals, macroeconomic environments, and development trends.
+
+Regularly publish professional market guidance prices, write high-quality analytical reviews and industry research reports, and provide accurate industry insights.
+
+5- Database and Model Optimization and Updating
+
+Participate in optimizing and upgrading internal databases and data models to enhance data accuracy and timeliness.
+
+6- Potential Field to Explore
+
+Maintaining industry relationships, conducting roadshows, publishing industry insights, and participating in data-driven consulting projects.
+
+
+Requirement
+
+Bachelor's degree in the fields of economics/finance/business.
+
+Strong logical analysis and fast-learning abilities.
+
+Genuine interest in market research, strong willingness to learn, and adaptability to fast-paced environments.
+
+Excellent communication skills, stress resistance, and strong team collaboration capabilities。",2026-12-01T17:02:20
+js-95847860,jobstreet,https://id.jobstreet.com/id/job/95847860,Data Processing Staff,PT Fumira,"Kabupaten Bekasi, Jawa Barat, Indonesia",19 hari yang lalu,Data Scientist,"Qualifications:
+
+Bachelor's degree (S1) in Mathematics, Statistics, Information Systems, Data Science, Informatics Engineering, or related fields.
+
+Fresh graduates are welcome to apply, candidates with experience in Data Processing, Data Analysis, or Business Intelligence are preferred.
+
+Proficient in Ms Excel, including advanced formulas and Pivot Tables.
+
+Familiar with data visualization and dashboard applications such as Microsoft Power BI, Tableau, or equivalent tools.
+
+Proficient in Python for data processing and analysis.
+
+Familiar with SQL, database management, data cleansing, and data validation.
+
+Strong analytical thinking, logical reasoning, and problem-solving skills.
+
+Detail-oriented, proactive, and able to work independently as well as collaboratively.
+
+Job Descriptions:
+
+Collect, process, validate, and analyze data from various departments to ensure data accuracy and consistency.
+
+Develop and maintain interactive dashboards using Power BI, Tableau, or other data visualization tools.
+
+Perform data analysis to identify trends, patterns, and insights to support business decision-making.
+
+Automate data processing and reporting activities using Python, SQL, and other relevant tools.
+
+Prepare periodic reports and present data analysis results in a clear and informative manner.
+
+Coordinate with related departments to identify data requirements and support reporting needs.
+
+Maintain data integrity, accuracy, confidentiality, and proper documentation.",2026-12-01T17:02:20
+js-96204743,jobstreet,https://id.jobstreet.com/id/job/96204743,Data & IT Operations Manager,Pengiklan Anonim,"Jakarta Pusat, Jakarta Raya, Indonesia",23 jam yang lalu,Data Scientist,"Job Summary:
+
+We are looking for an experienced Data Analyst Manager to lead data management, operational reporting, business intelligence, and IT operations support. This role is responsible for ensuring data accuracy, developing effective dashboards and reporting systems, monitoring operational performance, and managing cross-functional teams to support business efficiency and data-driven decision-making.
+
+Key Responsibilities:
+
+1. Data Management & Reporting
+
+Oversee data collection, validation, consolidation, and analysis to ensure accurate and timely reporting.
+
+Manage daily and monthly operational reports, including machine-level and container-level performance reports.
+
+Monitor operational performance, identify trends and deviations, and provide actionable insights to management.
+
+Maintain data integrity, reporting standards, and dashboard data sources.
+
+2. Dashboard & Project Management
+
+Lead dashboard development initiatives by gathering user requirements and coordinating with the IT Department.
+
+Oversee dashboard design, data integration, functionality testing (UAT), implementation, and user training.
+
+Monitor project progress and ensure continuous system improvements based on user feedback.
+
+3. Team & Operations Management
+
+Lead, manage, and develop team members to ensure effective performance and achievement of departmental objectives.
+
+Establish work priorities, assign responsibilities, and monitor team performance.
+
+Ensure operational activities are carried out efficiently and in accordance with established SOPs.
+
+Coordinate with relevant departments to support operational planning, performance monitoring, and continuous improvement.
+
+4. IT Support & Infrastructure Management
+
+Oversee internal and external IT support services, including IT equipment installation, configuration, maintenance, and troubleshooting.
+
+Manage Google Workspace (GWS), domain administration, endpoint security, and antivirus compliance.
+
+Supervise external IT projects, including requirement gathering, site surveys, quotations, BOQ preparation, vendor coordination, project execution, and after-sales support.
+
+Ensure IT service quality, documentation, asset management, and timely resolution of technical issues.
+
+Requirements:
+
+Bachelor's degree in Information Technology, Computer Science, Data Science, Information Systems, or a related field.
+
+Minimum 7 years of relevant experience in Data Analytics, Data Management, Business Intelligence, or IT Operations, with at least 3 years in a managerial or supervisory role.
+
+Proficient in Microsoft Excel, SQL, and data visualization tools such as Power BI or Tableau.
+
+Experienced in dashboard development, data integration, reporting automation, and project management.
+
+Strong understanding of data management, IT infrastructure, network operations, and IT support processes.
+
+Strong leadership, analytical thinking, problem-solving, and stakeholder management skills.
+
+Able to manage multiple priorities and lead cross-functional teams effectively.",2026-12-01T17:02:20
+js-96100622,jobstreet,https://id.jobstreet.com/id/job/96100622,Data Engineer,PT Akhdani Reka Solusi,"Jakarta Raya, Indonesia",16 hari yang lalu,Data Scientist,"Required
+
+Bachelor’s Degree (S1) in IT
+Have at least 1-3 years (junior), 3-5 years (middle), more than 5 years (senior) of experience in Data Engineer or in an equivalent position in a similar industry
+Proficient in one or more ETL tools such as Oracle Data Integrator (ODI), IBM DataStage, Talend, or Pentaho
+Proficient in PHP or Java EE for backend and enterprise-level application development.
+Strong skills in SQL query development and optimization
+Experience with major relational database systems, including MySQL, PostgreSQL, MS SQL Server, Oracle, DB2
+Experience in developing and integrating SOAP web services and RESTful APIs.
+Advantage / point-plus for
+
+Experience in working with Data Warehouse architecture, design, and data integration processes
+Experience in working with Big Data platforms, tools, or ecosystems (e.g., Hadoop, Spark, etc.).
+Understanding of the Software Development Life Cycle (SDLC) and methodology (Agile / Scrum, Devops)
+Understanding of general business of financial (bank) or energy industry",2026-12-01T17:02:20
+js-96034719,jobstreet,https://id.jobstreet.com/id/job/96034719,"Intern, Data Analyst",PT Sea Group,"Indonesia, Indonesia",10 hari yang lalu,Data Scientist,"You will be part of Sea’s HQ Finance department, which plays an integral role in supporting the accounting and finance needs of our three core businesses (Garena, Shopee, Monee) and across our diverse regional market presence. Within the department, the Group Data function builds and maintains scalable data infrastructure through data ingestion, transformation, and warehousing via robust ETL pipelines, while also developing web-based tools that enable efficient access and interaction with data systems to support accurate reporting and analysis. You will be supporting the delivery of high quality and comprehensive analysis to support the respective business needs and be involved in the process of designing and implementing innovative elements to meet the needs of our growing business.
+
+Analyse user requirements; design data deliverables
+Analyse data source; design data warehouse and ETL pipelines
+Develop, deliver and maintain ETL pipelines using various technologies
+Manage data, scripts and documentation according to compliance rules
+Maintain high quality documentation of data processes, workflows, and system knowledge
+Pursuing an undergraduate degree or beyond in Computer Science, Business Analytics, Mathematics, Statistics or related disciplines
+Commit for minimally 6 months of full-time from January 2027 onwards
+Good understanding of SQL and Python; experience in other programming languages, such as R, Scala, Java and Shell, is preferred
+Hands-on experience on big data technology, such as Hadoop, Spark and Flink, is preferred
+Strong analytical and logical thinking skills
+Good interpersonal and communication skills
+Self-learner with strong sense of ownership
+
+#LI-NT1",2026-12-01T17:02:20
+js-96142668,jobstreet,https://id.jobstreet.com/id/job/96142668,Data Analyst,Pengiklan Anonim,"Pandaan, Jawa Timur, Indonesia",5 hari yang lalu,Data Scientist,"Kualifikasi :
+
+S1 Statistika
+
+Mahir Ms. Office terurtama Excell
+
+Familiar dengan AI
+
+Teliti, Jujur, dan bertanggung jawab
+
+Tugas dan Tanggung Jawab:
+
+Mengumpulkan dan memvalidasi data dari berbagai sumber untuk memastikan akurasi dan kelengkapan data.
+
+Mengolah dan menganalisis data menggunakan Excel, Pivot Table, Lookup, atau tools analisis lainnya.
+
+Membuat laporan berkala, dashboard, dan visualisasi data sesuai kebutuhan perusahaan.
+
+Mengidentifikasi tren, pola, serta potensi masalah berdasarkan hasil analisis data.
+
+Memberikan rekomendasi perbaikan berdasarkan hasil analisis untuk mendukung efektivitas dan efisiensi operasional.
+
+Memastikan data tersimpan secara sistematis, akurat, dan mudah diakses oleh pihak terkait.",2026-12-01T17:02:20
+js-95713076,jobstreet,https://id.jobstreet.com/id/job/95713076,Sales Data Analyst,PT Chateraise Gobel Indonesia,"Jakarta Selatan, Jakarta Raya, Indonesia","26 hari yang lalu
+•
+Segera ditutup",Data Scientist,"Deskripsi Pekerjaan :
+
+Mengumpulkan, mengorganisir, memvalidasi, dan menganalisis data penjualan dari berbagai sumber untuk mengidentifikasi tren, pola, serta menghasilkan insight bisnis.
+
+Membuat dan mengelola laporan penjualan, model data, serta dashboard menggunakan Microsoft Excel untuk memantau performa penjualan berdasarkan outlet, produk, dan periode tertentu.
+
+Memantau kinerja penjualan, mengidentifikasi tren, serta menganalisis selisih pencapaian terhadap target sebagai bahan evaluasi bisnis.
+
+Berkoordinasi dengan berbagai departemen terkait, khususnya Sales, Operations, dan Finance, untuk memahami kebutuhan bisnis serta menyediakan solusi berdasarkan analisis data.
+
+Melakukan evaluasi dan pengembangan metode pengolahan data, pelaporan, dan analisis untuk meningkatkan efisiensi serta akurasi pekerjaan.
+
+Memberikan hasil analisis, insight, dan rekomendasi untuk mendukung manajemen dalam mengambil keputusan bisnis berdasarkan data.
+
+Memastikan integritas, akurasi, dan konsistensi data dalam seluruh laporan penjualan dan database.
+
+Kualifikasi :
+
+Pendidikan minimal S1 dari jurusan Administrasi Bisnis, Statistika, Matematika, Manajemen, Sistem Informasi, atau bidang lain yang relevan.
+
+Memiliki pengalaman minimal 2–3 tahun di bidang Sales Analysis, Data Analysis, Sales Reporting, Sales Support, atau posisi sejenis.
+
+Memiliki pengalaman di industri Retail, F&B, FMCG, atau perusahaan dengan banyak cabang/outlet menjadi nilai tambah.
+
+Memiliki kemampuan analisis, pemecahan masalah, dan berpikir kritis yang baik, serta mampu mengidentifikasi tren dan menerjemahkan data menjadi insight yang dapat ditindaklanjuti.
+
+Menguasai Microsoft Excel tingkat Advanced, termasuk Pivot Table, VLOOKUP/XLOOKUP, SUMIFS, COUNTIFS, IF, serta formula pengolahan data lainnya.
+
+Memiliki pengalaman dalam mengolah dan menganalisis data dalam jumlah besar menjadi nilai tambah.
+
+Memiliki kemampuan komunikasi dan presentasi yang baik untuk menyampaikan hasil analisis kepada pihak teknis maupun non-teknis.
+
+Mampu bekerja sama dengan berbagai departemen serta mengelola beberapa kebutuhan pelaporan secara bersamaan.",2026-12-01T17:02:20
+js-96178481,jobstreet,https://id.jobstreet.com/id/job/96178481,Data Engineer,PT. IDX CONSULTING,"Jakarta Raya, Indonesia",15 hari yang lalu,Data Scientist,"id/x partners provide consulting services that specializes in utilizing data mining solutions combined with an integrated risk management and marketing discipline to help clients optimize the portfolio profitability and business process. We want you to be part of our team, in which you will play a major role helping us to fundamentally aspect of our solutions.
+
+As a you needed for this position, you will have the opportunity to build effective and efficient process for our software solutions.
+
+You will be responsible:
+
+
+Working in a project team to solve data issues from quality, integration to transformation. Variety of projects with structured and unstructured data types on many technologies and/or platforms.
+
+Perform ETL (Extract, Transform, Load)
+Models data structure from product needs to database tables
+Perform query testing on large datasets, and define the best practices of data query style to meets business requirement
+Define best practices for data migration and convertion
+Requirements:
+
+D3/S1 graduate from reputable university in IT or IS majors
+Minimum GPA of 3.0
+Experience in SSIS, Talend, Data Stage or other data integration tools
+Knowledge in Data Warehouse & Big Data is a plus
+Fast learner and hard working
+Strong analytical skill
+Able to speak/write in English
+Preferred 2 year or more of relevant working experience.
+We offer:
+
+Attractive salary including THR
+Work in dynamic environment
+Health Insurance (after passing 3-month employment)
+Work in a startup with rapid innovation and experimentation
+Out-of-town, transportation and mobile phone allowance
+Quarterly company gathering
+Annual company outing within Indonesia and ASEAN region
+
+We will give you chance to grow, and if you demonstrate high performance during 1-year contract based, you will be promoted to permanent employee and entitled annual performance bonus for the next year.",2026-12-01T17:02:20
+js-96205895,jobstreet,https://id.jobstreet.com/id/job/96205895,Data Governance Department Head,"PT Tower Bersama Infrastructure, Tbk","Jakarta Raya, Indonesia",22 jam yang lalu,Data Scientist,"LoginHomeVacancyProgram Login
+
+Loading...",2026-12-01T17:02:20
+js-96227295,jobstreet,https://id.jobstreet.com/id/job/96227295,Trainer Data Analyst,PT Talenta Edukasi Sekumpul,"Bojonegoro, Jawa Timur, Indonesia",45 menit yang lalu,Data Scientist,"Tentang Program
+
+Ioda Academy membuka kesempatan bagi praktisi Data Analytics untuk menjadi Trainer di program pelatihan offline bagi anak muda di Bojonegoro. Pelatihan berfokus pada praktik langsung dengan studi kasus UMKM dan berlangsung pada periode Desember 2026 – Januari 2027.
+
+Tanggung Jawab
+
+Menyampaikan materi dan memandu praktik Data Analytics secara tatap muka di kelas.
+
+Membimbing kelompok peserta mengerjakan proyek analisis data UMKM, dari perumusan masalah hingga rekomendasi.
+
+Memberikan umpan balik teknis atas data cleaning, perhitungan, dashboard, dan presentasi peserta.
+
+Berkoordinasi dengan tim kurikulum dan Co-Fasilitator agar kelas berjalan lancar dan inklusif.
+
+Mengikuti microteaching dan pembekalan dari Ioda Academy sebelum program dimulai.
+
+Kualifikasi
+
+Praktisi Data Analyst / Business Intelligence Analyst dengan pengalaman minimal 2 tahun.
+
+Menguasai Google Sheets (lookup, pivot), SQL dasar, dan dashboard BI.
+
+Terbiasa menjelaskan konsep teknis kepada pemula non-coding.
+
+Berdomisili di Bojonegoro dan sekitarnya, atau bersedia bertugas penuh di Bojonegoro selama program.
+
+Bersedia mengajar secara tatap muka selama jam kerja sepanjang periode program.
+
+Benefit
+
+Honorarium Trainer dan uang transportasi.
+
+Materi ajar disiapkan oleh tim Ioda Academy.
+
+Pembekalan sebelum program dimulai.
+
+Pengalaman mengajar untuk portofolio profesional.
+
+Sertifikat sebagai Trainer.",2026-12-01T17:02:20
+js-96205316,jobstreet,https://id.jobstreet.com/id/job/96205316,Risk Analyst Manager (Data Science),PT. Indonesia Fintopia Technology,"Jakarta Selatan, Jakarta Raya, Indonesia",23 jam yang lalu,Data Scientist,"Responsibilities:
+
+Responsible for evaluating the credit worthiness of new credit applicants and monitoring the ongoing financial performance of existing credit customers.
+
+Overseeing & executing the end to end process of model training, including data preparation, feature analysis, parameter tuning, and model evaluation, to ensure the accurate and effective credit score.
+
+Generate & implement new features by thorough analysis, aimed at enhancing model AUC.
+
+Responsible as PIC of modelling part for responding to regulator or partner in relates with audit or part of partnership cooperation.
+
+Study business operations and the local market to make determinations about its ongoing competitive outlook.
+
+Ensure compliance to all policies and standards and ensure full audit readiness at all times.
+
+
+Requirements:
+
+Minimum 2 years of experience in credit risk analysis. More experienced candidates may be considered for lead positions.
+
+Bachelor Degree and above in Finance, Computer Science, Statistics, Economics, or other relevant fields.
+
+Excellent analytical thinking and solid experience in data management.
+
+Comfortable with ambiguity and yet able to steer analytics projects toward clear business goals, testable hypotheses and action-oriented outcomes.
+
+Working experience in Retail/Institutional Banking, Consumer/SME Finance, Supply Chain Finance, e-Commerce, Consulting or Credit Ratings Agency will be an advantage
+
+Proficiency in SQL or/and Python is a must
+
+English oral communication is a must.
+
+Mandarin ability is a plus.",2026-12-01T17:02:20
+js-96121003,jobstreet,https://id.jobstreet.com/id/job/96121003,Data Engineer,PT Hireup Solusi Talenta,"Jakarta Barat, Jakarta Raya, Indonesia",6 hari yang lalu,Data Scientist,"Mengekstrak, mengubah, dan memuat (ETL) data dari berbagai sumber termasuk basis data, API, dan berkas log
+
+Menerapkan pemeriksaan kualitas data dan sistem pemantauan untuk memastikan keakuratan dan konsistensi data
+
+Mengembangkan dan memelihara model data dan data warehouse
+
+Berkolaborasi dengan Business Analyst untuk memahami kebutuhan data mereka dan menerjemahkannya menjadi technical specificatio
+
+Menganalisa dan melakukan perubahaan terhadap sistem data platform untuk perbaikan system error, pemeliharaan dan pengembangan
+
+Mengembangkan dan memelihara model data dan data warehouse
+
+Berkolaborasi dengan Business Analyst untuk memahami kebutuhan data mereka dan menerjemahkannya menjadi technical specification
+
+Menganalisa dan melakukan perubahaan terhadap sistem data platform untuk perbaikan system error, pemeliharaan dan pengembangan",2026-12-01T17:02:20
+js-96171927,jobstreet,https://id.jobstreet.com/id/job/96171927,Data Analyst,WINOD RITEL INDONESIA,"Ciledug, Banten, Indonesia",4 hari yang lalu,Data Scientist,"Requirements
+
+Pendidikan min. S1 Statistika, Matematika, Data Science, Sistem Informasi, Teknik Industri, atau jurusan terkait.
+
+Pengalaman min. 1 - 3 tahun sebagai Data Analyst, Business Analyst, atau posisi serupa.
+
+Menguasai SQL untuk data extraction dan data analysis.
+
+Mahir menggunakan Microsoft Excel (Advanced), Power BI, Tableau, atau Looker Studio.
+
+Memiliki kemampuan forecasting, data modeling, dan business analysis yang baik.
+
+Memahami KPI retail dan analisis performa store.
+
+Berpengalaman dalam analisis inventory, sales, dan customer behavior menjadi nilai tambah.
+
+Memiliki kemampuan problem solving, critical thinking, dan komunikasi yang baik.
+
+Mampu mengolah data menjadi insight dan rekomendasi bisnis yang actionable.
+
+Terbiasa bekerja dengan target dan deadline.
+
+
+Job Description:
+
+Menganalisis tren penjualan, melakukan forecasting/demand planning, dan memberikan rekomendasi strategis peningkatan profit.
+
+Memantau KPI utama seluruh toko (Sales, Conversion, ATV, UPT, Traffic) dan menyusun action plan perbaikan performa.
+
+Memetakan pergerakan produk (fast/slow/dead stock) serta merekomendasikan strategi distribusi dan markdown/clearance.
+
+Mengembangkan dashboard interaktif otomatis (Power BI/Tableau/Looker) dengan jaminan akurasi data 100%.
+
+Menganalisis perilaku dan segmentasi pelanggan untuk mengoptimalkan program promosi serta repeat purchase.
+
+Mengelola database/data warehouse serta melakukan cleansing dan validasi untuk menjaga integritas data.
+
+Menjadi business partner lintas divisi dan menyusun simulasi bisnis/analisis kelayakan ekspansi toko baru.",2026-12-01T17:02:20
+js-94711942,jobstreet,https://id.jobstreet.com/id/job/94711942,Data Analis,Storky Petshop Store,"Indonesia, Indonesia",30+ hari yang lalu,Data Scientist,"Deskripsi
+
+Menganalisis data untuk menemukan tren dan pola untuk mendukung keputusan bisnis.
+Mengembangkan dan memelihara sistem pelaporan untuk mengukur kinerja produk.
+Berkolaborasi dengan tim lintas fungsi untuk memahami kebutuhan pengguna dan mengembangkan solusi berbasis data.
+Menyajikan temuan analisis kepada pemangku kepentingan dan memberikan rekomendasi strategis.
+Mengoptimalkan proses pengumpulan dan pemrosesan data untuk efisiensi yang lebih baik.
+Persyaratan
+
+Judul Pekerjaan: Data Analis
+Fungsi Pekerjaan: Pekerjaan Manajemen Produk Senior
+Tanggung Jawab dan Tugas: Memiliki kemampuan analitis yang kuat dan pengalaman dalam pengolahan data.
+Kondisi Kerja: Mampu bekerja di lingkungan yang dinamis dan cepat berubah.
+Qualitas dan Karakteristik: Memiliki ketelitian dan perhatian terhadap detail, serta kemampuan komunikasi yang baik.
+Skills: Menguasai alat analisis data dan perangkat lunak pengolahan statistik.",2026-12-01T17:02:20
+js-96117404,jobstreet,https://id.jobstreet.com/id/job/96117404,Data Collectors - Robotics AI,Pengiklan Anonim,"Yogyakarta, DI Yogyakarta, Indonesia",6 hari yang lalu,Data Scientist,"Deskripsi Pekerjaan:
+
+RoboMetrics sedang mencari AI Data Collector untuk mendukung proyek pengumpulan data untuk pengembangan teknologi AI.
+
+Sebagai AI Data Collector, kamu akan melakukan pengumpulan data secara langsung di lokasi proyek yang telah ditentukan, seperti pabrik, toko retail, pusat logistik, perkantoran, dan lokasi lapangan lainnya di area Yogyakarta.
+
+Training akan diberikan sebelum mulai bekerja, sehingga pengalaman sebelumnya di bidang AI tidak wajib.
+
+Posisi ini sepenuhnya dilakukan secara on-site. Tidak tersedia pilihan WFH atau remote working.
+
+Tanggung Jawab:
+
+Melakukan pengumpulan data AI secara langsung di lokasi proyek.
+
+Mengambil data menggunakan perangkat dan peralatan yang disediakan oleh proyek.
+
+Mengikuti SOP dan instruksi pengumpulan data.
+
+Memastikan data yang dikumpulkan lengkap, akurat, dan memenuhi standar kualitas.
+
+Melakukan berbagai aktivitas atau tugas sesuai kebutuhan proyek.
+
+Melakukan aktivitas yang bersifat berulang apabila diperlukan dalam proses pengumpulan data.
+
+Berkoordinasi dengan supervisor terkait aktivitas dan kebutuhan proyek.
+
+Beradaptasi dengan berbagai lingkungan dan lokasi proyek.
+
+Memenuhi target proyek dengan tetap menjaga kualitas data.
+
+Kualifikasi:
+
+Minimal D3 dari jurusan Teknik Informatika/IT, Ilmu Komputer, Teknik/Engineering, Geomatika, atau bidang terkait lainnya.
+
+Fresh graduate dipersilakan melamar.
+
+Pengalaman sebagai Data Collector, Data Annotator, proyek AI, atau bidang terkait menjadi nilai tambah.
+
+Teliti dan memiliki perhatian terhadap detail.
+
+Mampu menjaga akurasi data.
+
+Memiliki kemampuan belajar dan beradaptasi dengan baik.
+
+Mampu mengikuti SOP dan instruksi secara detail.
+
+Memiliki kemampuan komunikasi dan kerja sama tim yang baik.
+
+Nyaman dengan pekerjaan on-site dan berbasis lapangan.
+
+Bersedia berpindah ke berbagai lokasi proyek di area Yogyakarta.
+
+Bersedia dengan sistem rolling night shift dan kemungkinan bekerja pada akhir pekan (weekend) sesuai kebutuhan project.
+
+Bersedia bergabung secepatnya.
+
+Berkesempatan diangkat menjadi karyawan PKWT 3 bulan
+
+Kompensasi:
+
+Rp30.000 per 1 jam video yang lolos QC, untuk night shift Rp. 40.000 per 1 jam video
+
+Estimasi sekitar Rp2.500.000-3.500.000/bulan berdasarkan jam kerja penuh.
+
+Sistem kerja Mitra / Berbasis Proyek.
+
+Training disediakan.
+
+Sistem Kerja
+
+Mayoritas jadwal kerja adalah Senin–Jumat, pukul 09.00–15:00 dan 15:00 - 21:00.
+
+Jadwal dapat menyesuaikan kebutuhan proyek.
+
+Lokasi proyek dapat berbeda-beda di area Yogyakarta.
+
+Pekerjaan dapat melibatkan berdiri, berjalan, berpindah area, dan melakukan aktivitas tertentu secara berulang.",2026-12-01T17:02:20
+js-96202226,jobstreet,https://id.jobstreet.com/id/job/96202226,AI Specialist (Artificial Intelligence & Automation),PT Mega Ponsel Indonesia,"Jakarta Barat, Jakarta Raya, Indonesia",1 hari yang lalu,Data Scientist,"KUALIFIKASI :
+
+A. Pendidikan dan Pengalaman
+
+Pendidikan minimal D3/S1 jurusan Teknik Informatika, Sistem Informasi, Ilmu Komputer, Teknik Komputer, Multimedia, atau bidang lain yang relevan.
+
+Memiliki pengalaman minimal 1–2 tahun dalam penggunaan, pengembangan, atau implementasi teknologi Artificial Intelligence (AI), Automation, dan Digital Technology.
+
+Fresh graduate dipersilakan melamar apabila memiliki kemampuan teknis, portofolio proyek AI, dan pemahaman yang baik mengenai teknologi AI.
+
+Memiliki portofolio hasil implementasi AI, workflow automation, chatbot, atau proyek digitalisasi menjadi nilai tambah.
+
+B. Penguasaan Teknologi Artificial Intelligence
+
+Menguasai berbagai AI tools seperti ChatGPT, Google Gemini, Claude, Microsoft Copilot, Perplexity, dan platform AI lainnya.
+
+Memahami konsep Large Language Model (LLM), Generative AI, AI Agents, dan penerapannya dalam kebutuhan bisnis.
+
+Menguasai Prompt Engineering, termasuk kemampuan membuat system prompt, structured prompt, dan prompt untuk kebutuhan analisis data.
+
+Mampu memanfaatkan AI untuk membuat dokumen, laporan, analisis, presentasi, formula, konten, dan kebutuhan administrasi perusahaan.
+
+Memahami cara kerja AI, keterbatasan output AI, serta mampu melakukan validasi dan verifikasi hasil yang dihasilkan AI.
+
+Mampu melakukan riset dan evaluasi terhadap tools AI terbaru untuk menemukan solusi yang paling efektif dan efisien.
+
+C. AI Automation & System Integration
+
+Memahami dan mampu membuat workflow automation menggunakan tools seperti n8n, Make, Zapier, atau platform sejenis.
+
+Memahami penggunaan API, Webhook, JSON, dan integrasi antarplatform.
+
+Mampu mengintegrasikan AI dengan Google Workspace, Microsoft Office, Google Sheets, Excel, dan aplikasi bisnis lainnya.
+
+Mampu membuat sistem otomatisasi untuk mengurangi pekerjaan manual dan pekerjaan administratif yang berulang.
+
+Mampu mengembangkan AI Chatbot untuk kebutuhan internal perusahaan maupun customer service.
+
+Memahami dasar pemrograman seperti Python, JavaScript, atau bahasa pemrograman lainnya menjadi nilai tambah.
+
+Mampu melakukan troubleshooting, pengujian, dan perbaikan terhadap workflow atau sistem otomatisasi yang dibuat.
+
+D. Data Analysis & Business Intelligence
+
+Mampu memanfaatkan AI untuk mengolah, membaca, menganalisis, dan menyajikan data perusahaan.
+
+Menguasai Microsoft Excel dan Google Sheets, termasuk formula, Pivot Table, dan pengolahan data.
+
+Mampu membuat laporan otomatis, dashboard, serta visualisasi data menggunakan Power BI, Looker Studio, atau tools sejenis.
+
+Mampu mengidentifikasi pola, tren, anomali, serta memberikan insight berdasarkan data perusahaan.
+
+Mampu memanfaatkan AI untuk membantu analisis penjualan, stok barang, produktivitas karyawan, biaya operasional, dan performa bisnis.
+
+E. AI Content & Creative Technology
+
+Memahami penggunaan Generative AI untuk pembuatan gambar, video, audio, desain grafis, dan materi promosi.
+
+Menguasai tools seperti Midjourney, DALL-E, Canva AI, Adobe Firefly, Runway, Kling AI, atau tools sejenis.
+
+Memahami penggunaan AI untuk video editing, voice over, subtitle, script writing, dan pengembangan konten digital.
+
+Mampu menghasilkan materi visual dan konten promosi yang sesuai dengan identitas serta kebutuhan brand perusahaan.
+
+Memahami dasar desain grafis, videografi, dan storytelling menjadi nilai tambah.
+
+F. Kemampuan Personal
+
+Memiliki kemampuan analisis dan problem solving yang kuat.
+
+Memiliki pola pikir sistematis, inovatif, kreatif, dan berorientasi pada solusi.
+
+Memiliki kemampuan komunikasi dan presentasi yang baik.
+
+Mampu bekerja sama dengan berbagai departemen untuk memahami kebutuhan dan kendala operasional.
+
+Mampu memberikan training, edukasi, serta pendampingan kepada karyawan dalam penggunaan teknologi AI.
+
+Memiliki inisiatif tinggi, cepat mempelajari teknologi baru, dan mampu bekerja dengan target.
+
+Memiliki integritas dan memahami pentingnya keamanan data, kerahasiaan informasi, serta penggunaan AI secara bertanggung jawab.",2026-12-01T17:02:20
+js-95797090,jobstreet,https://id.jobstreet.com/id/job/95797090,Data Engineer,PT Bali Towerindo Sentra Tbk,"Jakarta Pusat, Jakarta Raya, Indonesia",21 hari yang lalu,Data Scientist,"Responsibilities:
+
+Design, develop, and maintain Data Warehouses and Data Marts to support reporting and analytics needs.
+
+Develop, monitor, and optimize ETL pipelines from multiple data sources into Data Lakes, Data Warehouses, and Data Marts.
+
+Design logical data models based on user and business requirements.
+
+Manage access to Data Warehouses and Data Marts.
+
+Work closely with related teams to deliver reliable data solutions.
+
+Requirements:
+
+Bachelor's degree in Computer Science, Data Science, Information Systems, or a related field.
+
+At least 1 year of experience in ETL development or data integration.
+
+Strong proficiency in SQL. Familiarity with Apache Airflow and Pentaho Data Integration.
+
+Strong analytical and problem-solving skills.
+
+Good communication and collaboration skills.
+
+
+The recruitment process at PT Bali Towerindo Sentra, Tbk. is completely free of charge!",2026-12-01T17:02:20
+js-95177840,jobstreet,https://id.jobstreet.com/id/job/95177840,Data Analyst Senior - Jakarta,Infomedia Nusantara,"Kebayoran Lama, Jakarta Raya, Indonesia",50 menit yang lalu,Data Scientist,"Job Description
+
+Mengambil, menganalisis, dan menginterpretasikan data yang kompleks dari Google BigQuery untuk menghasilkan insight bisnis yang dapat ditindaklanjuti.
+Merancang, mengembangkan, dan memelihara dashboard interaktif serta laporan otomatis menggunakan tools BI (seperti Metabase, Redash, atau Looker) untuk mendukung pengambilan keputusan berbasis data.
+Melakukan analisis data ad-hoc dan eksplorasi data menggunakan Python di lingkungan Google Colab.
+Bekerja sama secara erat dengan tim produk, operasional, dan stakeholder untuk mengidentifikasi tren, KPI, serta peluang bisnis.
+Memastikan akurasi dan konsistensi data dalam laporan dengan memvalidasi logika query dan mencocokkan data dari berbagai sumber.
+Proaktif mempelajari dan beradaptasi dengan domain bisnis serta struktur data baru agar dapat memberikan insight dengan cepat.
+Memanfaatkan tools dan kemampuan AI (seperti LLM untuk query data atau insight otomatis) guna meningkatkan alur kerja analisis dan produktivitas.
+Job Requirement
+
+Memiliki pengalaman minimal 3 tahun sebagai Data Analyst, Business Intelligence Analyst
+Menguasai Google Cloud Platform (GCP), khususnya query SQL
+Memiliki pengalaman langsung dalam membuat visualisasi data dan mengelola dashboard menggunakan Metabase dan Redash.
+Berpengalaman menggunakan Python (Pandas, NumPy, Matplotlib/Seaborn, terutama di lingkungan Jupyter Notebook atau Google Colab.
+Memiliki kemampuan belajar yang cepat untuk memahami konsep bisnis baru, model data, dan tools analitik dengan cepat.
+Memiliki kemampuan analitis dan problem-solving yang kuat
+Memiliki kemampuan komunikasi yang baik, termasuk mampu menerjemahkan data teknis menjadi rekomendasi bisnis yang jelas dan mudah dipahami oleh non-teknis.
+Memiliki pengalaman terhadap kemampuan AI menjadi nilai tambah.
+Skill Requirement
+
+
+Data Analytic",2026-12-01T17:02:20

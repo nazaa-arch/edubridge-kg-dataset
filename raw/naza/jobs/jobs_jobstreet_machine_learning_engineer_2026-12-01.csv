@@ -1,0 +1,2876 @@
+id,site,job_url,title,company,location,date_posted,search_keyword,description,scraped_at
+js-95734336,jobstreet,https://id.jobstreet.com/id/job/95734336,Machine Learning Engineer,PT Nusantara Compnet Integrator,"Jakarta Barat, Jakarta Raya, Indonesia","25 hari yang lalu
+•
+Segera ditutup",Machine Learning Engineer,"Job Description :
+
+⁠Design, develop, and deploy machine learning models from initial research to production.
+
+Own the end-to-end ML pipeline, including data processing, model development, testing, deployment, and continuous optimization.
+
+Work with libraries such as TensorFlow, PyTorch, and Scikit-learn to develop, train, and test models.
+
+Work closely with team of Machine Learning Engineer, Data Scientist and Software Engineer to build powerful and scalable AI based Software.
+
+
+
+
+Qualifications :
+
+⁠Bachelor's Degree (S1) in Informatics, Computer Science, Physics, Mathematics or equivalent
+
+Having good communication in English
+
+⁠Ability to work independently as well as collaboratively within a team.
+
+⁠Having minimum of 2 years experience as Machine Learning Engineer
+
+Hands-on experience in Python with frameworks such as TensorFlow, PyTorch, and Scikit-learn.
+
+Familiarity with data preparation, regression, clustering, classification, and hyperparameter tuning.
+
+Experience deploying Generative AI models with understanding of Retrieval-Augmented Generation (RAG), AI Agents, and expertise in prompt engineering techniques
+
+Familiarity with cloud platforms is a plus
+
+Comfortable with scripting, configuring, and using Linux utilities
+
+Experienced in configuring and deploying virtual machines and containers (Docker, etc)
+
+Proficient in using Git or similar tools for source code management.",2026-12-01T17:08:47
+js-95918022,jobstreet,https://id.jobstreet.com/id/job/95918022,Data Scientist,PT PEFINDO Biro Kredit,"Jakarta Selatan, Jakarta Raya, Indonesia",15 hari yang lalu,Machine Learning Engineer,"Key Responsibilities
+
+Deliver advanced data analysis, statistical modeling, and machine learning solutions to support credit analytics, risk assessment, credit scoring, and portfolio performance monitoring.
+
+Design, develop, validate, and continuously improve predictive models related to credit behavior, default risk, fraud indicators, and data quality metrics.
+
+Perform data exploration, experimentation, feature engineering, and model optimization using Python/R and SQL on large-scale, structured, and sensitive credit datasets.
+
+Take full ownership of the analytical model lifecycle, including development, deployment, performance monitoring, stability tracking, recalibration, and documentation.
+
+Ensure high standards of data quality, consistency, confidentiality, and integrity across all analytical processes.
+
+Translate complex analytical results into clear, actionable insights through reports, dashboards, and visualizations using BI tools such as Power BI or Tableau.
+
+Act as a strategic data partner to Risk, Product, Business, and Technology teams, supporting credit product development, risk policy formulation, and enterprise analytics initiatives.
+
+Provide technical guidance and mentorship to junior data scientists and analysts.
+
+Apply and promote best practices in data governance, data privacy, model governance, and regulatory compliance in alignment with financial services regulations.
+
+Contribute to the continuous enhancement of data science standards, methodologies, and analytics frameworks within the organization.
+
+Qualifications
+
+Bachelor’s or Master’s degree in Statistics, Mathematics, Computer Science, Data Science, Economics, Engineering, or a related quantitative field.
+
+Minimum 3 years of relevant experience in data science, advanced analytics, or statistical modeling, with demonstrated senior-level responsibilities.
+
+Strong hands-on expertise in Python and/or R, SQL, and experience working with large-scale structured datasets.
+
+Solid understanding of credit risk concepts, including credit scoring, consumer credit behavior, portfolio analytics, or alternative data, preferably within financial services, banking, fintech, or credit bureau environments.
+
+Proven experience in developing, deploying, and monitoring analytical models in production environments.
+
+Experience with model governance, documentation, and regulatory or audit review processes in a regulated environment.
+
+Strong ability to communicate complex analytical insights clearly and effectively to both technical and non-technical stakeholders.
+
+Ability to work independently, take ownership of analytical outcomes, and provide sound judgment in data-driven decision-making.",2026-12-01T17:08:47
+js-96225543,jobstreet,https://id.jobstreet.com/id/job/96225543,Senior Machine Learning Engineer – Sports Prediction & Odds Modeling,Box Billiards,"Jakarta Utara, Jakarta Raya, Indonesia",2 jam yang lalu,Machine Learning Engineer,"About Us and the Role
+
+TRUESCORE provides sports data and AI platforms to B2B partners. We are looking for a Senior Machine Learning Engineer to design, build and operate the company's core probabilistic prediction system.
+
+You will own the full model lifecycle: data, research, training and evaluation through to real-time deployment in production. The models serve both pre-match and in-play markets, with the goal of well-calibrated probabilities that beat the market closing line.
+
+Key Responsibilities
+
+1. Predictive ML models (pre-match)
+
+Build match outcome probability models across multiple markets (1X2, Asian Handicap, Over/Under, etc.)
+
+Develop rating systems (Elo, Glicko, Pi-rating) and expected goals models
+
+Engineer features from event data, lineups, injuries, fixture congestion and weather
+
+Calibrate probabilities and evaluate models with log-loss, Brier score and CLV
+
+2. Real-time models (in-play)
+
+Build models that update probabilities as the match unfolds, with sub-second latency
+
+Automate market suspension and reopening on key events (goals, red cards, penalties)
+
+3. Market analysis and anomaly detection
+
+Remove bookmaker margins, build sharp reference lines and monitor odds movements
+
+Build anomaly detection models that flag integrity risks
+
+Design leakage-free backtesting workflows
+
+4. LLM / GenAI
+
+Apply LLMs to generate match previews and explain predictions
+
+Build grounding/RAG mechanisms with strict hallucination controls
+
+5. Data pipelines and MLOps
+
+Build pipelines that ingest and normalize data from multiple providers
+
+Set up CI/CD for models: automated testing, validation and versioning before each release
+
+Roll out new models safely through shadow deployment and A/B testing against the current production model
+
+Monitor models in production (data and concept drift, latency, calibration, accuracy) and set up alerting
+
+Run scheduled retraining and recalibration as new matches and seasons come in
+
+Work with Backend, Data and Trading teams to ship models into the product
+
+6. Technical leadership
+
+Own the architecture of the modeling platform and make key technical decisions on model design, tooling and trade-offs
+
+Mentor junior and mid-level engineers; set standards for code, model and experiment reviews
+
+Translate business and trading needs into a modeling roadmap together with Product, Trading and Data leads
+
+Drive best practices in reproducibility, documentation and model governance
+
+Requirements
+
+Experience
+
+4+ years as an AI/ML Engineer or Data Scientist, including 2+ years in sports prediction or odds pricing
+
+A portfolio of models backtested over at least 2 seasons of data
+
+Proven experience shipping and operating models in production
+
+ML and statistics foundations
+
+Bachelor's degree or higher in Mathematics, Statistics, Computer Science or a related field
+
+Strong probability and statistics: Poisson variants, Bayesian methods, calibration
+
+Solid understanding of evaluating probabilistic models and preventing data leakage
+
+Technical skills
+
+Advanced Python and SQL
+
+Hands-on with ML libraries such as scikit-learn, XGBoost/LightGBM, PyTorch and statsmodels/PyMC
+
+Experience with MLOps tooling: experiment tracking and model registry (e.g. MLflow), workflow orchestration (e.g. Airflow), CI/CD for models
+
+Experience building LLM-powered features in production, including RAG, prompt design, output evaluation and hallucination control
+
+Time-series databases, streaming (e.g. Kafka) and low-latency APIs (e.g. FastAPI)
+
+Docker, Kubernetes, Git, Linux; experience with a major cloud (AWS or GCP)
+
+Strong English reading skills for technical material
+
+Domain knowledge
+
+Deep understanding of betting markets: odds formats, margin removal, EV, Kelly, CLV
+
+Strong knowledge of top European and Asian football leagues
+
+Nice to Have
+
+Experience with in-play pricing or direct data feed integration
+
+Multi-sport modeling experience
+
+Experience in anomaly detection / integrity monitoring
+
+LLM fine-tuning on sports data
+
+Published research, technical blog posts or open-source projects
+
+Sports data visualization skills
+
+
+
+
+Benefits
+
+Top-of-market salary
+
+Performance bonus tied to model accuracy and CLV, year-end bonus, on-call allowance
+
+Access to premium data, compute resources and an AI model budget
+
+Sponsorship for industry conferences
+
+Statutory insurance plus private healthcare
+
+12+ days of paid leave per year
+
+Career path to Lead Quant / Head of Modeling
+
+Hiring Process
+
+CV and portfolio screening
+
+60-minute technical assessment: odds conversion, margin removal, EV, Asian Handicap settlement
+
+5-day take-home: build a predictive model with a calibration report
+
+Technical interview: take-home defense, real-time system design, football deep-dive
+
+Interview with the CTO/leadership, then offer",2026-12-01T17:08:47
+js-96055546,jobstreet,https://id.jobstreet.com/id/job/96055546,AI Engineer,Pengiklan Anonim,"Tangerang Selatan, Banten, Indonesia",8 hari yang lalu,Machine Learning Engineer,"Job Responsibilities
+
+Merancang, mengembangkan, melatih, dan mengimplementasikan model AI/Machine Learning.
+
+Melakukan riset, eksperimen, dan optimalisasi model AI.
+
+Mengolah data, melakukan preprocessing, dan feature engineering.
+
+Mengintegrasikan solusi AI ke dalam sistem dan proses bisnis perusahaan.
+
+Berkolaborasi dengan tim lintas divisi untuk mengidentifikasi peluang penerapan AI.
+
+Qualifications
+
+Pendidikan minimal S1 di bidang Computer Science, IT, Mathematics, Statistics, atau bidang relevan.
+
+Menguasai Python dan framework AI/ML seperti TensorFlow, PyTorch, atau Scikit-learn.
+
+Memahami konsep Machine Learning dan Deep Learning, termasuk CNN, RNN, LSTM, dan Transformer.
+
+Berpengalaman dalam data preprocessing, model training, dan evaluation.
+
+Familiar dengan API development dan deployment tools seperti Docker, FastAPI, atau Flask.
+
+Memiliki kemampuan problem-solving, analytical thinking, dan komunikasi yang baik.
+
+Pengalaman menggunakan cloud AI platforms (AWS, GCP, atau Azure) menjadi nilai tambah.
+
+Sertifikasi AI/ML dan portofolio proyek yang relevan menjadi nilai tambah.
+
+Fresh graduates dengan portofolio kuat dipersilakan melamar. Pengalaman 2–5 tahun dalam pengembangan AI/ML menjadi nilai tambah untuk kandidat level mid-senior.",2026-12-01T17:08:47
+js-95583314,jobstreet,https://id.jobstreet.com/id/job/95583314,Data Scientist,PT. Berca Hardayaperkasa,"Jakarta Pusat, Jakarta Raya, Indonesia",7 hari yang lalu,Machine Learning Engineer,"Job Description:
+
+Integrating Machine Learning (ML) with a focus on real-world data experience adds a significant layer of technical depth to this role.
+
+You will work closely with Team in identifying potential data science solutions.
+
+Consolidate, verifying, analyzing, from operational data, transaction data, marketing data, and external data to develop hypotheses and building potential quick win use case or business improvement recommendation
+
+Hand in hand with data engineering and BI team identifying potential available data, for developing the business DataMart, build the models, train the model, validate, test it and fine tuning on real world use case
+
+In charge and comfortable in model presentation, articulating, communicating in concise, effective and clear communication during the model development towards line of business, risk team, and technical team.
+
+Collaborate with business and tech teams to define data-driven strategies.
+
+Interpret data insights and present findings to non-technical stakeholders.
+
+Training and Certification related to Data Science or Data Analytic.
+
+Recommend platforms, frameworks, and technologies for data science.
+
+Provide input on data strategy and product development decisions.
+
+
+
+
+Qualification:
+
+Bachelor's in Technical Information / Information System / Industry Engineering or any major with minimum GPA 3.00 (on a scale of 4.00).
+
+Minimum +3 years experience in the same field.
+
+Willingness to be deployed/stationed at Client Sites located NTB, Sumbawa for the duration of project assignments.
+
+Have strong knowledge of Java and Python, with hands-on experience applying Machine Learning frameworks and libraries such as TensorFlow, Keras, Spark MLlib, Scikit-learn, and Pandas. Experience with Snowflake is a plus.
+
+Basic to Intermediate knowledge in some of data science methodologies either classic or black box including but not limited to classical regression, neural network, association rules, sequence analysis, classification, cluster analysis, gradient boost, text mining, etc.
+
+Solid analytical and problem-solving skills to interpret, derive and create data-driven insights
+
+Actively contribute in all aspects of ML model development: data wrangling, feature engineering, model selection / architecture, training, offline evaluation, plans A/B experimentation & roll out (production)
+
+Passionate and/or practicing in data technologies (Big Data / ETL / Visualization / AI / ML / Deep Learning, etc) and care with details, numbers, and data quality.",2026-12-01T17:08:47
+js-95782291,jobstreet,https://id.jobstreet.com/id/job/95782291,AI Engineer,PT. Warlbor International Indonesia,"Batam, Kepulauan Riau, Indonesia",22 hari yang lalu,Machine Learning Engineer,"About the role
+
+Lead the development and implementation of AI and machine learning solutions that address business and operational needs across manufacturing. This role will help improve product quality, production efficiency, process optimisation, and supply chain performance by turning complex data into practical business outcomes. You will work closely with cross-functional teams to deliver reliable AI applications from concept through deployment and continuous improvement.
+
+Key responsibilities
+
+Develop and implement AI and machine learning solutions to support business and operational needs.
+
+Develop predictive analytics and AI models to improve product quality, production efficiency, and process optimisation.
+
+Develop computer vision solutions for defect detection, quality inspection, and process monitoring.
+
+Analyse production, quality, and operational data to identify business insights, optimisation opportunities, and potential risks.
+
+Develop AI solutions for demand forecasting, production planning, inventory management, and supply chain optimisation.
+
+Collaborate with Production, R&D, Quality, Engineering, and IT teams to translate business requirements into practical AI solutions.
+
+Develop, deploy, monitor, and continuously improve AI and machine learning models and applications to ensure accuracy, reliability, and business impact.
+
+Identify opportunities for process automation, productivity improvement, cost reduction, and quality enhancement through AI technology.
+
+Research and evaluate emerging technologies, including generative AI, computer vision, machine learning, and data analytics, for potential business applications.
+
+Prepare technical documentation and reports related to AI projects, model performance, and implementation.
+
+What we're looking for
+
+Bachelor’s degree in Computer Science, Artificial Intelligence, Data Science, Information Technology, Mathematics, Statistics, or a related field.
+
+Experience in AI engineering, machine learning, data science, or a related field.
+
+Strong programming skills in Python.
+
+Familiarity with AI and machine learning frameworks such as TensorFlow, PyTorch, or Scikit-learn.
+
+Strong analytical, problem-solving, and communication skills.
+
+Experience with computer vision, predictive analytics, or manufacturing data analytics is an advantage.
+
+Knowledge of generative AI, large language models, retrieval-augmented generation, or AI agents is a plus.
+
+Mandarin proficiency is preferred.
+
+Ability to work independently and collaboratively with cross-functional teams.",2026-12-01T17:08:47
+js-95840989,jobstreet,https://id.jobstreet.com/id/job/95840989,Machine Learning Engineer,PT SEDAAP SEJAHTERA BERSAMA,"Karanganyar, Jawa Tengah, Indonesia",21 hari yang lalu,Machine Learning Engineer,"Description
+
+Job Description
+
+• Mengembangkan dan mengelola pipeline data (ETL) yang mendukung pelatihan dan inferensi model AI.
+• Berkoordinasi dengan Supervisor Software dalam integrasi model AI ke dalam aplikasi dan sistem SSB.
+• Mengidentifikasi dan memetakan use case AI yang bernilai tinggi bagi bisnis SSB bersama Manager Digital Transformation.
+• Menyusun dokumentasi teknis: model card, pipeline documentation, dan user guide solusi AI.
+• Mengikuti perkembangan teknologi AI terkini dan merekomendasikan adopsi teknologi yang relevan kepada Manager.
+• Merancang, mengembangkan, dan melatih model machine learning untuk prediksi demand, forecast penjualan, dan analitik outlet.
+• Berkoordinasi dengan Supervisor Data Management dalam pengelolaan data training dan data pipeline.
+• Mengimplementasikan solusi Natural Language Processing (NLP) untuk chatbot, analisis ulasan pelanggan, dan asisten digital.
+• Mengeksplorasi penerapan computer vision untuk quality control produk dan monitoring outlet.
+• Melakukan evaluasi performa model secara berkala dan melakukan retraining apabila diperlukan.
+
+Job Requirement
+
+Job Requirement
+
+• Pendidikan minimal S1
+• Min. S1 Informatika atau bidang terkait.
+• Jurusan pendidikan salah satu dari: Informatika
+• Memahami framework AI seperti TensorFlow, PyTorch, atau sejenisnya.
+• Menguasai bahasa pemrograman dan memahami konsep AI/Machine Learning.
+
+Nilai Plus : 
+• Memiliki portofolio atau pengalaman di bidang AI menjadi nilai tambah.
+• Familiar dengan ekosistem teknologi Generative AI (LLM, Ollama, LangChain, dll.) dan pengembangan API menjadi nilai tambah.
+
+""HiredToday adalah situs lowongan kerja terpercaya di Indonesia sejak 2016, yang telah membantu ribuan orang mencari kerja melalui kolaborasi dengan ratusan perusahaan dari berbagai industri. HiredToday menawarkan lowongan kerja eksklusif yang mendukung aspirasi karier Anda""
+
+""Pihak HiredToday.com dan Perusahaan tidak akan meminta biaya dalam bentuk apapun pada saat melakukan proses recruitment. Mohon segera melaporkan kepada kami, apabila Anda jika pada saat diundang untuk interview dan diminta untuk melakukan pembayaran dengan sejumlah uang.""
+
+""HiredToday.com and the Company will not ask for any form of payment during the recruitment process. Please report to us immediately, if you are invited for an interview and asked to make a payment with a sum of money.""",2026-12-01T17:08:47
+js-95682932,jobstreet,https://id.jobstreet.com/id/job/95682932,AI Presales Engineer,PT. Lintas Teknologi Indonesia,"Jakarta Selatan, Jakarta Raya, Indonesia","27 hari yang lalu
+•
+Segera ditutup",Machine Learning Engineer,"Responsibilities :
+
+Identifying business needs and customer pain points that can be addressed through AI
+
+Designing AI solutions tailored to the customer’s specific requirements, infrastructure, security standards, and budget
+
+Developing high-level and low-level architecture for AI implementation
+
+Presenting AI products, technologies, and solutions to customers
+
+Preparing and demonstrating AI Proofs of Concept (PoC) or prototypes
+
+Creating technical proposals, solution designs, Bills of Quantities (BoQ), and responses to RFPs/RFIs
+
+Evaluating technologies, platforms, AI models, and vendors
+
+Serving as a technical advisor to customers and the sales team
+
+Calculating ROI, TCO, business benefits, and the feasibility of AI solutions
+
+Assisting the sales team throughout the tender process, technical negotiations, and deal closure
+
+Technical Qualifications :
+
+AI & Machine Learning Fundamentals
+
+Understanding of AI, Machine Learning, and Deep Learning concepts.
+
+Knowledge of model training, inference, fine-tuning, and evaluation.
+
+Understanding of AI applications for automation, prediction, classification, and recommendation.
+
+Generative AI, Agentic AI & LLM
+
+Knowledge of LLMs (GPT, Claude, Gemini, Llama, Mistral).
+
+Understanding of Generative AI, Prompt Engineering, and RAG architecture.
+
+Knowledge of embeddings, vector databases, and semantic search.
+
+Understanding of AI Agents, multi-agent systems, LLM orchestration, and API integration.
+
+AI Platform & Infrastructure
+
+Understanding of GPU servers, computing resources, and AI infrastructure.
+
+Knowledge of cloud AI platforms and on-premise deployment.
+
+Familiarity with Docker, Kubernetes, GPU acceleration, MLOps, and LLMOps.
+
+Understanding of scalability, performance, availability, and capacity planning.
+
+Data Engineering & Database
+
+Knowledge of SQL, database architecture, data warehouses, and data lakes.
+
+Understanding of data pipelines and ETL/ELT processes.
+
+Familiarity with vector databases such as Milvus and Pinecone.
+
+Understanding of data governance, quality, and security.
+
+AI Security & Governance
+
+Understanding of AI security, data privacy, and responsible AI.
+
+Knowledge of AI governance and model risk management.
+
+Awareness of prompt injection, data leakage, and security threats.
+
+Understanding of access control, audit trails, and regulatory compliance.
+
+
+
+
+Preferred Qualifications:
+
+Bachelor's degree in Computer Science, Information Technology, Engineering, or a related field.
+
+Experience in IT solution architecture, technical consulting, cloud infrastructure, AI/ML, or technical pre-sales.
+
+Strong analytical, problem-solving, and customer-facing skills.
+
+Relevant AI, Cloud, or Infrastructure certifications are an advantage
+
+Strong communication, presentation, customer engagement, technical documentation, and business development suppor",2026-12-01T17:08:47
+js-95910979,jobstreet,https://id.jobstreet.com/id/job/95910979,Data Analyst,PT Kinarya Alihdaya Mandiri,"Jakarta Selatan, Jakarta Raya, Indonesia",15 hari yang lalu,Machine Learning Engineer,"Requirement :
+
+Pendidikan Minimal S1 Teknik Informatika/Sistem Informasi/Teknik Telekomunikasi/Manajemen Informatika/Statistika/Matematika
+
+Memahami pemrograman Python, Shell Script dan SQL, Query Database dan Scipting Unix, Linux
+
+Paham Terkait Pandas
+
+Memiliki Pengalaman kerja minimal 1 Tahun dibidang Data Analyst, Data Scienties
+
+Lebih disukai Memahami Aplikasi Pentaho / Tableau dan HADOOP, Power BI
+
+Paham terkait automations (SSH)
+
+Dapat bekerja dalam team, Komunikatif
+
+Dapat menangani tugas secara bersamaan (multitasking) dan Fast learner
+
+Menguasai MS Office dengan baik
+
+Bersedia berkerja overtime
+
+
+
+
+Responsibilities :
+
+Membuat reporting daily, weekly & monthly
+
+Mengerjakan hal yang berhungan dengan Database
+
+Pengolahan data menggunakan SQL, Data Entry (Excel)
+
+Bertanggungjawab dalam menggabunkan database
+
+Pengolahan Bigdata, membuat dashboard
+
+Melakukan analisa laporan & Membuat Script Query",2026-12-01T17:08:47
+js-96081814,jobstreet,https://id.jobstreet.com/id/job/96081814,AI Engineer,PT Inovasi Daya Solusi,"Jakarta Selatan, Jakarta Raya, Indonesia",7 hari yang lalu,Machine Learning Engineer,"KEY RESPONSIBILITIES
+
+Data Analysis: Analyze datasets to identify patterns, trends, and actionable insights.
+
+AI/ML Development: Design, develop, and optimize machine learning models and AI-powered solutions.
+
+LLM Solutions: Build and implement applications using LLMs, RAG, NLQ/Text-to-SQL, or equivalent technologies.
+
+Model Deployment: Deploy and integrate AI models into production environments, including self-hosted LLM solutions.
+
+Technical Documentation: Maintain documentation of AI development processes, experiments, and implementations.
+
+Cross-Functional Collaboration: Collaborate with Engineering and Product teams to deliver AI solutions aligned with business needs.
+
+
+
+
+JOB SPECIFICATION
+
+Professional Experience: Minimum 2 years of relevant experience in AI Engineering, Machine Learning, or related fields.
+
+Programming Skills: Proficient in Python and relevant AI/ML libraries and frameworks.
+
+AI/ML Knowledge: Strong understanding of machine learning concepts, model development, and evaluation.
+
+Generative AI: Hands-on experience with LLMs, RAG, NLQ/Text-to-SQL, or similar AI technologies.
+
+LLM Deployment: Familiar with local or self-hosted LLM deployment using Ollama or equivalent tools.
+
+Software Development: Experience with REST APIs, Git, and software development best practices.
+
+Soft Skills: Strong analytical, problem-solving, communication, and collaboration skills.",2026-12-01T17:08:47
+js-95655045,jobstreet,https://id.jobstreet.com/id/job/95655045,AI / Machine Learning Engineer,PT INTELIGENSIA TRANSFORMASI BANGSA,"Bandung, Jawa Barat, Indonesia","28 hari yang lalu
+•
+Segera ditutup",Machine Learning Engineer,"PT Inteligensia Transformasi Bangsa adalah perusahaan teknologi yang berfokus pada Artificial Intelligence (AI), Cybersecurity, Data, dan Digital Transformation.
+Deskripsi Pekerjaan
+
+Kami mencari AI / Machine Learning Engineer untuk merancang, mengembangkan, dan mengintegrasikan solusi AI ke dalam platform digital perusahaan. Kandidat akan terlibat dalam machine learning, analitik data, LLM/RAG, dan sistem rekomendasi.
+
+Tanggung Jawab
+
+·         Mengembangkan model Machine Learning untuk analisis dan prediksi berbasis data.
+
+·         Melakukan data preprocessing, feature engineering, dan model evaluation.
+
+·         Mengembangkan fitur AI untuk aplikasi web dan platform digital.
+
+·         Mengembangkan atau mengintegrasikan LLM dan Retrieval-Augmented Generation (RAG).
+
+·         Mengembangkan sistem rekomendasi dan intelligent analytics.
+
+·         Menggunakan Python untuk pengembangan model dan AI services.
+
+·         Membangun API untuk integrasi model AI dengan aplikasi web.
+
+·         Melakukan eksperimen, pengujian, evaluasi, dan optimasi model.
+
+·         Bekerja sama dengan Full Stack Developer dalam implementasi solusi.
+
+Kualifikasi
+
+·         Pendidikan minimal S1 Informatika, Ilmu Komputer, Data Science, atau bidang terkait.
+
+·         Pengalaman 2–5 tahun di bidang AI, Machine Learning, atau Data Science.
+
+·         Menguasai Python serta Pandas, NumPy, dan Scikit-learn.
+
+·         Memahami supervised dan unsupervised machine learning.
+
+·         Memahami data preprocessing dan model evaluation.
+
+·         Memiliki pengalaman dengan TensorFlow atau PyTorch.
+
+·         Memahami REST API dan integrasi sistem.
+
+·         Memahami konsep dasar LLM dan Generative AI.
+
+Nilai Tambah
+
+·         Pengalaman mengembangkan RAG dan semantic search.
+
+·         Familiar dengan LangChain, LlamaIndex, atau framework sejenis.
+
+·         Pengalaman menggunakan ChromaDB atau FAISS.
+
+·         Memahami PostgreSQL dan data engineering.
+
+·         Pengalaman predictive analytics atau recommendation systems.
+
+·         Familiar dengan Docker atau cloud infrastructure.
+
+Ketentuan Kontrak
+
+Posisi ini merupakan kontrak proyek selama 6 bulan. Perpanjangan kontrak dapat dipertimbangkan berdasarkan kebutuhan proyek, kinerja individu, dan kebutuhan bisnis, tetapi tidak dijamin. Kirimkan CV terbaru serta portfolio atau GitHub profile (jika tersedia) melalui JobStreet.",2026-12-01T17:08:47
+js-96150653,jobstreet,https://id.jobstreet.com/id/job/96150653,Data Analyst,SkytreeDGTL,"Jakarta Raya, Indonesia",4 hari yang lalu,Machine Learning Engineer,"Data Analyst
+
+
+ This position is suitable for anyone who are obsessed in finding hidden answers and patterns behind numbers.
+
+
+RESPONSIBILITIES
+
+You will be in charge in managing datas from primary and secondary sources.
+You will be responsible in managing the organization’s analytics dashboard.
+You can interpret the datas, find patterns or trends, and gain meaningful insights from it.
+You must also be able to create data reports and present it to the team.
+
+
+REQUIREMENTS
+
+You can come from any educational background, as long as you have the right attitude and experience.
+Fresh graduate may apply, but past exposure in data analytics is a huge plus.
+You’re familiar with data analytics process; analytics tools e.g. Google Analytics, Facebook Pixel, etc; and also with Google Data Studio.
+You’re good in data visualization.
+You have good communication and presentation skills.
+You’re a self starter and you can work in multiple projects at one time, you’re also able to work independently under high pressure.",2026-12-01T17:08:47
+js-96089213,jobstreet,https://id.jobstreet.com/id/job/96089213,Data Scientist,PT. Prima Vista Solusi,"Kebayoran Lama, Jakarta Raya, Indonesia",7 hari yang lalu,Machine Learning Engineer,"Job Description
+
+Responsible for conducting data research and analyst
+Mining data from primary and secondary sources, then reorganizing data in a format that can be easily read by either human or machine
+Analyze data to drive optimization and improvement of product development, marketing techniques and business strategies
+Ensure and assess the effectiveness and accuracy of data sources and data gathering techniques
+Develop custom data models, process and tools to monitor and analyze model performance and data accuracy
+Coordinate with different functional teams to implement models and monitor outcomes
+Minimum Qualifications
+
+Bachelor’s Degree in Mathematics/Statistic/Computer Science/another quantitative field from reputable university with GPA > 3.00
+Minimum 1-2 years of experience in data scientist/data analyst/related field
+Experience working with and creating data architectures
+Knowledge of advanced statistical techniques and concepts (regression, properties of distributions, statistical test and proper usage, etc.)
+Strong problem-solving skills and analytical thinking
+A drive to learn and master new technologies and techniques
+Adaptable with dynamic work environment",2026-12-01T17:08:47
+js-96172918,jobstreet,https://id.jobstreet.com/id/job/96172918,AI Engineer,PT Autopedia Sukses Lestari Tbk.,"Jakarta Selatan, Jakarta Raya, Indonesia",4 hari yang lalu,Machine Learning Engineer,"Job Description
+
+Develop, implement, and maintain AI/ML models and solutions to support business processes and operational efficiency.
+
+Build AI-powered applications using Generative AI, Large Language Models (LLM), NLP, and machine learning technologies.
+
+Develop AI integration with internal systems, APIs, databases, and business applications.
+
+Conduct data processing, model testing, evaluation, deployment, and performance optimization.
+
+Implement prompt engineering, RAG (Retrieval-Augmented Generation), and AI agents for business use cases.
+
+Collaborate with cross-functional teams to identify business needs and develop AI-driven solutions.
+
+Requirements
+
+Bachelor's degree in Computer Science, Informatics, Information Technology, Data Science, AI, or a related field.
+
+Minimum 1 year of experience as an AI Engineer, Machine Learning Engineer, Data Scientist, or related role.
+
+Proficient in Python and familiar with AI/ML frameworks such as TensorFlow, PyTorch, or Scikit-learn.
+
+Familiar with Generative AI, LLM, prompt engineering, RAG, and AI agent development.
+
+Experience working with APIs, databases (SQL/NoSQL), and data processing.
+
+Strong analytical thinking, problem-solving skills, and ability to collaborate with cross-functional teams.",2026-12-01T17:08:47
+js-95997934,jobstreet,https://id.jobstreet.com/id/job/95997934,NextGen AI Innovator,PT Asian Bulk Logistics,"Jakarta Raya, Indonesia",12 hari yang lalu,Machine Learning Engineer,"About ABL
+
+ABL Group is an end-to-end logistics and infrastructure solutions provider with global operations. Serving the global energy commodities sector, ABL Group delivers a comprehensive range of integrated services spanning container logistics, rail freight, onshore infrastructure, port management, barging, towage, stevedoring, transhipment, and ocean-going vessel operations.
+
+What We Offer
+
+12-month accelerated program with full-time employment opportunities.
+
+Intensive AI training and hands-on On-the-Job Training (OJT).
+
+Competitive compensation and comprehensive benefits package.
+
+High-impact exposure to global logistics and digital transformation projects.
+
+Qualifications
+
+Hold a Bachelor’s degree (S1) in Computer Science, Information Engineering, Information Systems, Statistics, Mathematics, Industrial Engineering, or a related field, with graduates from top-ranked domestic or overseas universities or Master’s degree holders preferred.
+
+Achieved a minimum cumulative GPA of 3.25 on a 4.00 scale.
+
+Possess 2–3 years of professional experience, preferably in data, digital, or Artificial Intelligence, including experience leading digital projects.
+
+Demonstrate a solid understanding of Generative AI, Agentic AI, and machine learning fundamentals.
+
+Fluent in both spoken and written English, with a preferred TOEFL ITP score of at least 550 or IELTS 6.5.
+
+Must be an Indonesian citizen.
+
+Willing to be placed across any ABL Group business unit.",2026-12-01T17:08:47
+js-94502674,jobstreet,https://id.jobstreet.com/id/job/94502674,Senior AI ML Engineer (Computer Vision),Stedi Talent Solution,"Jakarta Raya, Indonesia",30+ hari yang lalu,Machine Learning Engineer,"About the Company
+
+
+Our client is a US-based software aggregator that leverages AI and machine learning to build scalable, intelligent solutions.
+
+About the Role
+
+
+Our client is seeking an AI / Machine Learning Engineer who is passionate about designing, building, and deploying data-driven models into real-world applications. In this role, you will work on developing, training, and optimizing machine learning models, while collaborating closely with software engineers to integrate AI solutions into production systems.
+
+Responsibilities
+
+Design, build, train, and evaluate machine learning and AI models for real-world use cases.
+Work with structured and unstructured data to develop predictive, classification, or generative models.
+Develop and maintain data pipelines for data collection, preprocessing, and feature engineering.
+Deploy machine learning models into production environments and monitor their performance.
+Optimize models for accuracy, scalability, and efficiency.
+Collaborate with cross-functional teams (engineering, product, data) to translate business needs into AI solutions.
+Leverage AI-assisted development tools (GitHub Copilot, Cursor, Warp, etc.) to improve development speed and code quality.
+Qualifications
+
+Minimum 8 years of relevant experience in AI, Machine Learning, or Data Science roles.
+Excellent English communication skills.
+Strong proficiency in Python and common ML frameworks (TensorFlow, PyTorch, scikit-learn, or similar).
+Familiarity with deploying ML models in cloud environments (AWS, GCP, Azure, or ﻿similar).
+Strong communication skills and ability to work effectively in a remote, cross-functional team.
+Experience using AI coding assistants (Copilot, Cursor, Warp) is a strong plus.
+Indonesian Citizen.
+
+If you thrive in a demanding, fast-paced environment and are eager to work on impactful AI-driven products, this could be the perfect opportunity for you.",2026-12-01T17:08:47
+js-95666549,jobstreet,https://id.jobstreet.com/id/job/95666549,AI Engineer,Pengiklan Anonim,"Jakarta Utara, Jakarta Raya, Indonesia","28 hari yang lalu
+•
+Segera ditutup",Machine Learning Engineer,"Requirements
+
+Bachelor’s degree in Computer Science, Informatics, Software Engineering, Data Science, Mathematics, or a related field.
+
+Basic understanding of Python and software development fundamentals.
+
+Familiar with machine learning and AI concepts such as supervised/unsupervised learning, model training, evaluation, and inference.
+
+Familiar with Python libraries such as Pandas, NumPy, Scikit-learn, and basic experience with PyTorch or TensorFlow.
+
+Basic understanding of Generative AI, LLMs, prompt engineering, and AI APIs.
+
+Familiar with REST APIs and basic database concepts.
+
+Good analytical and problem-solving skills.
+
+Willingness to learn and work with new AI/ML technologies.
+
+Experience through academic projects, internships, bootcamps, or personal AI projects is a plus.
+
+Responsibilities
+
+Assist in developing, testing, and deploying AI/ML solutions for business use cases.
+
+Prepare, clean, and analyze datasets for model development.
+
+Implement and evaluate machine learning models under the guidance of senior engineers.
+
+Develop AI-powered features using LLMs, AI APIs, or existing machine learning models.
+
+Build and maintain basic AI/ML pipelines and integrate models into applications through APIs.
+
+Conduct experiments, evaluate model performance, and document results.
+
+Collaborate with software engineers and other teams to integrate AI features into existing systems.
+
+Monitor AI/ML solutions and assist in troubleshooting model or integration issues.
+
+Keep up with emerging AI technologies and contribute ideas for improving existing AI solutions.",2026-12-01T17:08:47
+js-96142295,jobstreet,https://id.jobstreet.com/id/job/96142295,Database Engineer,PT Techdirect Indonesia Services,"Jakarta Raya, Indonesia",5 hari yang lalu,Machine Learning Engineer,"About the team
+
+You will join the Database team in Technology Operations. We are bringing a real-money transactional platform live on our own infrastructure in Asia during 2027. It is a hands-on build: you will get to know the platform in depth, then run it.
+
+What you will do
+
+•     Own three MySQL estates: Aurora MySQL 8 behind an event-sourced, high-write wallet service; MySQL 8 (writer, reader and reporting) for the sportsbook; MySQL 8.4 primary-replica for casino games aggregation.
+
+•     Build the databases for our new AWS environment with backup, point-in-time recovery, monitoring and alerting in place from day one.
+
+•     Design cross-region replication for the money path: active-passive, one writer, agreed RPO and RTO, proven by failover tests.
+
+•     Run the first restore tests and write the recovery runbooks, so restore and failover become repeatable go-live gates.
+
+•     Measure peak capacity under load (TPS, queue depth, slow queries, lock waits, deadlocks) and lead the database side of load testing.
+
+•     Plan for running outside managed Aurora: self-managed replication and point-in-time recovery for workloads that move to our data centres.
+
+•     Work with developers to remove database-specific locking dependencies, and review schema changes and migrations before release.
+
+•     Work with our managed DBA partner on 24/7 coverage and take part in the on-call rota.
+
+What success looks like in the first six months
+
+•     Restore and failover tested, timed and documented for all three estates.
+
+•     A capacity baseline at production peak, with the limits known before go-live.
+
+•     Database dashboards and alerts live in our Grafana stack.
+
+•     A cross-region design for the wallet and bet data agreed and in build.
+
+Must have
+
+•     6+ years in database engineering or administration, including 3+ years running MySQL 8 in production at scale.
+
+•     Hands-on Aurora MySQL.
+
+•     Replication (GTID, semi-sync), failover, binlog-based point-in-time recovery, and backup and restore you have actually tested (XtraBackup, mydumper or similar).
+
+•     Query tuning, InnoDB locking and deadlock analysis, capacity planning.
+
+•     High-write OLTP workloads under heavy load.
+
+•     Scripting in Bash or Python.
+
+•     Fluent written and spoken English.
+
+Nice to have
+
+•     ProxySQL, Orchestrator, Percona Toolkit or PMM.
+
+•     Event-sourced systems; EF Core or another .NET data layer.
+
+•     Terraform for database infrastructure; MySQL on Kubernetes.
+
+•     Payments, wallets or online gaming platforms.
+
+Technology you will work with
+
+Data - Aurora MySQL 8, MySQL 8 and 8.4, RabbitMQ, database-backed queues
+
+Cloud - AWS (Aurora, S3, KMS, CloudWatch), GCP
+
+Applications - .NET 8/10 (Orleans), Java 25 (Spring Boot 3)
+
+Observability - OpenTelemetry, Grafana, Prometheus
+
+How we work
+
+•     English is our working language; all runbooks, designs and post-incident reviews are written in English.
+
+•     Everything is built as code and goes through peer review and our change management process.
+
+•     Security first: no secrets in code or files, least-privilege access, and every change traceable.
+
+•     We document as we go. If it is not written down, it is not done.",2026-12-01T17:08:47
+js-96178482,jobstreet,https://id.jobstreet.com/id/job/96178482,Senior Data Scientist,PT. IDX CONSULTING,"Jakarta Raya, Indonesia",15 hari yang lalu,Machine Learning Engineer,"id/x partners is looking for talented and creative Senior Data Scientists to work on cutting edge machine learning models. Ideal candidate should be highly skilled in all aspects of data analytics, including processing, mining, model generation, and visualization. The candidate must possess excellent written and verbal communication skills with the ability and knowhow to collaborate effectively with domain experts and IT leadership team. Ultimately, we are after someone who is flexible, fast learner, result-focused, innovative, and enjoying data.
+
+Responsibilities
+
+Well versed with Data Science and Machine learning based solutions and frameworks
+Work on a large dataset on financial services domain, do number crunching, need to see through the data and analyze it to find conclusion.
+Gather, manage, and scrub data collected from various data platforms, to be used as training and test data to develop the ML System.
+Ability to interpret the logical side of the data, demonstrate expertise in advanced analytics and support analytics project implementation.
+Collaborate with Data Engineer and other Business Unit Leads to determine the system technical and functional specification.
+Researching & Development on how to improve models, by using vast amount and unique set of data.
+Requirements
+
+Preferably Bachelor’s Degree in mathematics, computer science, statistics, engineering, and related major
+Have more than 3 years of experience as Data Scientist
+Experience in leading team or project
+Passionate about Machine Learning and be an expert with Auto ML, ML Ops, and data science on ML platform.
+Good in applying statistics skills, such as distributions, statistical testing, regression, etc.
+Data-oriented personality and has passion in big data.
+Solid analytical and problem-solving skills to create data-driven insights.
+Excellent communication skills both verbal and written.
+Exceptional at collaborating with both technical and business people.
+Highly organized with a strong eye for detail
+We offer:
+
+Attractive salary including THR
+Work in dynamic environment
+Health Insurance (after passing 3-month probation)
+Work in a startup with rapid innovation and experimentation
+Out-of-town, transportation and mobile phone allowance
+Quarterly company gathering
+Annual company outing within Indonesia and ASEAN region
+
+We will give you chance to grow, and if you demonstrate high performance during 1-year contract based, you will be promoted to permanent employee and entitled annual performance bonus for the next year.",2026-12-01T17:08:47
+js-95768140,jobstreet,https://id.jobstreet.com/id/job/95768140,Senior Data Scientist,PT Home Credit Indonesia,"Jakarta Selatan, Jakarta Raya, Indonesia",22 hari yang lalu,Machine Learning Engineer,"In this role, you will work with large amount of data and information and provide other departments with modelling, advance analytics, and automation support with focus on Big Data and Scoring.
+
+
+
+
+Key responsibilities:
+
+Build machine learning model and monitor the result for various internal departments and external partners.
+
+Deploy predictors or machine learning model in Real Time Decision Engine (Python based).
+
+Knowledge sharing with teammates and be expert consultant for assigned area of knowledge. The assigned area will be connected to Big data and Scoring.
+
+
+
+
+We welcome talents with these qualities:
+
+Bachelor's or Master's degree, majoring in Statistics, IT, Applied Mathematics, Physics, Engineering or equivalent and/or quantitative fields (eg. algebra, probability theory, operational research, machine learning).
+
+Minimum 3 years in a modelling/data science team.
+
+Proficient with Python for data science (scikit-learn, xgboost, lgbm, etc.), PySpark, Power BI, Apache Airflow, Git, and SQL queries.
+
+Have a solid understanding of predictive model using both statistical (classical) and machine learning models.
+
+Familiar with risk credit scoring, NLP, and hadoop ecosystem will be an advantage.
+
+Adaptable to work in a dynamic and agile environment.
+
+Excellent communication in English, both written and spoken.",2026-12-01T17:08:47
+js-95492419,jobstreet,https://id.jobstreet.com/id/job/95492419,AI Transformation Senior Manager,PT Asthanesia Global Investama,"Bogor, Jawa Barat, Indonesia","30+ hari yang lalu
+•
+Segera ditutup",Machine Learning Engineer,"AI Strategy & Discovery
+
+Analyze current business processes across departments to identify opportunities for AI-based optimization (e.g., Generative AI, Predictive Analytics, NLP, Computer Vision).
+
+Collaborate with stakeholders to understand pain points, inefficiencies, and automation opportunities.
+
+Develop and maintain an AI roadmap aligned with the company’s strategic goals.
+
+Solution Design & Evaluation
+
+Recommend suitable AI approaches for identified use cases (build vs buy).
+
+Evaluate and compare available AI solutions, tools, platforms, or vendors.
+
+Prepare feasibility assessments, ROI projections, and implementation plans.
+
+Implementation & Oversight
+
+Lead or support the deployment of selected AI solutions.
+
+Coordinate with internal teams, vendors, and third-party providers to ensure successful rollout.
+
+Monitor performance, user adoption, and business impact post-implementation.
+
+AI Awareness & Enablement
+
+Educate teams on AI capabilities and create internal awareness about AI-driven transformation.
+
+Stay updated with emerging AI trends and technologies relevant to the business.
+
+
+
+
+Qualification
+
+Bachelor's degree in Computer Science, Data Science, Engineering, Business IT, or a related field. (Master’s preferred)
+
+3+ years experience in AI, data science, or digital transformation roles in retail companies preferred. Experience in Agentic AI is a must
+
+Knowledge of different AI domains such as Generative AI (e.g., LLMs), Predictive Modeling, NLP, and automation technologies (e.g., RPA, Machine Vision).
+
+Experience in solution evaluation, vendor comparison, and project implementation.
+
+Strong analytical and business process mapping skills.
+
+Excellent communication and stakeholder management abilities.",2026-12-01T17:08:47
+js-96202226,jobstreet,https://id.jobstreet.com/id/job/96202226,AI Specialist (Artificial Intelligence & Automation),PT Mega Ponsel Indonesia,"Jakarta Barat, Jakarta Raya, Indonesia",1 hari yang lalu,Machine Learning Engineer,"KUALIFIKASI :
+
+A. Pendidikan dan Pengalaman
+
+Pendidikan minimal D3/S1 jurusan Teknik Informatika, Sistem Informasi, Ilmu Komputer, Teknik Komputer, Multimedia, atau bidang lain yang relevan.
+
+Memiliki pengalaman minimal 1–2 tahun dalam penggunaan, pengembangan, atau implementasi teknologi Artificial Intelligence (AI), Automation, dan Digital Technology.
+
+Fresh graduate dipersilakan melamar apabila memiliki kemampuan teknis, portofolio proyek AI, dan pemahaman yang baik mengenai teknologi AI.
+
+Memiliki portofolio hasil implementasi AI, workflow automation, chatbot, atau proyek digitalisasi menjadi nilai tambah.
+
+B. Penguasaan Teknologi Artificial Intelligence
+
+Menguasai berbagai AI tools seperti ChatGPT, Google Gemini, Claude, Microsoft Copilot, Perplexity, dan platform AI lainnya.
+
+Memahami konsep Large Language Model (LLM), Generative AI, AI Agents, dan penerapannya dalam kebutuhan bisnis.
+
+Menguasai Prompt Engineering, termasuk kemampuan membuat system prompt, structured prompt, dan prompt untuk kebutuhan analisis data.
+
+Mampu memanfaatkan AI untuk membuat dokumen, laporan, analisis, presentasi, formula, konten, dan kebutuhan administrasi perusahaan.
+
+Memahami cara kerja AI, keterbatasan output AI, serta mampu melakukan validasi dan verifikasi hasil yang dihasilkan AI.
+
+Mampu melakukan riset dan evaluasi terhadap tools AI terbaru untuk menemukan solusi yang paling efektif dan efisien.
+
+C. AI Automation & System Integration
+
+Memahami dan mampu membuat workflow automation menggunakan tools seperti n8n, Make, Zapier, atau platform sejenis.
+
+Memahami penggunaan API, Webhook, JSON, dan integrasi antarplatform.
+
+Mampu mengintegrasikan AI dengan Google Workspace, Microsoft Office, Google Sheets, Excel, dan aplikasi bisnis lainnya.
+
+Mampu membuat sistem otomatisasi untuk mengurangi pekerjaan manual dan pekerjaan administratif yang berulang.
+
+Mampu mengembangkan AI Chatbot untuk kebutuhan internal perusahaan maupun customer service.
+
+Memahami dasar pemrograman seperti Python, JavaScript, atau bahasa pemrograman lainnya menjadi nilai tambah.
+
+Mampu melakukan troubleshooting, pengujian, dan perbaikan terhadap workflow atau sistem otomatisasi yang dibuat.
+
+D. Data Analysis & Business Intelligence
+
+Mampu memanfaatkan AI untuk mengolah, membaca, menganalisis, dan menyajikan data perusahaan.
+
+Menguasai Microsoft Excel dan Google Sheets, termasuk formula, Pivot Table, dan pengolahan data.
+
+Mampu membuat laporan otomatis, dashboard, serta visualisasi data menggunakan Power BI, Looker Studio, atau tools sejenis.
+
+Mampu mengidentifikasi pola, tren, anomali, serta memberikan insight berdasarkan data perusahaan.
+
+Mampu memanfaatkan AI untuk membantu analisis penjualan, stok barang, produktivitas karyawan, biaya operasional, dan performa bisnis.
+
+E. AI Content & Creative Technology
+
+Memahami penggunaan Generative AI untuk pembuatan gambar, video, audio, desain grafis, dan materi promosi.
+
+Menguasai tools seperti Midjourney, DALL-E, Canva AI, Adobe Firefly, Runway, Kling AI, atau tools sejenis.
+
+Memahami penggunaan AI untuk video editing, voice over, subtitle, script writing, dan pengembangan konten digital.
+
+Mampu menghasilkan materi visual dan konten promosi yang sesuai dengan identitas serta kebutuhan brand perusahaan.
+
+Memahami dasar desain grafis, videografi, dan storytelling menjadi nilai tambah.
+
+F. Kemampuan Personal
+
+Memiliki kemampuan analisis dan problem solving yang kuat.
+
+Memiliki pola pikir sistematis, inovatif, kreatif, dan berorientasi pada solusi.
+
+Memiliki kemampuan komunikasi dan presentasi yang baik.
+
+Mampu bekerja sama dengan berbagai departemen untuk memahami kebutuhan dan kendala operasional.
+
+Mampu memberikan training, edukasi, serta pendampingan kepada karyawan dalam penggunaan teknologi AI.
+
+Memiliki inisiatif tinggi, cepat mempelajari teknologi baru, dan mampu bekerja dengan target.
+
+Memiliki integritas dan memahami pentingnya keamanan data, kerahasiaan informasi, serta penggunaan AI secara bertanggung jawab.",2026-12-01T17:08:47
+js-96047089,jobstreet,https://id.jobstreet.com/id/job/96047089,Data Science Analyst,PT ABISHAR TECHNOLOGIES INDONESIA,"Jakarta Selatan, Jakarta Raya, Indonesia",8 hari yang lalu,Machine Learning Engineer,"WE'RE HIRING!
+Data Science Analyst
+
+
+
+
+Client : Mining Company
+
+Placement: WFO at Pondok Indah, South Jakarta
+Experience: 3–5 Years
+
+Job Requirements
+
+Bachelor's Degree (S1) in Computer Science, IT, Information Systems, Statistics, Mathematics, Data Science, or related fields.
+
+Minimum 3–5 years of experience in Data Analytics, Business Intelligence, or Data Science.
+
+Strong SQL skills and experience handling large datasets.
+
+Proficient in Python (Pandas, NumPy, Scikit-Learn).
+
+Strong knowledge of Statistics, Machine Learning, and Predictive Analytics.
+
+Hands-on experience with Power BI is mandatory, including DAX, data modeling, and dashboard development.
+
+Familiar with Microsoft Fabric, Azure Data Platform, SQL Server, or Data Warehouse.
+
+Understanding of Data Validation, Data Cleansing, and Data Quality Management.
+
+
+
+
+Preferred Qualifications
+
+Familiarity with Power Apps, Power Automate, Generative AI, or Azure OpenAI.
+
+Experience in Mining, Heavy Equipment, or Energy industries is a plus.
+
+Good analytical thinking, problem-solving, and communication skills.",2026-12-01T17:08:47
+js-95893316,jobstreet,https://id.jobstreet.com/id/job/95893316,AI Enablement & Business Process Automation Specialist,PT Rieckermann Indonesia,"Jakarta Selatan, Jakarta Raya, Indonesia",17 hari yang lalu,Machine Learning Engineer,"Turn AI into Better Ways of Working!
+
+Are you passionate about AI, business process improvement, and helping people work smarter?
+
+We are looking for an AI Enablement & Business Process Automation Specialist to help transform traditional, manual business operations into smarter, more efficient, AI-enabled workflows.
+
+This is an exciting opportunity to bring a fresh, technology-driven mindset into an engineering solutions business, empowering colleagues across Administration, Accounting, and Sales to embrace AI and automation.
+
+Key Responsibilities :
+
+Identify manual, repetitive business processes and opportunities for AI adoption and automation.
+
+Introduce and implement AI tools such as Microsoft Copilot, ChatGPT, and Claude to improve daily productivity.
+
+Develop practical automation solutions using Microsoft Power Automate, Excel, and other relevant tools.
+
+Support process improvement initiatives across Administration, Accounting, and Sales.
+
+Train, guide, and empower employees to adopt AI tools through hands-on coaching and knowledge sharing.
+
+Collaborate with stakeholders to understand operational challenges and deliver practical solutions.
+
+Essential Qualifications :
+
+Bachelor's degree in industrial engineering, Information Systems, Business, or a related discipline.
+
+2–5 years of experience in Business Operations, Process Improvement, Business Analysis, or Automation.
+
+Strong Excel skills, including Pivot Tables and Power Query.
+
+Hands-on experience using AI tools for practical business applications.
+
+Good communication skills in Bahasa Indonesia and English.
+
+Patient, curious, proactive, and comfortable working with diverse stakeholders.
+
+Preferred Qualifications :
+
+Experience in technology-driven companies or digital transformation environments.
+
+Familiarity with Microsoft Power Automate, Python, and Salesforce.
+
+Experience introducing automation to non-technical teams.
+
+Be the catalyst for our digital transformation and grow into a broader Operations Management role.
+
+Ready to make work smarter? Apply now and help us shape the future of our operations!",2026-12-01T17:08:47
+js-96202576,jobstreet,https://id.jobstreet.com/id/job/96202576,Software Engineer - Full Stack & AI,Saum & Viebahn,"Jakarta Selatan, Jakarta Raya, Indonesia",1 hari yang lalu,Machine Learning Engineer,"About Us
+
+Saum & Viebahn is a German company with over 125 years of history, specializing in high-quality interior textiles. We are expanding into Indonesia, and you will be one of our first three team members in Jakarta. At the beginning remote and then in our future office in south Jakarta.
+
+We are modernizing our software infrastructure and building an AI-first architecture combining business data, operational ontologies, mathematical optimization, and intelligent automation.
+
+You will work closely with executive management in Germany, including a member with a background in theoretical physics, machine learning, and software development.
+
+What You'll Do
+
+Develop and maintain applications using Python, Django, React, and PostgreSQL.
+
+Build business solutions, including ERP integrations, electronic invoicing, and workflow automation.
+
+Fix bugs, maintain production systems, and develop automated tests.
+
+Design data pipelines and help build our operational ontology.
+
+Explore mathematical optimization, probabilistic modelling, Monte Carlo simulations, and AI agents.
+
+Understand business workflows and translate them into practical software solutions.
+
+We encourage AI-assisted programming, combined with appropriate code understanding, review, and testing, especially for business-critical functionality.
+
+Our Technology Stack
+
+Backend: Python, Django, PostgreSQL, Redis
+
+Frontend: React, TypeScript, Tailwind CSS
+
+Infrastructure: Linux, Docker, NGINX, Git
+
+AI & Data: Ontologies, graph theory, data pipelines, LLMs, optimization
+
+You do not need to know every technology. We value the ability and motivation to learn independently.
+
+Who We're Looking For
+
+Bachelor's degree or higher in Computer Science, Mathematics, Physics, or a related field.
+
+Strong mathematical foundations, analytical thinking, and problem-solving skills.
+
+Solid programming fundamentals and an understanding of algorithms and data structures.
+
+Intellectual curiosity, initiative, and independent learning ability.
+
+Interest in understanding business operations.
+
+Appreciation for software quality, reliability, and testing.
+
+Excellent written and spoken English.
+
+Additional Strengths We Value
+
+Experience with our technology stack.
+
+Mathematical optimization, probability, Bayesian methods, or Monte Carlo simulation.
+
+Data engineering, graph theory, or ontology design.
+
+Machine learning, LLMs, or AI agents.
+
+An eye for UX and interface design.
+
+Robotics.
+
+Motivation, analytical ability, and willingness to learn matter more to us than years of experience. Recent graduates are welcome.
+
+What We Offer
+
+A founding-team opportunity in Jakarta.
+
+Direct collaboration with technically experienced management in Germany.
+
+Challenging projects combining software engineering, mathematics, and AI.
+
+Real responsibility and opportunities for professional growth.
+
+Competitive salary based on experience, qualifications, and demonstrated abilities.",2026-12-01T17:08:47
+js-96096224,jobstreet,https://id.jobstreet.com/id/job/96096224,Data Engineer,PT Indonesia Indicator,"Kecamatan Tangerang, Banten, Indonesia",19 hari yang lalu,Machine Learning Engineer,"We’are looking junior-level Data Engineer to join our team
+
+Indonesia Indicator is a company focused on decision-making and data. The page states: “A place where you grow, learn, and forge meaningful connections.” The company says it empowers people to revolutionize decision making, enabling them to confidently and precisely navigate challenges.",2026-12-01T17:08:47
+js-96068200,jobstreet,https://id.jobstreet.com/id/job/96068200,Data Scientist,PT Global Digital Niaga,"Kemayoran, Jakarta Raya, Indonesia",11 hari yang lalu,Machine Learning Engineer,"About the Role
+
+Blibli is accelerating its transformation into a data-driven digital ecosystem where analytics, machine learning, and technology play a critical role in driving business growth. As part of this journey, the Data Science team empowers decision-making through advanced analytics, predictive modeling, and AI-powered solutions across key business domains.
+
+The Data Scientist is responsible for identifying business opportunities, translating complex problems into analytical solutions, and developing machine learning models that create measurable business impact. This role works closely with Product, Commercial, Supply Chain, and Technology teams to deliver data-driven insights and scalable solutions across areas such as revenue optimization, personalization, pricing, and operational efficiency. The ideal candidate combines strong technical expertise with business acumen, enabling them to not only build models but also understand the reasoning behind business decisions and drive tangible outcomes.
+
+What You’ll Do
+
+Develop and maintain machine learning models to solve business problems across Revenue Intelligence, Supply Chain, and Personalization.
+Analyze large datasets and generate actionable insights to support business growth.
+Build predictive models for pricing optimization, recommendation systems, advertising optimization, and revenue uplift initiatives.
+Collaborate with business stakeholders to translate requirements into data-driven solutions.
+Work closely with Data Engineers and ML Engineers to support model deployment and automation.
+Qualifications
+
+Bachelor's Degree in Computer Science (preferred), Statistics, Mathematics, Data Science, or related quantitative fields.
+Minimum 2-3 years of experience in Data Science or Machine Learning.
+Strong proficiency in Python and SQL.
+Experience building machine learning models end-to-end.
+Familiar with cloud platforms (AWS, GCP, or Azure).
+Strong analytical thinking and problem-solving skills.
+Preferred background from e-commerce, marketplace, technology, or digital companies.
+
+Why You’ll Love Working Here
+
+We believe growth happens where people feel supported, trusted, and encouraged to improve continuously. At Blibli, you’ll work in a collaborative environment with teams that value care, integrity, and learning. This role offers hands-on exposure to HR operations while allowing you to apply your healthcare knowledge in a meaningful way — helping Bliblioneers stay healthy as we continue growth — transforming together.",2026-12-01T17:08:47
+js-96150618,jobstreet,https://id.jobstreet.com/id/job/96150618,Senior Data Scientist,PT Optus Solution,"Tanah Abang, Jakarta Raya, Indonesia",4 hari yang lalu,Machine Learning Engineer,"Optus Solution is looking for talented and creative Senior Data Scientists to work on cutting edge machine learning models. Ideal candidate should be highly skilled in all aspects of data analytics, including processing, mining, model generation, and visualization. The candidate must possess excellent written and verbal communication skills with the ability and knowhow to collaborate effectively with domain experts and IT leadership team. Ultimately, we are after someone who is flexible, fast learner, result-focused, innovative, and enjoying data.
+
+Optus Solution is a private high growth organization headquartered in Jakarta and is a leading consulting firm for Data, Analytics & Decisioning solution in Asia-Pacific region. Our next-generation digital-enabler consultancy is the ideal place for you to grow your career. Are you up for the challenge? Read on!
+
+Responsibilities
+
+Well versed with Data Science and Machine learning based solutions and frameworks
+Work on a large dataset on financial services domain, do number crunching, need to see through the data and analyze it to find conclusion.
+Gather, manage, and scrub data collected from various data platforms, to be used as training and test data to develop the ML System.
+Ability to interpret the logical side of the data, demonstrate expertise in advanced analytics and support analytics project implementation.
+Collaborate with Data Engineer and other Business Unit Leads to determine the system technical and functional specification.
+Researching & Development on how to improve models, by using vast amount and unique set of data.
+Requirements
+
+Preferably Bachelor’s Degree in mathematics, computer science, statistics, engineering, and related major
+Have more than 3 years of experience as Data Scientist
+Experience in leading team or project
+Passionate about Machine Learning and be an expert with Auto ML, ML Ops, and data science on ML platform.
+Good in applying statistics skills, such as distributions, statistical testing, regression, etc.
+Data-oriented personality and has passion in big data.
+Solid analytical and problem-solving skills to create data-driven insights.
+Excellent communication skills both verbal and written.
+Exceptional at collaborating with both technical and business people.
+Highly organized with a strong eye for detail
+We offer:
+
+Attractive salary including THR
+Work in dynamic environment
+Health Insurance (after passing 3-month probation)
+Work in a startup with rapid innovation and experimentation
+Out-of-town, transportation and mobile phone allowance
+Quarterly company gathering
+Annual company outing within Indonesia and ASEAN region
+
+We will give you chance to grow, and if you demonstrate high performance during 1-year contract based, you will be promoted to permanent employee and entitled annual performance bonus for the next year.
+
+Next step !
+
+
+If you think you are the right person for this position, then we want to hear from you. Please email us your CV/resume or portfolio",2026-12-01T17:08:47
+js-95718720,jobstreet,https://id.jobstreet.com/id/job/95718720,L3 Technical SME - AI Compute,Kyndryl,"Jakarta Raya, Indonesia","26 hari yang lalu
+•
+Segera ditutup",Machine Learning Engineer,"L3 Technical SME - AI Compute
+
+
+
+
+Who We Are
+
+At Kyndryl, we run and reimagine the mission-critical technology systems that drive advantage for the world’s leading businesses.  We are at the heart of progress; with proven expertise and a continuous flow of AI-powered insight, enabling smarter decisions, faster innovation, and a lasting competitive edge. For our people—Kyndryls—that means doing purposeful work that powers human progress. Join us and experience a flexible, supportive environment where your well-being is prioritized and your potential can thrive.
+
+
+The Role
+
+Your Role
+
+At Kyndryl, we design, build, manage, and modernize the mission-critical technology systems that the world depends on every day. As an L3 Technical SME - AI Compute, you will serve as a senior technical authority for AI infrastructure platforms, providing deep expertise across GPU compute, Linux systems, AI cluster operations, platform reliability, and high-performance infrastructure environments.
+
+You will lead the resolution of complex technical challenges that extend beyond standard operational support, partnering with platform engineering, infrastructure, networking, storage, and OEM teams to maintain the reliability, scalability, and performance of mission-critical AI environments. This role combines deep GPU platform expertise with platform engineering, automation, performance optimization, and root cause analysis responsibilities.
+
+If you're passionate about solving the most complex AI infrastructure problems and influencing the future of large-scale GPU platforms, this is an opportunity to work on some of the industry's most advanced AI environments.
+
+
+
+
+What You'll Do
+
+
+
+
+Act as the highest level of technical escalation for complex AI compute platform incidents involving GPUs, Linux systems, storage, networking, and distributed AI workloads.
+
+Lead advanced fault isolation and troubleshooting across GPU, CPU, memory, PCIe, NVLink, NVSwitch, firmware, BMC, operating system, and platform infrastructure layers.
+
+Perform deep analysis of GPU health, XID events, ECC errors, performance degradation, system instability, and hardware-related failures.
+
+Lead technical root cause analysis (RCA), problem management investigations, and define permanent corrective actions that improve platform reliability and resilience.
+
+Drive platform lifecycle management activities including firmware validation, compatibility assessments, maintenance planning, change risk evaluations, and rollback strategies.
+
+Automate operational tasks, diagnostics, monitoring, and remediation workflows using scripting and infrastructure automation tools.
+
+Analyze capacity, utilization, performance, availability, latency, and service-level objectives (SLOs) across AI infrastructure environments and recommend optimization opportunities.
+
+Collaborate with OEMs, technology partners, and internal engineering teams to resolve complex technical issues and support large-scale AI platform deployments.
+
+
+Your Future at Kyndryl
+
+At Kyndryl, your growth is our priority. As an L3 AI Compute SME, you'll work at the forefront of AI infrastructure, helping customers and internal teams operate high-performance GPU environments that power next-generation AI, machine learning, and large language model workloads.
+
+You'll collaborate with industry-leading engineers, cloud providers, OEM partners, and technology innovators while expanding your expertise across AI platforms, platform engineering, automation, reliability engineering, and infrastructure architecture. Whether your career path leads toward Principal Engineering, AI Infrastructure Architecture, Platform Leadership, or Site Reliability Engineering, Kyndryl provides the opportunities and support to accelerate your growth.
+
+
+Who You Are
+
+You’re good at what you do and possess the required experience to prove it. However, equally as important, you have a growth mindset and are keen to drive your own personal and professional development. You are customer-focused, someone who prioritizes customer success in their work. And finally, you’re open and borderless, naturally inclusive in how you work with others. 
+
+
+
+
+Required Skills and Experience
+
+
+Bachelor's Degree in Computer Science, Information Technology, Computer Engineering, Electrical Engineering, or a related technical discipline.
+
+Minimum 8+ years of experience supporting AI infrastructure, high-performance computing (HPC), large-scale Linux environments, cloud platforms, or enterprise infrastructure engineering.
+
+Deep expertise in Linux systems administration, troubleshooting, performance tuning, and production operations.
+
+Strong knowledge of NVIDIA data center GPUs and large-scale GPU computing environments.
+
+Hands-on experience with GPU diagnostics, GPU health monitoring, XID analysis, ECC error investigation, and hardware troubleshooting.
+
+Strong understanding of PCIe architecture, NVLink, NVSwitch, GPU interconnect technologies, and firmware-to-driver compatibility relationships.
+
+Experience supporting AI workload orchestration platforms such as Kubernetes, Slurm, or similar cluster management technologies.
+
+Experience performing advanced root cause analysis (RCA) across hardware, firmware, operating systems, networking, storage, and platform services.
+
+Strong knowledge of firmware lifecycle management, BIOS, BMC, Redfish, IPMI, driver management, and platform maintenance processes.
+
+Experience managing major incidents, technical escalations, change management activities, and OEM/vendor engagement.
+
+Strong analytical skills with the ability to assess platform performance, capacity utilization, scalability, and operational risks.
+
+Excellent verbal and written communication skills in English.
+
+
+
+
+Preferred Skills and Experience
+
+
+
+
+Experience supporting AI, GenAI, machine learning, GPU cloud, or large-scale HPC environments.
+
+Expertise with Python, Ansible, Bash, or similar automation and infrastructure-as-code technologies.
+
+Experience with Site Reliability Engineering (SRE) principles, service-level objectives (SLOs), observability, and operational excellence practices.
+
+Experience supporting NVIDIA AI platforms, DGX systems, HGX platforms, or large multi-GPU environments.
+
+Knowledge of liquid-cooled and high-density AI infrastructure platforms.
+
+Experience with DCGM, NVIDIA-SMI, GPU telemetry, performance profiling, and infrastructure monitoring tools.
+
+Familiarity with storage and networking technologies supporting AI workloads, including InfiniBand, RDMA, high-performance storage, and distributed file systems.
+
+Experience leading OEM escalations and working with NVIDIA, server vendors, and infrastructure partners to resolve complex platform issues.
+
+Experience defining operational standards, diagnostic frameworks, health baselines, runbooks, and platform acceptance criteria.
+
+Mandarin language proficiency is advantageous for senior-level technical engagement and collaboration with regional stakeholders and technology partners.
+
+
+Being You
+
+The “Kyn” in Kyndryl means kinship, which represents the strong bonds we have with each other, our customers and our communities. We focus on ensuring all Kyndryls feel included and we welcome people of all cultures, backgrounds, and experiences. Even if you don’t meet every requirement, we encourage you to apply. We believe in growth, and we’re excited to see what you can bring. At Kyndryl, employee feedback has told us that our number one driver of employee engagement is belonging. That sense of belonging — being a valued, respected, trusted member of the team — is fundamental to our culture and fueling great experiences for our customers. This dedication to welcoming everyone into our company means that Kyndryl gives you the ability to thrive and contribute to our culture of empathy and shared success. That’s The Kyndryl Way.
+
+
+What You Can Expect
+
+Your career with us isn’t just a job—it’s an adventure with purpose.  We offer a dynamic, hybrid-friendly culture that supports your well-being and empowers you to grow. Our Be Well programs are thoughtfully designed to support your financial, mental, physical, and social health—because we know that when you feel your best, you do your best.
+
+From your very first day, you’ll dive into impactful work that powers the systems our customers rely on every day. You won’t just contribute—you’ll make a difference, tackling meaningful projects that sharpen your skills and fuel your growth.
+
+We’re here to champion your journey. With powerful tools to chart your career path, personalized development goals aligned with your ambitions, and continuous feedback to keep you inspired and on track, you’ll have everything you need to thrive and evolve. You’ll develop in-demand skills to grow your career and achieve your ambitions with access to cutting-edge learning opportunities—from certifications with Microsoft, Google, and Amazon to coaching and hands-on experiences. And through it all, you’ll be part of a culture that values empathy, restless learning, and a devotion to shared success.
+
+We want you to thrive here—and we’re committed to helping you do just that. Ready to make an impact? Join us and help shape what’s next.
+
+
+
+
+Get Referred!
+
+If you know someone that works at Kyndryl, when asked ‘How Did You Hear About Us’ during the application process, select ‘Employee Referral’ and enter your contact's Kyndryl email address.",2026-12-01T17:08:47
+js-95819295,jobstreet,https://id.jobstreet.com/id/job/95819295,AI Engineer,PT Asix Indonesia Cerdas,"Jakarta Pusat, Jakarta Raya, Indonesia",20 hari yang lalu,Machine Learning Engineer,"PT Integra Putra Mandiri is looking for an Artificial Intelligence Engineer to build, integrate and maintain AI-powered solutions and reusable AI platform capabilities. You will turn business needs into practical AI applications, from model integration and APIs to testing, deployment and continuous improvement.
+
+Key Responsibilities
+
+AI application development: Design, build and maintain applications using Generative AI, Large Language Models (LLMs), Machine Learning and other relevant AI technologies
+
+Model integration: Integrate AI models and services through APIs and SDKs, and implement model configuration, prompt engineering and inference workflows
+
+Backend and API development: Develop backend services and REST APIs that support AI features and integrate smoothly with existing systems
+
+Testing and debugging: Run unit, integration and performance tests, fix bugs and optimize performance to keep applications reliable
+
+Deployment and maintenance: Support deployment, configuration, monitoring and troubleshooting, and keep applications properly documented and aligned with development standards
+
+Collaboration: Maintain technical documentation and code repositories, and work with developers, IT teams and business stakeholders to deliver and improve AI applications
+
+Requirements
+
+Minimum 4 years of experience in AI development, software development, machine learning engineering or a related technology role
+
+Strong Python skills and experience building backend applications
+
+Hands-on experience building and deploying Generative AI and LLM-powered applications
+
+Experience integrating AI models through APIs, SDKs and third-party AI services
+
+Familiarity with prompt engineering, Retrieval-Augmented Generation (RAG), embeddings and vector databases
+
+Experience with backend frameworks such as FastAPI, Flask or Django
+
+Familiarity with databases, cloud platforms, Docker and application deployment
+
+Understanding of software engineering practices, version control, testing and CI/CD pipelines
+
+Advantage
+
+Experience with AI/ML frameworks such as TensorFlow, PyTorch or Hugging Face",2026-12-01T17:08:47
+js-96169936,jobstreet,https://id.jobstreet.com/id/job/96169936,Software Developer,Brown Bag Films Studio,"Denpasar Barat, Bali, Indonesia",4 hari yang lalu,Machine Learning Engineer,"About the role
+
+This role involves developing AI-assisted tools, machine-learning integrations, or generative AI workflows. You will design, develop, test, debug, deploy, and maintain software applications and production tools. You will participate in software development projects from initial requirements through implementation and support, and contribute to the research and development of new features, technologies, and tools that improve production workflows. You will also contribute to the evaluation and development of AI-assisted tools where appropriate.
+
+Key responsibilities
+
+Develop AI-assisted tools, machine-learning integrations, or generative AI workflows
+
+Design, develop, test, debug, deploy, and maintain software applications and production tools
+
+Participate in software development projects from initial requirements through implementation and support
+
+Participate in the research and development of new features, technologies, and tools that improve production workflows
+
+Contribute to the evaluation and development of AI-assisted tools where appropriate
+
+About you
+
+Bachelor's degree in computer science, Software Engineering, or a related field, or equivalent professional experience
+
+Two or more years of relevant software development experience
+
+Strong software development experience using Python and JavaScript
+
+Experience with Angular or another modern front-end framework
+
+Full-stack software development experience
+
+Experience designing and developing web-based or standalone applications
+
+Experience developing and integrating REST APIs and third-party services
+
+Experience working on Linux and Microsoft Windows operating systems
+
+Experience using Git or another source-control system and participating in code reviews",2026-12-01T17:08:47
+js-95783032,jobstreet,https://id.jobstreet.com/id/job/95783032,AI & Automation Specialist,PT In Fashion,"Badung, Bali, Indonesia",12 hari yang lalu,Machine Learning Engineer,"DO NOT APPLY IF:
+
+Your application is in Bahasa. We accept English only.
+
+Your degree is below an S1 degree or still studying.
+
+THESE APPLICATIONS ARE AUTOMATICALLY REJECTED AND NOT READ
+
+
+Company Description
+
+PT In Fashion is a leading fashion manufacturer producing high-quality goods for the U.S. market.
+
+We are building an internal AI & Automation team focused on improving how the company operates through AI, automation, and custom-built internal tools. The team works directly with departments such as HR, Operations, Marketing, Web, Production, and Management to identify real business problems and rapidly build practical solutions.
+
+Our approach is similar to Forward Deployed Engineering: understand the problem directly from the users, build a working solution quickly, test it in real operations, collect feedback, and continuously improve it.
+
+Job Summary
+
+We are looking for an AI & Automation Specialist who enjoys solving real business problems using AI, automation, and software.
+
+This is not only a workflow automation role. You will work closely with different teams to understand how they operate, identify bottlenecks and repetitive work, and then design and build solutions ranging from simple automations to complete internal applications.
+
+Our team works heavily with AI-assisted development tools such as Claude Code, allowing us to rapidly prototype, build, test, debug, and improve internal systems.
+
+You do not need to be a traditional senior software engineer, but you should be comfortable with technology, logical thinking, experimentation, and learning how systems work.
+
+Roles and Responsibilities
+
+Work directly with HR, Operations, Marketing, Web, Production, and other teams to understand their workflows, problems, and requirements.
+
+Identify repetitive work, bottlenecks, manual processes, and opportunities where AI or automation can improve efficiency.
+
+Design and build internal tools, dashboards, utilities, and lightweight business applications.
+
+Use Claude Code and other AI-assisted development tools to rapidly prototype, develop, test, debug, and improve solutions.
+
+Build and maintain workflow automations using tools such as n8n, Make, Zapier, APIs, webhooks, and scripts.
+
+Build AI-powered workflows using LLMs such as Claude, ChatGPT, or similar technologies.
+
+Connect different business systems, databases, spreadsheets, APIs, and third-party platforms.
+
+Translate business requirements into practical technical solutions.
+
+Build prototypes quickly, test them with real users, gather feedback, and iterate until the solution works reliably.
+
+Troubleshoot bugs, workflow failures, data issues, and integration problems.
+
+Improve existing internal systems and automations as business requirements evolve.
+
+Explore new AI tools, models, frameworks, and development methods that could improve company operations.
+
+Track the impact of implemented solutions, including time saved, reduction in manual work, fewer errors, and process improvements.
+
+Create clear documentation, SOPs, and user guides for systems and automations.
+
+Train and support employees in using newly developed tools.
+
+Requirements
+
+Bachelor’s degree in Information Systems, Computer Science, Engineering, Business, or a related field.
+
+Minimum 1 year of relevant experience in software development, automation, systems implementation, operations, process improvement, or similar work. Strong fresh graduates with relevant projects are also welcome.
+
+Comfortable working with AI tools such as Claude, Claude Code, ChatGPT, or similar platforms.
+
+Strong interest in AI-assisted software development and automation.
+
+Experience with or willingness to learn tools such as n8n, Make, Zapier, APIs, webhooks, and databases.
+
+Basic understanding of programming or scripting. Experience with JavaScript, TypeScript, Python, SQL, or similar languages is a plus.
+
+Comfortable understanding and working with APIs, JSON, CSV files, spreadsheets, and structured data.
+
+Able to quickly learn unfamiliar systems and understand how different tools connect.
+
+Strong analytical thinking and problem-solving ability.
+
+Comfortable working with unclear or evolving requirements and turning them into practical solutions.
+
+Able to communicate directly with non-technical teams, understand their problems, and translate them into technical requirements.
+
+Proactive and comfortable experimenting, testing ideas, and learning through iteration.
+
+Able to write clear technical documentation and step-by-step instructions.
+
+Good written and spoken English.
+
+Must be based in Bali.
+
+Nice to Have
+
+Experience building internal tools or business applications.
+
+Experience using Claude Code, Cursor, GitHub Copilot, or other AI coding tools.
+
+Experience with Git and GitHub.
+
+Experience with databases such as PostgreSQL, Supabase, Firebase, or similar platforms.
+
+Experience building web applications using modern frameworks.
+
+Experience integrating third-party APIs and SaaS platforms.
+
+Experience with Shopify or e-commerce systems.
+
+Experience deploying applications or automations to cloud platforms.
+
+Understanding of LLM APIs, prompt engineering, agents, or AI workflow design.
+
+What We Are Looking For
+
+We are looking for someone who thinks like a builder and problem solver, not someone who only follows predefined tasks.
+
+You should be comfortable talking directly with users, understanding how their work is currently done, challenging inefficient processes, and turning ideas into working solutions.
+
+The ideal candidate enjoys experimenting with new technology, building quickly, learning from real-world feedback, and continuously improving what they have built.",2026-12-01T17:08:47
+js-96087589,jobstreet,https://id.jobstreet.com/id/job/96087589,Business Intelligence,PT. Prakasa Makmur Kencana,"Tangerang Selatan, Banten, Indonesia",7 hari yang lalu,Machine Learning Engineer,"Key Responsibilities
+
+Build automated dashboards for all departments and develop a centralized reporting system to ensure management has access to accurate, consistent, and easily accessible business information.
+
+Collect and integrate data from various sources, including marketplaces, POS systems, accounting software, Shopify, Warehouse Management Systems (WMS), and Google Sheets. Develop data processing workflows using Google Sheets, Google Apps Script, and other supporting tools to improve reporting efficiency.
+
+Prepare and automate monthly reports covering business performance summaries, Key Performance Indicators (KPIs), and management reporting requirements.
+
+Develop and implement Standard Operating Procedures (SOPs) for reporting workflows and data management.
+
+Continuously evaluate and improve reporting systems, data integration processes, and operational workflows.
+
+Qualifications
+
+Minimum Diploma (D3) or Bachelor's degree (S1) in Information Systems, Information Technology, Statistics, or a related field.
+
+Previous experience in Business Intelligence, Data Analytics, or Reporting is an advantage.
+
+Proficient in Microsoft Excel and Google Sheets, including advanced formulas and automation.
+
+Familiar with data integration, Google Apps Script, and dashboard tools such as Looker Studio or Power BI.
+
+Detail-oriented, analytical, and capable of troubleshooting technical issues.",2026-12-01T17:08:47
+js-95896474,jobstreet,https://id.jobstreet.com/id/job/95896474,AI Developer,Ryvo,"Jakarta Raya, Indonesia",16 hari yang lalu,Machine Learning Engineer,"AI Developer
+
+Build AI-powered tools and automations in a fully remote role.
+
+What you’ll do
+
+Build chatbots, assistants, and document-processing tools on large language model APIs
+
+Design prompts and retrieval pipelines, and test outputs for accuracy
+
+Connect AI tools to existing systems through APIs and automation platforms
+
+Monitor what you ship and improve its quality, cost, and speed
+
+Explain your approach and trade-offs in clear written English
+
+What you need
+
+2+ years of software development, with strong Python or JavaScript
+
+At least one shipped project built on a large language model API, such as OpenAI’s or Anthropic’s
+
+Experience with retrieval-augmented generation, vector databases, or agent frameworks
+
+Solid grasp of REST APIs, databases, and Git
+
+A GitHub profile, portfolio, or demo of your work
+
+Good written English
+
+Your own computer and stable internet
+
+
+
+
+How to apply
+Submit your résumé in English.
+
+Job summary
+
+Build AI-powered tools and automations on large language model APIs in a fully remote role on US Eastern hours.
+
+Key selling points
+
+Fully remote, work from home
+
+Build with large language model APIs
+
+Available working hours : 9 AM to 5 PM US Eastern Time",2026-12-01T17:08:47
+js-95066636,jobstreet,https://id.jobstreet.com/id/job/95066636,AI/ML Engineer,"PT Allo Bank Indonesia, Tbk","Jakarta Raya, Indonesia","30+ hari yang lalu
+•
+Segera ditutup",Machine Learning Engineer,"Key Responsibilities:
+
+Design, develop, and deploy machine learning models and pipelines for various business use cases.
+Preprocess, clean, and validate large datasets for use in training and inference.
+Conduct research and stay updated on the latest AI/ML trends, frameworks, and best practices.
+Optimize models for performance, scalability, and efficiency.
+Collaborate with data engineers and software developers to integrate ML models into production systems.
+Monitor model performance and retrain models as needed.
+Document your work, write clean and maintainable code, and follow best practices in software development and MLOps.
+
+Key Requirements
+
+Proficient in Python and ML frameworks (e.g. TensorFlow, PyTorch, scikit-learn)
+Solid understanding of machine learning and deep learning concepts
+Experience in data preprocessing and model deployment
+Familiar with Git; Docker or MLOps tools are a plus
+Strong problem-solving and teamwork skills
+Bachelor’s in Computer Science or related field",2026-12-01T17:08:47
+js-95852297,jobstreet,https://id.jobstreet.com/id/job/95852297,AI Data Collectors - Embodied AI,Pengiklan Anonim,"Yogyakarta, DI Yogyakarta, Indonesia",19 hari yang lalu,Machine Learning Engineer,"Posisi: AI Data Collector - Robotics AI
+
+Lokasi: Area Yogyakarta
+
+Status: Mitra / Freelance
+
+Sistem Kerja: On-site / Lapangan — Tidak tersedia WFH
+
+Jam Kerja: Mayoritas Senin–Jumat, pukul 09.00–18.00
+
+Fee: Rp30.000/jam - Rp40.000/jam
+
+Mulai Kerja: ASAP
+
+
+Deskripsi Pekerjaan:
+
+RoboMetrics sedang mencari AI Data Collector untuk mendukung proyek pengumpulan data untuk pengembangan teknologi AI.
+
+Sebagai AI Data Collector, kamu akan melakukan pengumpulan data secara langsung di lokasi proyek yang telah ditentukan, seperti pabrik, toko retail, pusat logistik, perkantoran, dan lokasi lapangan lainnya di area Yogyakarta.
+
+Training akan diberikan sebelum mulai bekerja, sehingga pengalaman sebelumnya di bidang AI tidak wajib.
+
+Posisi ini sepenuhnya dilakukan secara on-site. Tidak tersedia pilihan WFH atau remote working.
+
+Tanggung Jawab:
+
+Melakukan pengumpulan data AI secara langsung di lokasi proyek.
+
+Mengambil data menggunakan perangkat dan peralatan yang disediakan oleh proyek.
+
+Mengikuti SOP dan instruksi pengumpulan data.
+
+Memastikan data yang dikumpulkan lengkap, akurat, dan memenuhi standar kualitas.
+
+Melakukan berbagai aktivitas atau tugas sesuai kebutuhan proyek.
+
+Melakukan aktivitas yang bersifat berulang apabila diperlukan dalam proses pengumpulan data.
+
+Berkoordinasi dengan supervisor terkait aktivitas dan kebutuhan proyek.
+
+Beradaptasi dengan berbagai lingkungan dan lokasi proyek.
+
+Memenuhi target proyek dengan tetap menjaga kualitas data.
+
+Kualifikasi:
+
+Minimal D3 dari jurusan Teknik Informatika/IT, Ilmu Komputer, Teknik/Engineering, Geomatika, atau bidang terkait lainnya.
+
+Fresh graduate dipersilakan melamar.
+
+Pengalaman sebagai Data Collector, Data Annotator, proyek AI, atau bidang terkait menjadi nilai tambah.
+
+Teliti dan memiliki perhatian terhadap detail.
+
+Mampu menjaga akurasi data.
+
+Memiliki kemampuan belajar dan beradaptasi dengan baik.
+
+Mampu mengikuti SOP dan instruksi secara detail.
+
+Memiliki kemampuan komunikasi dan kerja sama tim yang baik.
+
+Nyaman dengan pekerjaan on-site dan berbasis lapangan.
+
+Bersedia berpindah ke berbagai lokasi proyek di area Yogyakarta.
+
+Bersedia dengan sistem rolling night shift dan kemungkinan bekerja pada akhir pekan (weekend) sesuai kebutuhan project.
+
+Bersedia bergabung secepatnya.
+
+Berkesempatan diangkat menjadi karyawan PKWT 3 bulan, dan kemungkinan diperpanjang kembali apabila mencapai target KPI.
+
+Kompensasi:
+
+- Rp30.000 per 1 jam video yang lolos QC, untuk night shift Rp. 40.000 per 1 jam video
+
+- Estimasi sekitar Rp5.000.000/bulan berdasarkan jam kerja penuh.
+
+- Sistem kerja Mitra / Berbasis Proyek.
+
+- Training disediakan.
+
+- Sistem Kerja
+
+- 100% on-site — tidak tersedia WFH atau remote working.
+
+- Mayoritas jadwal kerja adalah Senin–Jumat, pukul 09.00–18.00.
+
+- Jadwal dapat menyesuaikan kebutuhan proyek.
+
+- Lokasi proyek dapat berbeda-beda di area Yogyakarta.
+
+Pekerjaan dapat melibatkan berdiri, berjalan, berpindah area, dan melakukan aktivitas tertentu secara berulang.",2026-12-01T17:08:47
+js-96200876,jobstreet,https://id.jobstreet.com/id/job/96200876,Data Collectors - Robotics AI,RoboMetrics AI,"Yogyakarta, DI Yogyakarta, Indonesia",1 hari yang lalu,Machine Learning Engineer,"Deskripsi Pekerjaan:
+
+RoboMetrics sedang mencari AI Data Collector untuk mendukung proyek pengumpulan data untuk pengembangan teknologi AI.
+
+Sebagai AI Data Collector, kamu akan melakukan pengumpulan data secara langsung di lokasi proyek yang telah ditentukan, seperti pabrik, toko retail, pusat logistik, perkantoran, dan lokasi lapangan lainnya di area Yogyakarta.
+
+Training akan diberikan sebelum mulai bekerja, sehingga pengalaman sebelumnya di bidang AI tidak wajib.
+
+Posisi ini sepenuhnya dilakukan secara ON-SITE. Tidak tersedia pilihan WFH atau remote working.
+
+Tanggung Jawab:
+
+Melakukan pengumpulan data AI secara langsung di lokasi proyek.
+
+Mengambil data menggunakan perangkat dan peralatan yang disediakan oleh proyek.
+
+Mengikuti SOP dan instruksi pengumpulan data.
+
+Memastikan data yang dikumpulkan lengkap, akurat, dan memenuhi standar kualitas.
+
+Melakukan berbagai aktivitas atau tugas sesuai kebutuhan proyek.
+
+Melakukan aktivitas yang bersifat berulang apabila diperlukan dalam proses pengumpulan data.
+
+Berkoordinasi dengan supervisor terkait aktivitas dan kebutuhan proyek.
+
+Beradaptasi dengan berbagai lingkungan dan lokasi proyek.
+
+Memenuhi target proyek dengan tetap menjaga kualitas data.
+
+Kualifikasi:
+
+Minimal SMK dari jurusan Teknik Informatika/IT, Ilmu Komputer, Teknik/Engineering, Geomatika, atau bidang terkait lainnya.
+
+Fresh graduate dipersilakan melamar.
+
+Pengalaman sebagai Data Collector, Data Annotator, proyek AI, atau bidang terkait menjadi nilai tambah.
+
+Teliti dan memiliki perhatian terhadap detail.
+
+Mampu menjaga akurasi data.
+
+Mampu mengikuti SOP dan instruksi secara detail.
+
+Nyaman dengan pekerjaan on-site dan berbasis lapangan.
+
+Bersedia berpindah ke berbagai lokasi proyek di area Yogyakarta.
+
+Bersedia dengan sistem rolling night shift dan kemungkinan bekerja pada akhir pekan (weekend) sesuai kebutuhan project.
+
+Bersedia bergabung secepatnya.
+
+Berkesempatan diangkat menjadi karyawan PKWT 3 bulan
+
+Kompensasi:
+
+Rp30.000 per 1 jam video yang lolos QC, untuk night shift Rp. 40.000 per 1 jam video
+
+Estimasi sekitar Rp.2.500.000 - Rp3.000.000/bulan berdasarkan jam kerja penuh.
+
+Sistem kerja Mitra / Berbasis Proyek.
+
+Training disediakan.
+
+Sistem Kerja
+
+100% on-site — tidak tersedia WFH atau remote working.
+
+Mayoritas jadwal kerja adalah Senin–Jumat, pukul 09.00–15.00 dan 15:00 - 21:00.
+
+Jadwal dapat menyesuaikan kebutuhan proyek.
+
+Lokasi proyek dapat berbeda-beda di area Yogyakarta.
+
+Pekerjaan dapat melibatkan berdiri, berjalan, berpindah area, dan melakukan aktivitas tertentu secara berulang.",2026-12-01T17:08:47
+js-95832827,jobstreet,https://id.jobstreet.com/id/job/95832827,Engineer Onsite ITOM Application and Database (Project Based),PT Aplikanusa Lintasarta,"Bandung, Jawa Barat, Indonesia",20 hari yang lalu,Machine Learning Engineer,"Responsible for continuous (7x24) monitoring of critical applications and databases, regularly recording system conditions, following up on alerts and incidents promptly in accordance with procedures, and maintaining service availability and stability through preventive actions and operational documentation.
+
+Key Responsibilities:
+
+1. 7x24 Monitoring
+
+Continuously monitor monitored objects, namely critical applications and databases, throughout the shift
+
+Observe metrics, alerts, logs, and traces to detect anomalies as early as possible
+
+2. Recording and Checklists
+
+Record monitoring checklists (metrics, alerts, logs, traces) within ≤30 minutes
+
+Document system conditions and findings at every shift change (shift handover)
+
+3. Threshold and Incident Handling
+
+Follow up on threshold breaches and incidents within ≤15 minutes
+
+Escalate to the relevant teams according to procedure when an incident cannot be resolved at the operator level
+
+Log incidents and their follow-up in the ticketing system in use
+
+4. Preventive Actions
+
+Carry out preventive actions in accordance with the applicable approval protocol, including capacity and application/database health checks
+
+Follow change and approval procedures before taking any action on production systems
+
+5. Documentation
+
+Prepare and update operational runbooks
+
+Provide suggestions for procedural improvements based on field findings
+
+
+Requirements Mandatory Qualifications:
+
+Minimum education: Diploma (D3)/Bachelor’s (S1) in Information Technology, or Vocational High School (SMK) in Information Technology
+
+Minimum 3 years of experience in application/database management
+
+Holds a relevant competency certification
+
+Willing to work 3x8-hour shifts (7x24) and onsite
+
+Understands monitoring concepts (metrics, alerts, logs, traces) and basic incident handling
+
+Able to follow runbooks and escalation procedures with discipline
+
+Certifications - Application/OS: Windows Server, Red Hat, Ubuntu/Linux, or similar
+
+Database/Middleware: PostgreSQL, SQL Server, MySQL, RabbitMQ, Oracle, or similar",2026-12-01T17:08:47
+js-95977431,jobstreet,https://id.jobstreet.com/id/job/95977431,Artificial Intelligence Trainee,PT Algoritma Data Indonesia,"Kebayoran Lama, Jakarta Raya, Indonesia",12 hari yang lalu,Machine Learning Engineer,"Job Description
+
+
+Artificial Intelligence is transforming the corporate landscape at an unprecedented pace. Today, every major enterprise in Indonesia is racing to build an AI-literate workforce. Algoritma stands at the forefront of this revolution as the premier destination for AI education.
+
+We are looking for an ambitious, high-energy Artificial Intelligence Trainee who wants to fast-track their full-time career at the intersection of technical AI engineering, corporate education, and product advocacy. Working closely with our sister company, Supertype, you will undergo intensive upskilling to bridge the gap between cutting-edge AI technologies and real-world enterprise applications. If you possess a strong technical foundation, a natural passion for sharing knowledge, and the drive to command a classroom, this full-time trainee program is built for you.
+
+Your Focus Areas
+
+Co-Deliver High-Impact Training: Learn the art of technical pedagogy. You will start by supporting senior instructors, eventually stepping up to co-deliver and lead interactive workshops for our corporate clients and technical communities.
+Develop Practical Learning Materials: Collaborate with our engineering team to design, test, and refine world-class learning resources, hands-on coding notebooks, and real-world AI case studies.
+Master Proprietary AI Products: Deep-dive into Supertype's advanced product offerings (such as the Sectors Financial AI Suite). You will learn how to confidently demonstrate these tools and advocate for them during technical discovery calls.
+Learn Consultative Problem Solving: Work alongside our business development team to observe how enterprise clients articulate their business bottlenecks, learning to connect those challenges to tailored AI educational solutions.
+Minimum Qualifications
+
+Solid Programming Foundations: Strong baseline knowledge of Python and SQL. While you don't need to be an expert yet, you must have a basic practical understanding of modern AI concepts (like LLMs, RAG, or generative AI) and a hunger to master them.
+Natural Teaching Instinct: Excellent communication skills with a genuine passion for teaching. You should be someone who enjoys breaking down complex mathematical or technical concepts so they are easy for others to understand.
+Polished & Energetic Presenter: Confident public speaking abilities. Whether presenting to a small classroom or a virtual webinar, you can keep an audience engaged and energized.
+Highly Coachable & Curious: A rapid learner who thrives on feedback. You are excited to absorb product knowledge and stay ahead of fast-moving AI industry trends.
+Bilingual Proficiency: Fully fluent in both Bahasa Indonesia and English, enabling you to deliver training and collaborate with multinational client stakeholders.",2026-12-01T17:08:47
+js-95854700,jobstreet,https://id.jobstreet.com/id/job/95854700,Senior AI & Automation Engineer,Fett Music,"Bali, Indonesia",19 hari yang lalu,Machine Learning Engineer,"THE COMPANY
+Fett Music is a Germany- and Bali-based international music company specialized in copyright royalty management. We work with around 120 songwriters worldwide across various genres and collect their copyright royalties.
+
+We operate in a dynamic international environment with around 20 team members across Indonesia and Germany. Most of our team works from a co-working space in Bali, and we maintain an office in Berlin. Even though we work across countries and time zones, we stay closely connected and support remote work whenever it benefits the team and the company.
+
+We combine the spirit of a dynamic, ambitious company with the professionalism required in the global music industry. We value a warm, collaborative atmosphere, clear communication, and a strong sense of ownership. Our core values - honesty & integrity, transparency, loyalty, and high-quality standards - guide how we work, make decisions, and support our artists and each other.
+
+
+About the role
+We’re looking for a hands-on AI & automation engineer with proven experience designing, building, implementing, and maintaining AI and automation solutions. You’ll succeed in this role if you can understand company-wide business needs and turn them into practical, secure, and maintainable solutions. You will work closely with all departments and divisions across Fett Music to identify and prioritize automation opportunities, then build and implement solutions with measurable business impact.
+
+
+
+
+Key responsibilities (but not limited to the following):
+
+Business Discovery & Roadmap
+
+Map important workflows, recurring tasks, bottlenecks, and manual effort with each department
+
+Assess, identify, and prioritize automation opportunities
+
+Build and maintain a company-wide AI and automation roadmap
+
+Solution Design & Delivery
+
+Translate priority opportunities into requirements, technical solutions, and implementation plans
+
+Design, test, integrate, deploy, document, monitor, and continuously improve AI and automation solutions through hands-on development, either independently or with internal or external contributors, in close collaboration with the relevant departments
+
+Measure time saved, output quality, errors, adoption, reliability, and maintenance needs after rollout
+
+Governance & Adoption
+
+Set practical standards for data security, access, and responsible AI use
+
+Train users, support adoption, and coordinate project contributors while departments retain ownership of their processes
+
+
+YOUR QUALIFICATIONS (MANDATORY)
+
+Professional proficiency in written and spoken English is mandatory, as the role requires independent communication in an international working environment.
+
+Proven experience leading cross-functional process improvement and AI/automation projects from discovery through rollout, with hands-on ability to assess, design, build, integrate, and maintain solutions
+
+Professional experience in AI/automation engineering or software development, with strong programming skills and a track record of building and maintaining production software
+
+Hands-on experience with APIs, system integrations, databases, automation platforms, and AI services, including LLMs
+
+Proven ability to analyze business processes and translate business needs into clear technical requirements and effective solutions
+
+Exceptional judgment on data security, responsible AI use, reliability, and long-term maintainability
+
+Ability to work independently, influence stakeholders, and explain technical choices to non-technical colleague
+
+Excellent English communication, both written and spoken
+
+
+WHAT WE OFFER
+The opportunity to shape and build a new company-wide AI and automation function
+
+Direct collaboration with the founders and department leads, with ownership of the technical roadmap and real influence on how Fett Music works and scales
+
+Flexible working hours & the option to work partially remotely
+
+A dynamic, ambitious, loyal, and supportive team
+
+Opportunity for both professional & personal development and long-term growth
+
+Government health insurance & social security coverage
+
+Home office setup allowance, a Spotify Premium subscription, and paid lunch on certain days",2026-12-01T17:08:47
+js-95833378,jobstreet,https://id.jobstreet.com/id/job/95833378,AI/DataEngineer,ASTRNT Platform Team,"Jakarta Selatan, Jakarta Raya, Indonesia",20 hari yang lalu,Machine Learning Engineer,"About the role
+
+
+
+
+You will drive our AI strategy by conducting hands-on research and experimentation that directly shapes our product capabilities. This role exists to push the boundaries of our current machine learning solutions, moving us beyond standard applications to create meaningful improvements in how our systems process information.
+
+
+
+
+Your day-to-day work involves designing and training models while solving complex technical challenges within our research team. You will frequently interact with cross-functional partners to translate abstract business needs into actionable technical specifications. Success is defined by your ability to bridge the gap between experimental research and scalable, performant AI solutions that deliver measurable value.
+
+
+
+
+What you will do
+
+
+
+
+Conduct independent research and experimentation with new AI architectures to solve complex technical challenges.
+
+Design and train machine learning models using Python, PyTorch, or TensorFlow to improve prediction accuracy.
+
+Develop scalable data pipelines to facilitate efficient processing of unstructured data for model training.
+
+Perform computer simulation and stress-testing of algorithms to validate performance under varying constraints.
+
+Collaborate with cross-functional teams to translate business requirements into technical AI specifications.
+
+What we look for
+
+
+
+
+Bachelor's degree in Computer Science, Artificial Intelligence, or a related technical field.
+
+3 to 5 years of hands-on research and development experience in the technology sector.
+
+Proficiency in Python and deep learning frameworks like PyTorch or TensorFlow.
+
+Solid understanding of artificial neural networks, algorithms, and data mining.
+
+Professional proficiency in English.
+
+Experience with cloud platforms like AWS, GCP, or Azure.
+
+Work arrangement
+
+Full-time, on-site in Cipete, South Jakarta.
+
+
+
+
+How to apply
+
+Apply on our application page: https://app-v2.astrnt.co/apply/jWuaIOf/ai-research-engineer?utm_source=jobstreet&utm_medium=job_board&utm_campaign=dogfooding
+
+Shortlisted applicants will be invited to a short online assessment on the ASTRNT platform.
+
+
+
+
+About ASTRNT
+
+ASTRNT is an Indonesian HR technology company. Employers use our platform to hire and develop people through structured assessments, video interviews and AI-assisted screening.",2026-12-01T17:08:47
+js-95834654,jobstreet,https://id.jobstreet.com/id/job/95834654,IT Data Engineer Senior Specialist,PT Surganya Motor Indonesia (PLANET BAN),"Depok, Jawa Barat, Indonesia",20 hari yang lalu,Machine Learning Engineer,"RESPONSIBILITIES
+
+Develop and manage data ingestion and ETL/ELT pipelines from various data sources into BigQuery, including batch, incremental, and CDC processes.
+
+Perform data modeling and SQL optimization to support reporting, analytics, and AI-ready datasets, while developing backend services and REST APIs using Python and Golang.
+
+Develop and maintain GCP-based data platforms, integrate AI/LLM technologies into applications and automation, manage legacy system migrations, and perform incident management, root cause analysis, and performance optimization in collaboration with BI, Data Science, AI, and Application Development teams.
+
+
+
+
+QUALIFICATIONS
+
+Bachelor's degree in Informatics, Information Systems, Computer Science, Computer Engineering, or a related field. A Master's degree is an advantage.
+
+Minimum 5 years of experience in Data Engineering or a related field.
+
+Strong proficiency in Advanced SQL, Python, ETL/ELT, and Apache Airflow.
+
+Hands-on experience with BigQuery, CDC/Datastream, and data pipeline development.
+
+Knowledge of backend development, REST APIs, authentication, DevOps, CI/CD, and observability.
+
+Strong understanding of Google Cloud Platform (GCP) and AI/LLM integration.
+
+Willing to be placed at the Head Office in Depok.",2026-12-01T17:08:47
+js-96077408,jobstreet,https://id.jobstreet.com/id/job/96077408,"Specialist, AI Automation",ASIA PULP AND PAPER,"Karawang Timur, Jawa Barat, Indonesia",7 hari yang lalu,Machine Learning Engineer,"Requirement     :
+
+Proven experience as a Software Developer, Software Engineer or similar role minimum 5 years in web, desktop and mobile application development
+
+BSc/BA in Computer Science, Engineering or a related field
+
+Extensive knowledge of coding languages : Microsoft.Net, C#, C++, Phyton, Java/JavaScript, etc with framework and database especially Microsoft SQL, Oracle
+
+Knowledge of Integration: API, third-party systems integration, SAP/ERP, MES is preferable.
+
+Experiences in AI, Big Data Analytics, BI Tools and Reporting, Machine Learning, IoT /Automation Robotic will be highly added value
+
+Experience working on a variety of software development projects in manufacturing
+
+Familiarity with Agile and Object Oriented development methodologies
+
+Excellent analytical and problem-solving skills
+
+Willing to be placed in East Karawang, West Java",2026-12-01T17:08:47
+js-95639575,jobstreet,https://id.jobstreet.com/id/job/95639575,Associate Data Scientist,Enterprise Digital Technology Services Edts,"Jakarta Raya, Indonesia",29 hari yang lalu,Machine Learning Engineer,"What you will do
+
+Strategic Insights: Collaborate with business stakeholders to identify critical business questions and translate them into actionable insights using a range of machine learning techniques.
+Model Development & Deployment: Build and deploy efficient, robust, and scalable machine learning models with a focus on reliable architecture and production-ready solutions.
+End-to-End Storytelling: Craft compelling narratives, analyses, and presentations to effectively communicate complex data insights to diverse audiences, including technical and non-technical stakeholders.
+Data Expertise: Champion data quality and integrity across all stages of the data lifecycle, leading data collection, cleaning, and preparation efforts.
+Client Engagement: Collaborate with clients to understand their needs, manage timelines, and ensure smooth project execution.
+Mentorship & Collaboration: Mentor and empower junior data scientists and trainees, fostering a culture of continuous learning and development.
+Technological Foresight: Stay abreast of emerging technologies and trends within the data science landscape, including new model building methods, AI, computer vision, and generative AI.
+Person we are looking for:
+
+Proven Expertise: Minimum 1-2 years of progressively responsible experience as a Data Scientist, demonstrating a strong track record of delivering impactful results.
+Academic Foundation: Minimum Bachelor's degree in Statistics, Mathematics, Computer Science, Physics, Information Technology, Engineering, or a related field.
+Communication: Highly effective communicator with strong written and verbal skills, capable of conveying information clearly and persuasively.
+Problem-Solving & Analytical Thinking: The ability to think critically, structure analyses, and formulate well-reasoned conclusions is highly valued.
+Self-Motivation & Ownership: High degree of self-motivation, strong work ethic, and commitment to delivering high-quality results while taking ownership of assigned tasks.
+Passion & Growth Mindset: Unwavering passion for data, a continuous learner, and a desire to stay at the forefront of the data science landscape.
+Specific Skills / Competencies: Technical Proficiency: Deep understanding of statistical concepts and proficiency in using SQL, Python, Javascript, and other relevant data science tools and libraries (e.g., scikit-learn, TensorFlow, PyTorch) — Proven experience in developing and implementing generative AI projects is essential — Cloud Service: Demonstrated experience managing AI models in production, on cloud platforms like AWS, Azure, or GCP, is essential — Visualization & Communication: Able to effectively communicate data insight and build compelling data stories using BI visualization tools (Tableau, Looker, Power BI)
+Apply now",2026-12-01T17:08:47
+js-95589863,jobstreet,https://id.jobstreet.com/id/job/95589863,Data Scientist,PT WEGO MEDIKA INDONESIA,"Jakarta Raya, Indonesia",30+ hari yang lalu,Machine Learning Engineer,"We’re on a mission to help people discover the real value of travel — to inspire, to give more reasons, to make it easy — for you to go. Our company was founded back in 2005, and since then, we’ve imagined and created some of the most well-loved products for travelers all around the world.
+
+Today, Wego is used by millions of people every month — people who travel for adventure, work, family, and for many other reasons. That’s why we work tirelessly to make your experience of planning & booking flights, hotels, and trips as seamless as possible.
+Team Description:
+
+You'll join Wego's Data Analytics & Data Science team, which works across our Flights and Hotels products, from the metasearch marketplace and ad units to our OTA business, in markets worldwide.
+
+Our roadmap has more high-impact projects than ever, and we're growing the team to deliver the core Flights and Hotels work that needs strong data science and statistical skills.
+
+The Role:
+
+You will build statistical models that guide pricing, bidding and conversion decisions across Wego's metasearch marketplace and our hotel and flight products. Causal inference is central to the role: you'll separate the effect of a decision from changes in users, markets and measurement.
+
+We value modeling experience from risk, insurance, actuarial or other fields where calibrated probabilities and uncertainty affect real decisions. You'll own the statistical reasoning, validation and interpretation, and partner with engineering to put models into production.
+
+What you will be working on:
+
+Designing experiments and quasi-experimental analyses that show the real effect of pricing, bidding and conversion decisions
+
+Estimating price response and gain/loss tradeoffs, and turning them into pricing and bidding decisions with clear objectives and constraints
+
+Building calibrated probability models that hold up under sparse data and changing conditions
+
+Finding opportunities in product behavior and business performance, and carrying them through to an evaluated outcome
+
+Core Responsibilities:
+
+Make identification assumptions explicit, test their plausibility and explain what the evidence supports
+
+Quantify uncertainty using scenario analysis and sensitivity checks
+
+Compare methods against useful baselines and check calibration, bias and stability across segments
+
+Distinguish predictive performance from evidence about the effect of a decision
+
+Partner with engineers to ship models, define monitoring and investigate performance changes
+
+Document assumptions and limitations so others can use models correctly
+
+Validate the value of new opportunities with stakeholders and define success upfront
+
+Help analysts and product teams frame testable questions, and explain uncertainty and tradeoffs in practical terms
+
+Skills and experience:
+
+3–8 years of experience in data science, applied statistics or a related field, with practical experience in causal inference
+
+Strong grounding in experimental and quasi-experimental design, probability calibration and statistical model evaluation
+
+A record of using models to inform decisions and evaluate their impact
+
+Experience developing models for production and working with engineers on deployment and monitoring
+
+Fluency in SQL and Python
+
+Practical experience with causal inference and Bayesian modeling, including confounding, selection effects and limited data
+
+Ability to choose interpretable statistical methods that fit the problem and explain their assumptions
+
+Experience with cloud platforms for data access, model development and deployment
+
+Fluency with AI coding and analysis tools, such as Claude Code or Codex, combined with independent statistical judgment
+
+You spot worthwhile problems without waiting to be assigned, validate why they matter and own the solution through to measurable impact
+
+You align priorities with stakeholders, then work independently through ambiguity and missing context
+
+You use AI fluently but own the output: you check generated analysis against the data and challenge a convincing result when the evidence doesn't support it
+
+You make analyses reproducible and own defects in the models and conclusions you deliver
+
+You communicate with precision, share knowledge and learn new domains quickly
+
+Additional Info:
+
+Experience with risk or actuarial modeling, insurance analytics or comparable work involving uncertainty and decision consequences is a strong plus
+
+Travel, pricing, marketplace, ranking or personalization experience is a plus",2026-12-01T17:08:47
+js-95954821,jobstreet,https://id.jobstreet.com/id/job/95954821,Senior Data Scientist (Analytics) - Transaction Platform,PT Solusi Transportasi Indonesia,"Jakarta Raya, Indonesia",14 hari yang lalu,Machine Learning Engineer,"Company Description
+
+
+About Grab and Our Workplace
+
+Grab is Southeast Asia's leading superapp. From getting your favourite meals delivered to helping you manage your finances and getting around town hassle-free, we've got your back with everything. In Grab, purpose gives us joy and habits build excellence, while harnessing the power of Technology and AI to deliver the mission of driving Southeast Asia forward by economically empowering everyone, with heart, hunger, honour, and humility.
+
+Job Description
+
+
+Get to Know the Team
+
+We drive innovation and operational excellence by turning data into actionable strategies that elevate the end-to-end experience for consumers, driver-partners, and merchant-partners. From optimizing transaction flows and platform efficiency to enhancing reliability, we strive to make Grab the first choice, every time.
+
+Get to Know the Role
+
+You will report to the Product Analytics Manager, BTP and you'll have the unique opportunity to collaborate across disciplines (Product, Business, Engineering, Design, Data Science) to transform data into dynamic solutions. Your insights will directly contribute to developing groundbreaking products and initiatives, setting new benchmarks for excellence. This isn't just any role; it's a chance to make a tangible impact on millions of lives every day. You will report to Analytics Manager and based in Jakarta office.
+
+The Critical Tasks You Will Perform
+
+You will understand our requirements and outcomes to ensure data-driven decision-making.
+You will conduct tailored analyses for specific products and operations, define critical business metrics, track them rigorously, and recommend continuous improvements.
+You will frame business scenarios and propose features that impact critical business processes and decisions.
+You will transform requirements into concise insights through reports, presentations, and dashboards, and consolidate data from multiple sources to create comprehensive views for decision-making.
+You will develop data pipelines and custom data science models to solve identified problems.
+You will launch A/B tests, analyze the results, and provide recommendations based on your findings.
+Qualifications
+
+
+What Essential Skills You Will Need
+
+You have at least 4 years of experience in data-related or quantitative fields such as Analytics, Science, Statistics, or Mathematics.
+You are fluent with SQL, Python, R or other scripting/programming languages.
+You are experienced in handling large datasets and maintaining complex Extract, Transform and Load (ETL) processes.
+You have solid statistical knowledge and hands-on experience running and analysing controlled experiments.
+You are proficient in creating dashboards using Tableau, PowerBI or other visualisation tools.
+Additional Information
+
+
+Life at Grab
+
+We care about your well-being at Grab, here are some of the global benefits we offer:
+
+We have your back with Term Life Insurance and comprehensive Medical Insurance.
+With GrabFlex, create a benefits package that suits your needs and aspirations.
+Celebrate moments that matter in life with loved ones through Parental and Birthday leave, and give back to your communities through Love-all-Serve-all (LASA) volunteering leave
+We have a confidential Grabber Assistance Programme to guide and uplift you and your loved ones through life's challenges.
+Balancing personal commitments and life's demands are made easier with our FlexWork arrangements such as differentiated hours
+
+What We Stand For At Grab
+
+We are committed to building an inclusive and equitable workplace that provides equal opportunity for Grabbers to grow and perform at their best. We consider all candidates fairly and equally regardless of nationality, ethnicity, race, religion, age, gender, family commitments, physical and mental impairments or disabilities, and other attributes that make them unique.",2026-12-01T17:08:47
+js-91402143,jobstreet,https://id.jobstreet.com/id/job/91402143,Data Scientist - AI,Maekersuite,"Denpasar, Bali, Indonesia",30+ hari yang lalu,Machine Learning Engineer,"We are looking for a Data Scientist with expertise in AI and machine learning to help us enhance our AI-powered video creation platform. You will be responsible for analyzing data, developing models, and implementing algorithms to improve the user experience.",2026-12-01T17:08:47
+js-95945441,jobstreet,https://id.jobstreet.com/id/job/95945441,AI Specialist,EJG Elektronik,"Surabaya, Jawa Timur, Indonesia",14 hari yang lalu,Machine Learning Engineer,"EJG Elektronik (EJG GROUP) adalah perusahaan distributor & ritel elektronik terpercaya yang berbasis di Surabaya. Kami bergerak di bidang penjualan berbagai produk elektronik, peralatan rumah tangga, serta kebutuhan dapur, baik secara eceran maupun grosir.
+
+Dengan komitmen untuk menyediakan produk berkualitas, harga yang kompetitif, dan pelayanan terbaik, EJG Elektronik hadir melalui toko fisik serta berbagai platform marketplace online untuk menjangkau pelanggan secara lebih luas.
+
+Kami terus berkembang dan membuka peluang bagi talenta terbaik yang ingin bertumbuh bersama. Di EJG GROUP, kami percaya bahwa sumber daya manusia yang kompeten, berintegritas, dan memiliki semangat belajar adalah bagian penting dalam membangun perusahaan yang lebih maju, profesional, dan berkelanjutan. Kami sedang mencari kandidat terbaik untuk posisi :
+
+AI SPECIALIST
+
+Kualifikasi :
+
+Pendidikan minimal SMA/SMK, diutamakan jurusan Sistem Informasi, Teknik Informatika, atau yang berkaitan.
+
+Pengalaman minimal 1-3 tahun di bidang AI, otomasi, transformasi digital, atau IT.
+
+Memahami cara kerja LLM (Large Language Model) seperti GPT, Claude, dan Gemini, termasuk istilah terkait seperti RAG, AI agent, dan fine-tuning, serta keterbatasannya.
+
+Aktif menggunakan berbagai tools AI generatif dan memahami kelebihan masing-masing.
+
+Menguasai teknik menulis prompt (prompt engineering).
+
+Memahami dasar pengembangan sistem (API, database) agar bisa berkomunikasi lancar dengan tim IT.
+
+Mampu berbahasa Inggris dengan baik, lisan maupun tulisan.
+
+Mampu berkomunikasi dan presentasi, serta bisa menjelaskan hal teknis dengan bahasa sederhana.
+
+Mampu menyusun materi pelatihan dan dokumentasi dengan rapi.
+
+Proaktif, cepat belajar, dan senang mengikuti perkembangan teknologi.
+
+Tanggung Jawab :
+
+Memantau dan menguji tools AI terbaru (ChatGPT, Claude, Gemini, Copilot, dll.), lalu merekomendasikan yang paling sesuai untuk kebutuhan perusahaan.
+
+Mengubah pekerjaan manual di setiap divisi yang bisa dipercepat dengan AI atau otomasi.
+
+Mengadakan pelatihan AI untuk divisi lain (workshop, maupun pendampingan langsung), termasuk cara menulis prompt yang efektif.
+
+Membuat materi pelatihan, panduan penggunaan (SOP) dan template prompt yang mudah dipahami karyawan non-teknis.
+
+Mendampingi setiap divisi menerapkan AI dalam pekerjaan sehari-hari dan menjadi tempat bertanya seputar penggunaan AI.
+
+Bekerja sama dengan tim IT merancang dan mengembangkan program atau aplikasi internal berbasis AI, mulai dari menerjemahkan kebutuhan bisnis, uji coba, sampai implementasi.
+
+Mengukur hasil penerapan AI (tingkat penggunaan, waktu yang dihemat, masukan pengguna) dan melaporkannya ke manajemen secara berkala.
+
+Menyusun pedoman penggunaan AI yang aman dan bertanggung jawab, termasuk menjaga kerahasiaan data perusahaan.
+
+Penempatan : Tanjungsari, Surabaya Barat.",2026-12-01T17:08:47
+js-94900114,jobstreet,https://id.jobstreet.com/id/job/94900114,Lowongan Kerja Senior Data Scientist,Kredivo Group,"Jakarta Raya, Indonesia",30+ hari yang lalu,Machine Learning Engineer,"Info Terbaru Lowongan Kerja Senior Data Scientist Jakarta Oktober 2026 di Kredivo Group. Selamat Siang bagi kawan-kawan yang sedang berburu pekerjaan. Semoga tidak berhenti untuk mencari pekerjaan yang cocok dengan keinginan Anda. Memang kadangkala mencari pekerjaan yang pas sangatlah tidak mudah di tahun 2026 ini. Pada kesempatan ini admin akan memberikan info Lowongan Kerja Senior Data Scientist Jakarta Oktober 2026 di Kredivo Group. Berikut ini informasi lebih lengkap mengenai Lowongan Kerja Senior Data Scientist Jakarta Oktober 2026 Kredivo Group.
+
+Lowongan Kerja Senior Data Scientist Jakarta Oktober 2026 Kredivo Group
+
+
+Berikut ini adalah deskripsi kerja yang harus Anda penuhi untuk memenuhi Lowongan Kerja Senior Data Scientist Jakarta Oktober 2026 Kredivo Group yang dibuka pada bulan Oktober 2026 ini:
+
+As a Data Scientist you'll be part of a team that is working on cutting edge machine learning models. You will work side by side with Analysts and Machine Learning Engineers and take full ownership of your work – from the initial idea-generation phase to the implementation of the final product. Our ideal candidate is result-focused, innovative, has a solid quantitative background and a good business understanding.
+
+About the role:
+
+Working in a multi-disciplined team across different countries. Take full ownership of turning discoveries and ideas into machine learning models.
+Prototyping diverse machine learning models, from credit risk to growth related models.
+Researching & Development on how to improve our models, by using our vast amount and unique set of data.
+Actively contribute to taking Data Science at Kredivo to the next level.
+
+About you:
+
+Minimum >5 years of relevant work experience.
+Masters, PhD or equivalent experience in a quantitative field (i.e). Computer Science, Mathematics, Statistics, Econometrics, Engineering, Artificial Intelligence).
+Capable of building robust end-to-end predictive models using the latest Machine Learning techniques and methodologies.
+Proficiency in Python or R.
+Exposure to RDBMS (i.e. MySQL, PostgreSQL) and No-SQL platforms (i.e. S3).
+Excellent English communication skills.
+
+Bonus points (optional) for:
+
+Experience with alternate data to evaluate credit risk.
+Experience in building end-to-end Deep Learning and/or NLP models.
+
+NON NEGOTIABLE - Deep risk domain expertise, building credit risk modelling (3-4yrs)
+Independent and good communication skills
+Strong in statistics and math
+Good to have: Experience working in finance institute
+
+
+#LI-AL1
+
+Hanya kandidat yang memenuhi ketentuan di atas yang akan dipanggil untuk melakukan interview. Untuk itu jika Anda berminat dan memenuhi kandidat Lowongan Kerja Senior Data Scientist Jakarta Oktober 2026 Kredivo Group di atas, silahkan kirimkan lamaran Anda sebelum batas pendaftaran.
+
+Demikian info Lowongan Kerja Senior Data Scientist Jakarta Oktober 2026 Kredivo Group yang dapat kami sampaikan. Semoga info lowongan kerja hari ini membantu Anda sekalian yang sedang mencari pekerjaan. Jika Info lowongan kerja di atas tidak cocok dengan impian Anda, tidak ada salahnya untuk membaca informasi lowongan kerja lainnya di bawah ini. Akhir kata kami ucapkan thank you sudah mengunjungi website ini, jangan lupa untuk membagikan info bermanfaat ini melalui facebook. Selamat mencari kerja dan berkarya!
+
+Jika Anda berminat mendaftar Lowongan Kerja Senior Data Scientist Jakarta Oktober 2026 Kredivo Group, segera siapkan berkas dan dokumen yang dipersyaratkan untuk mendaftar Lowongan Kerja Senior Data Scientist Jakarta Oktober 2026 Kredivo Group tersebut. Silakan klik tombol ""Kirim Lamaran"" di bawah ini.
+
+  Kirim Lamaran",2026-12-01T17:08:47
+js-95550440,jobstreet,https://id.jobstreet.com/id/job/95550440,Database Engineer,PT Infracom Technology,"Jakarta Pusat, Jakarta Raya, Indonesia","25 hari yang lalu
+•
+Segera ditutup",Machine Learning Engineer,"About the role
+
+A Database Engineer role focused on database monitoring, installation, upgrades, patching, and maintenance. The role involves troubleshooting database performance issues, coordinating with vendors, and supporting High Availability and Disaster Recovery plans in a 24/7 shift-based environment.
+
+
+
+
+Key responsibilities
+
+Perform database monitoring and generate regular reports to ensure optimal performance and availability
+
+Handle database installation, upgrades, patching, and routine maintenance
+
+Troubleshoot and analyze database performance issues and implement appropriate solutions
+
+Coordinate with principals or vendors to resolve technical issues when required
+
+Support the implementation and maintenance of High Availability (HA) and Disaster Recovery (DR) plans
+
+Ensure database availability, stability, and reliability in accordance with operational requirements
+
+Provide database support in a 24/7 shift-based environment
+
+
+
+
+Qualifications
+
+Minimum 3 years of experience as a Database Engineer or in a similar role
+
+Oracle Certified Professional (OCP) certification
+
+Hands-on experience in database installation, troubleshooting, and maintenance
+
+Experience in raising and managing technical support tickets with principals or vendors
+
+Knowledge and experience in High Availability (HA) and Disaster Recovery (DR) planning
+
+Hands-on experience in database upgrades and patching
+
+Willing to work on a 24/7 shift schedule
+
+Willing to be assigned to customer sites",2026-12-01T17:08:47
+js-95471789,jobstreet,https://id.jobstreet.com/id/job/95471789,Lead Data Scientist (Analytics) - Digital Marketing,PT Solusi Transportasi Indonesia,"Jakarta Raya, Indonesia",30+ hari yang lalu,Machine Learning Engineer,"Company Description
+
+
+About Grab and Our Workplace
+
+Grab is Southeast Asia's leading superapp. From getting your favourite meals delivered to helping you manage your finances and getting around town hassle-free, we've got your back with everything. In Grab, purpose gives us joy and habits build excellence, while harnessing the power of Technology and AI to deliver the mission of driving Southeast Asia forward by economically empowering everyone, with heart, hunger, honour, and humility.
+
+Job Description
+
+
+Get to Know the Team
+
+The Growth Data Science team is a key component of our regional growth strategy. We focus on creating and implementing innovative approaches to drive growth through performance marketing automation, machine learning models, geospatial insights, user lifecycle and funnel optimisation, behavioural forecasting, and other advanced analytics methods. Our work spans across transportation, food, fintech, logistics, and platform services.
+
+Get to Know the Role
+
+We are seeking Data Scientist with deep expertise in paid marketing measurement, AI-driven analytics, and operations to join our growing team. In this role, you'll collaborate with marketing leaders, analytics teams, and cross-functional stakeholders to solve complex digital marketing challenges using advanced measurement science, artificial intelligence, and data-driven approaches. You'll work on end-to-end paid marketing analytics initiatives.
+
+You will directly report to the Senior Manager. You will be based onsite.
+
+The Critical Tasks You Will Perform
+
+Partner with marketing stakeholders to align measurement strategies with business goals, channels, and data constraints.
+Select and apply attribution, incrementality, and causal inference methods, explaining trade-offs and recommendations.
+Design and run experiments—including A/B tests, holdouts, matched markets, and geo-lift studies—to measure campaign impact.
+Build and maintain Media Mix Models (MMM) to assess channel effectiveness, guide budget allocation, and forecast performance.
+Develop AI and machine learning solutions to improve campaign targeting, bidding, experimentation, and measurement workflows.
+Build scalable data pipelines integrating paid media, conversion, and internal data using SQL, Spark, and cloud technologies.
+Create analytics tools and dashboards to track campaign performance, acquisition costs, and marketing ROI.
+Conduct exploratory analysis and statistical modeling; validate models and translate findings into actionable recommendations.
+Manage project plans, document methodologies, and communicate insights clearly to technical and non-technical stakeholders.
+Collaborate across marketing, analytics, product, and engineering teams; mentor junior analysts and data scientists.
+Qualifications
+
+
+What Essential Skills You Will Need
+
+6+ years in data science and analytics, including 3+ years in paid marketing measurement and operations.
+Expertise in attribution modeling, including multi-touch, algorithmic, and rule-based approaches.
+Experience designing incrementality studies, A/B tests, holdout analyses, and geo-lift studies.
+Strong background in Media Mix Modeling (MMM) or marketing mix optimization.
+Hands-on experience building, optimizing, and deploying machine learning models for marketing.
+Proficiency in Python, SQL, Pandas, Scikit-learn, and Spark; familiarity with causal inference tools such as CausalML, DoWhy, or EconML.
+Experience with cloud data platforms, marketing datasets, ad platform APIs, and ETL pipelines.
+Familiarity with generative AI and LLMs for automating insights and reporting.
+Additional Information
+
+
+Life at Grab
+
+We care about your well-being at Grab, here are some of the global benefits we offer:
+
+We have your back with Term Life Insurance and comprehensive Medical Insurance.
+With GrabFlex, create a benefits package that suits your needs and aspirations.
+Celebrate moments that matter in life with loved ones through Parental and Birthday leave, and give back to your communities through Love-all-Serve-all (LASA) volunteering leave
+We have a confidential Grabber Assistance Programme to guide and uplift you and your loved ones through life's challenges.
+Balancing personal commitments and life's demands are made easier with our FlexWork arrangements such as differentiated hours
+
+What We Stand For At Grab
+
+We are committed to building an inclusive and equitable workplace that provides equal opportunity for Grabbers to grow and perform at their best. We consider all candidates fairly and equally regardless of nationality, ethnicity, race, religion, age, gender, family commitments, physical and mental impairments or disabilities, and other attributes that make them unique.",2026-12-01T17:08:47
+js-96114211,jobstreet,https://id.jobstreet.com/id/job/96114211,Mechatronics Engineer,Pengiklan Anonim,"Medan, Sumatera Utara, Indonesia",6 hari yang lalu,Machine Learning Engineer,"Tanggung JawabUtama: integrasi perangkat Android dengan sensor industri
+
+Menghubungkan sensor industri (photoelectric, proximity, dan sejenisnya) ke perangkat Android melalui mikrokontroler, misalnya ESP32 atau Arduino, lewat USB OTG/serial, Bluetooth/BLE, atau Wi-Fi.
+
+Merancang rangkaian interface: konversi sinyal 12/24 V ke level mikrokontroler, optocoupler, proteksi, dan filtering noise.
+
+Membuat firmware mikrokontroler yang mengirim sinyal sensor ke Android secara cepat dan konsisten, lalu menyusun protokol datanya bersama Android developer.
+
+Mengukur dan menguji keterlambatan (latency) dan keandalan sinyal dari sensor sampai ke aplikasi.
+
+Pendukung: mekanik, kelistrikan, dan instalasi
+
+Merancang enclosure, rangka, dan dudukan perangkat dalam CAD 3D, membuat prototipe dengan 3D printing, dan menyiapkan gambar kerja untuk fabrikasi logam.
+
+Merancang pendingin dan perlindungan dari debu untuk perangkat yang beroperasi di lingkungan panas.
+
+Merancang kelistrikan DC: power supply, backup power, charging, wiring, dan konektor.
+
+Melakukan instalasi, uji coba, dan uji ketahanan di lokasi pabrik, lalu memperbaiki desain.
+
+Membuat dokumentasi: skematik, firmware, file CAD, BOM, diagram wiring, dan laporan uji.
+
+KualifikasiWajib
+
+Minimal D3/S1 Teknik Mekatronika, Teknik Elektro, Teknik Mesin, atau bidang terkait.
+
+Berpengalaman minimal 2 tahun membangun perangkat yang menghubungkan sensor dengan mikrokontroler dan perangkat lain sampai berfungsi.
+
+Mahir memprogram mikrokontroler (ESP32/Arduino, C/C++) dan komunikasi serial, USB, atau Bluetooth/BLE.
+
+Paham sensor industri dan kelistrikan DC 12/24 V, termasuk NPN/PNP, relay, optocoupler, power supply, dan cara memakai multimeter.
+
+Pernah mengintegrasikan perangkat keras dengan aplikasi Android atau aplikasi mobile, atau mampu menjelaskan teknis dengan jelas kepada Android developer.
+
+Bisa menggunakan software CAD 3D dan 3D printing untuk enclosure dan bracket.
+
+Bersedia ditempatkan di Medan dan melakukan perjalanan dinas ke luar kota.
+
+Teliti, mandiri, dan mampu menjaga kerahasiaan.
+
+Nilai Tambah
+
+Pengalaman dengan USB OTG, Android USB Host, atau BLE GATT.
+
+Pengalaman dengan PLC, otomasi industri, sistem inspeksi, atau machine vision.
+
+Pengalaman manajemen termal perangkat elektronik.
+
+Bisa membuat gambar kerja fabrikasi logam.
+
+Memiliki portofolio proyek, seperti foto, video, skematik, kode, atau file desain.",2026-12-01T17:08:47
+js-96122215,jobstreet,https://id.jobstreet.com/id/job/96122215,"Research & Development Staff (Robotics, Instrumentation & Renewable Energy)",PT Lensa Makmur Sejahtera,"Surabaya, Jawa Timur, Indonesia",6 hari yang lalu,Machine Learning Engineer,"Research & Development Staff (Robotics, Instrumentation & Renewable Energy)
+
+PT Lensa Makmur Sejahtera (Lensa Lingkungan) adalah perusahaan konsultan yang bergerak di bidang lingkungan dan sustainability, dengan layanan mencakup environmental consulting, environmental compliance, sustainability, climate & carbon, serta pengembangan inovasi dan teknologi lingkungan.
+
+Kami membuka kesempatan bagi talenta berlatar belakang teknik yang memiliki minat dalam pengembangan teknologi robotik, instrumentasi, artificial intelligence (AI), dan renewable energy, khususnya solar panel.
+
+Posisi ini berfokus pada pengembangan dan implementasi teknologi, mulai dari perancangan, pembuatan prototype, integrasi sistem, hingga pengujian dan improvement untuk menghasilkan solusi teknologi yang aplikatif.
+
+Jadilah Partner jika Anda:
+
+Memiliki ketertarikan pada pengembangan robotik, instrumentasi, AI, dan renewable energy.
+
+Menyukai pekerjaan hands-on, seperti merancang, merakit, menguji, dan mengembangkan prototype ataupun reaktor.
+
+Memiliki kemampuan problem solving, analytical thinking, dan troubleshooting.
+
+Tertarik mengintegrasikan hardware, software, sensor, dan sistem kontrol.
+
+Memiliki rasa ingin tahu tinggi dan semangat mempelajari teknologi baru.
+
+Key Responsibilities / Tanggung Jawab Utama
+
+Melakukan research dan pengembangan teknologi di bidang robotik, instrumentasi, AI, dan renewable energy, khususnya solar panel.
+
+Merancang, mengembangkan, dan menguji prototype perangkat atau sistem teknologi sesuai kebutuhan perusahaan.
+
+Melakukan perancangan dan integrasi komponen elektronik, sensor, mikrokontroler, sistem kontrol, serta hardware dan software.
+
+Mengembangkan atau mengimplementasikan solusi berbasis AI untuk mendukung fungsi dan performa teknologi.
+
+Melakukan pengujian, analisis hasil, troubleshooting, serta improvement terhadap perangkat atau sistem yang dikembangkan.
+
+Menyusun dokumentasi teknis dan laporan hasil pengembangan teknologi.
+
+Requirements / Kualifikasi
+
+Pendidikan minimal S1 Teknik Elektro, Teknik Fisika, Teknik Mesin, Teknik Informatika, atau bidang teknik lain yang relevan.
+
+Memiliki minat atau pengalaman dalam robotics, instrumentation, automation, AI, atau renewable energy.
+
+Memiliki pemahaman dasar mengenai engineering, sistem kontrol, hardware, atau software yang relevan.
+
+Memiliki kemampuan analytical thinking, problem solving, dan troubleshooting.
+
+Memiliki pengalaman dalam pengembangan prototype, programming, integrasi sistem, atau pengujian perangkat menjadi nilai tambah.
+
+Kreatif, teliti, adaptif, dan mampu bekerja secara mandiri maupun dalam tim.
+
+Bersedia melakukan pekerjaan offline di workshop, laboratorium, atau lokasi pengujian serta perjalanan dinas apabila diperlukan.
+
+Bersedia penempatan di Surabaya.
+
+
+What We Offer
+
+Flexible working place
+
+Full employment
+
+Annual bonus (setelah memenuhi masa kerja 1 tahun)
+
+Lingkungan kerja suportif, agile, dan kolaboratif
+
+Kesempatan terlibat dalam applied research dan pengembangan inovasi lingkungan",2026-12-01T17:08:47
+js-96122688,jobstreet,https://id.jobstreet.com/id/job/96122688,RPA & AI Developer Officer,PT Mega Perintis Tbk,"Jakarta Selatan, Jakarta Raya, Indonesia",5 hari yang lalu,Machine Learning Engineer,"Develop and implement administrative process automation projects using Python, UiPath, and Artificial Intelligence (AI) technologies.
+
+Analyze business processes to identify automation opportunities that improve operational efficiency.
+
+Design, develop, test, and deploy RPA solutions based on business requirements.
+
+Monitor, maintain, and troubleshoot existing bots and automation systems.
+
+Collaborate with cross-functional teams to understand process requirements and deliver effective automation solutions.
+
+Optimize the performance and scalability of existing automation solutions.
+
+
+
+
+Requirement
+
+
+Bachelor's degree in Computer Science, Information Systems, Information Technology, or a related field.
+
+Proven experience in application development using Python.
+
+Experience with UiPath or other RPA platforms.
+
+Knowledge of Artificial Intelligence (AI) and/or Machine Learning (ML) is an advantage.
+
+Strong business process analysis and problem-solving skills.
+
+Good communication and collaboration skills.",2026-12-01T17:08:47
+js-96042767,jobstreet,https://id.jobstreet.com/id/job/96042767,Intern [GIP] - Research & Data Analytics,PT Solusi Transportasi Indonesia,"Jakarta Raya, Indonesia",8 hari yang lalu,Machine Learning Engineer,"Company Description
+
+
+About Grab and Our Workplace
+
+Grab is Southeast Asia's leading superapp. From getting your favourite meals delivered to helping you manage your finances and getting around town hassle-free, we've got your back with everything. In Grab, purpose gives us joy and habits build excellence, while harnessing the power of Technology and AI to deliver the mission of driving Southeast Asia forward by economically empowering everyone, with heart, hunger, honour, and humility.
+
+Job Description
+
+
+Grab Internship Program Overview:
+
+The Grab Internship Program offers students and recent graduates the opportunity to work alongside teams driving Southeast Asia's leading everyday superapp. As an intern, you will not just observe—you will actively contribute to real business challenges, partner with cross-functional teams, and gain hands-on experience in how large-scale, tech-enabled operations run. Throughout the program, you will receive mentorship, project ownership, and exposure to Grab's culture of problem-solving and social impact.
+
+Be a part of an exciting internship from Jan - June 2027. Work placement may vary across Indonesia, ie, Jakarta, Medan, Surabaya, Bali, Semarang, Yogyakarta or where Grab operates.
+
+Get to Know the Role
+
+In this role, you will bridge market reality and data-driven product strategy. You will conduct primary and secondary market research, analyze large-scale datasets, and evaluate program performance across our core verticals (Mobility, Deliveries, and Financial Services). Your insights will directly influence upcoming feature developments, pilot launches, and business operations.
+
+The Critical Tasks You Will Perform
+
+Market & Product Research: Design and run qualitative and quantitative research studies (surveys, user interviews, competitive benchmarking) to identify user needs and market opportunities.
+Data Exploration & Analysis: Extract, clean, and analyze datasets to monitor key performance metrics, spot operational trends, and diagnose business anomalies.
+Actionable Insights & Recommendations: Translate raw findings into clear, structured reports, decks, and recommendations for product managers and business leads.
+Experimentation & Program Support: Support the pilot rollout of new product features or operational programs by tracking feedback and evaluating post-launch adoption.
+Dashboard & Reporting Hygiene: Assist in maintaining team tracking dashboards and data spreadsheets to keep business metrics transparent and accessible.
+Qualifications
+
+
+What Essential Skills You Will Need
+
+Minimum GPA of 3.25/4.00
+Final-year student or fresh graduate with a Bachelor's degree in Economics, Statistics, Mathematics, Industrial Engineering, Business/Management, Computer Science, or a related quantitative field.
+Demonstrated ability to structure ambiguous business questions, interpret numbers, and draw logical conclusions from data.
+Strong hands-on capabilities in Microsoft Excel or Google Sheets (e.g., Pivot Tables, complex lookup formulas, data aggregation).
+Hands-on experience or coursework with SQL, Python, or R for data analysis.
+Familiarity with data visualization platforms (e.g., Tableau, Power BI, Looker Studio, Metabase).
+Strong written and verbal communication skills in both English and Bahasa Indonesia, with the ability to summarize findings clearly in slides/documents.
+Proactive mindset, eager to learn on the ground, comfortable collaborating across cross-functional teams, and committed to a full-time onsite internship
+Additional Information
+
+
+Life at Grab
+
+We care about your well-being at Grab, here are some of the global benefits we offer:
+
+We have your back with Term Life Insurance and comprehensive Medical Insurance.
+With GrabFlex, create a benefits package that suits your needs and aspirations.
+Celebrate moments that matter in life with loved ones through Parental and Birthday leave, and give back to your communities through Love-all-Serve-all (LASA) volunteering leave
+We have a confidential Grabber Assistance Programme to guide and uplift you and your loved ones through life's challenges.
+Balancing personal commitments and life's demands are made easier with our FlexWork arrangements such as differentiated hours
+
+What We Stand For at Grab
+
+We are committed to building an inclusive and equitable workplace that provides equal opportunity for Grabbers to grow and perform at their best. We consider all candidates fairly and equally regardless of nationality, ethnicity, race, religion, age, gender, family commitments, physical and mental impairments or disabilities, and other attributes that make them unique.",2026-12-01T17:08:47
+js-96136477,jobstreet,https://id.jobstreet.com/id/job/96136477,IoT Hardware & Device Engineer (Smart Metering),PT Wiltar Usaha Grup,"Jakarta Barat, Jakarta Raya, Indonesia",5 hari yang lalu,Machine Learning Engineer,"Bertanggung jawab atas inspeksi kualitas (QC), diagnosis kerusakan, perbaikan tingkat komponen, dan dukungan teknis lapangan untuk perangkat pembacaan meter berbasis IoT (AMR).
+
+Tanggung Jawab Utama:
+
+Diagnosis & Perbaikan: Menganalisis kerusakan (elektronika, baterai, sensor/kamera, modem), melakukan soldering/rework SMD, serta flashing firmware.
+
+Quality Control (QC): Menjalankan pengujian standar unit baru dan pasca-perbaikan untuk memastikan akurasi pembacaan serta kestabilan transmisi data.
+
+Dukungan Lapangan & Laporan: Menangani kendala sinyal di lapangan, mencatat riwayat perbaikan (RMA), dan berkoordinasi dengan tim software/lapangan.
+
+Kualifikasi Utama:
+
+Pendidikan & Pengalaman: Min. D3/S1 Teknik Elektro/Elektronika/Mekatronika dengan pengalaman min. 2 tahun di perbaikan/hardware IoT.
+
+Bahasa: Mahir berbahasa Inggris (lisan maupun tulisan).
+
+Elektronika & Alat Ukur: Paham skematik & layout PCB, mikrokontroler (ESP32/STM32), baterai lithium, serta mahir menggunakan Multimeter, Oscilloscope, dan solder SMD.
+
+Komunikasi & Debugging: Memahami NB-IoT, LTE-M, 4G, LoRaWAN, antarmuka UART/SPI/I2C/RS485, serta pembacaan serial log & AT-Command.
+
+Kesiapan Kerja: Teliti, sistematis, dan bersedia melakukan survei/kunjungan lapangan jika diperlukan.
+
+Nilai Tambah (Plus):
+
+Mampu berbahasa Mandarin (lisan maupun tulisan).
+
+Pengalaman menangani smart water/electricity meter (AMR/AMI).
+
+Memahami standar ketahanan lapangan (IP67/IP68, potting) dan dasar pemrograman C/C++.",2026-12-01T17:08:47
+js-95847860,jobstreet,https://id.jobstreet.com/id/job/95847860,Data Processing Staff,PT Fumira,"Kabupaten Bekasi, Jawa Barat, Indonesia",19 hari yang lalu,Machine Learning Engineer,"Qualifications:
+
+Bachelor's degree (S1) in Mathematics, Statistics, Information Systems, Data Science, Informatics Engineering, or related fields.
+
+Fresh graduates are welcome to apply, candidates with experience in Data Processing, Data Analysis, or Business Intelligence are preferred.
+
+Proficient in Ms Excel, including advanced formulas and Pivot Tables.
+
+Familiar with data visualization and dashboard applications such as Microsoft Power BI, Tableau, or equivalent tools.
+
+Proficient in Python for data processing and analysis.
+
+Familiar with SQL, database management, data cleansing, and data validation.
+
+Strong analytical thinking, logical reasoning, and problem-solving skills.
+
+Detail-oriented, proactive, and able to work independently as well as collaboratively.
+
+Job Descriptions:
+
+Collect, process, validate, and analyze data from various departments to ensure data accuracy and consistency.
+
+Develop and maintain interactive dashboards using Power BI, Tableau, or other data visualization tools.
+
+Perform data analysis to identify trends, patterns, and insights to support business decision-making.
+
+Automate data processing and reporting activities using Python, SQL, and other relevant tools.
+
+Prepare periodic reports and present data analysis results in a clear and informative manner.
+
+Coordinate with related departments to identify data requirements and support reporting needs.
+
+Maintain data integrity, accuracy, confidentiality, and proper documentation.",2026-12-01T17:08:47
+js-90527027,jobstreet,https://id.jobstreet.com/id/job/90527027,Lead Data Scientist - Big Data and Modelling,Indodana,"Jakarta Raya, Indonesia",30+ hari yang lalu,Machine Learning Engineer,"Company Description
+
+
+Indodana Fintech is an OJK-licensed financial technology company that operates a credit marketplace for peer-to-peer loans. Our mission is to achieve financial inclusion by enabling lenders to provide loans to the 100 million underbanked Indonesians. Leveraging sophisticated big data and artificial intelligence technologies, we connect hundreds of lenders with creditworthy borrowers every day.
+
+Our team hailed from Silicon Valley Tech companies such as Google, Microsoft, LinkedIn and Sofi as well as Indonesian startups such as Doku, Touchten. We have graduates from well known universities such as Universitas Indonesia, ITB, Stanford, University of Washington, Cornell and many others. We are building a company with the same culture of openness, transparency, drive and meritocracy as Silicon Valley companies. Join us in our cause to build a world class fintech company in Indonesia.
+
+Job Description
+
+
+Lead the design, development, and deployment of machine learning models for risk scoring, fraud detection, and behavioural analytics
+Drive feature engineering, model training, and model monitoring pipelines using large-scale datasets
+Build and maintain a scalable data infrastructure in collaboration with the Data Engineering team
+Manage and mentor a team of data scientists and engineers, ensuring high standards in model accuracy, interpretability, and governance
+Translate complex business problems into data-driven solutions and communicate technical insights clearly to stakeholders
+Lead model validation, backtesting, and performance analysis for new and existing models
+Develop and implement data quality checks, pipelines, and data governance protocols
+
+Qualifications
+
+
+Bachelor’s or Master’s in Data Science, Computer Science, Applied Mathematics, or related field
+3+ years of experience in data science, machine learning, or risk modeling, ideally in fintech or banking
+Strong command of Python, SQL, and big data tools (e.g., Spark, Airflow, Hadoop, AWS/GCP/Databricks)
+Experience leading end-to-end model development in production environments
+Solid understanding of credit risk, fraud analytics, or financial modelling",2026-12-01T17:08:47
+js-95875502,jobstreet,https://id.jobstreet.com/id/job/95875502,Video Data Quality Inspector - Embodied AI,RoboMetrics AI,"Yogyakarta, DI Yogyakarta, Indonesia",18 hari yang lalu,Machine Learning Engineer,"Embodied AI Video Data Quality Inspector
+
+Location: Yogyakarta - ONSITE
+Employment Type: Mitra / Freelance
+Working Schedule: Monday–Friday, 8 hours/day
+Compensation: 30K/Hour
+
+About the Role
+
+We are looking for a reliable and detail-oriented Video Data Quality Inspector to join our Embodied AI data operations team.
+
+In this role, you will review video data collected using AR devices and ensure that every video meets the required quality standards before being approved for use in AI training. You will work closely with the Video Data Collection team to identify defects, document quality issues, and help improve the overall quality of collected data.
+
+This position is suitable for candidates who are comfortable working with repetitive data-review tasks, detailed guidelines, quality inspection, and computer-based workflows.
+
+Key Responsibilities:
+
+Review AR-device video data based on established Quality Inspection Guidelines, SOPs, and project requirements.
+
+Verify that videos are valid, complete, clear, correctly identified, and meet the required task, scene, capture, and metadata standards.
+
+Approve qualified video data and accurately record inspection results, defects, and corrective actions.
+
+Complete a minimum of 6 hours of valid and approved video review output within an 8-hour working day, while maintaining the required quality standards.
+
+Identify recurring defects, unclear requirements, safety concerns, privacy issues, and other data-quality risks.
+
+Escalate unclear or critical issues to the appropriate team lead.
+
+Participate in weekly meetings with the Video Data Collection team to discuss quality findings and provide evidence-based feedback.
+
+Work collaboratively with internal teams to reduce recurring defects, rework, and data-quality issues.
+
+Maintain confidentiality of project information and video data.
+
+Follow all approved data-handling procedures, workplace rules, and on-site safety requirements.
+
+Requirements:
+
+Minimum Diploma (D3) or Bachelor's degree (S1) in Engineering, Computer Science, Data Operations, Quality Management, Information Systems, Media Technology, or a related field.
+
+Candidates with relevant practical experience may also be considered.
+
+Strong attention to detail and ability to maintain accuracy when reviewing repetitive video content for extended periods.
+
+Able to understand and consistently follow detailed guidelines, SOPs, and acceptance criteria.
+
+Good analytical and problem-solving skills, with the ability to identify defects, assess their severity, and document findings clearly.
+
+Comfortable using computers, video-review tools, spreadsheets, forms, and basic digital workflows.
+
+Experience in data collection, data annotation, video QA, quality control, operations, retail, logistics, or data analysis is an advantage.
+
+Good written and verbal communication skills in English.
+
+Reliable, punctual, honest, and comfortable working with feedback and cross-functional teams.
+
+High level of integrity and awareness of confidentiality, data privacy, and workplace safety.
+
+What We’re Looking For:
+
+We value candidates who are:
+
+Detail-oriented and consistent
+
+Patient and focused when performing repetitive review tasks
+
+Analytical and able to identify patterns and recurring issues
+
+Disciplined in following SOPs and quality standards
+
+Responsible with confidential data
+
+Open to feedback and willing to collaborate with operational teams
+
+What Success Looks Like:
+
+Success in this role means consistently making accurate, traceable, and well-documented quality decisions while meeting the daily review target.
+
+You will also contribute to reducing repeated defects and rework by providing clear, evidence-based feedback to the Video Data Collection team.
+
+Only shortlisted candidates will be contacted for the next stage of the recruitment process.",2026-12-01T17:08:47
+js-95356984,jobstreet,https://id.jobstreet.com/id/job/95356984,Backend Engineer,Jublia,"Indonesia, Indonesia",30+ hari yang lalu,Machine Learning Engineer,"We are looking for a Backend Engineer to join our Product Team. You will be handling the backend side of our web applications.
+
+If you have excellent programming knowledge and a passion for developing applications or improving existing ones, we would like to meet you. As a Backend Software Engineer, you’ll be responsible for managing the interchange of data between the server and the users. Your primary focus will be development of server-side logic, definition and maintenance of the central database, and ensuring high performance and responsiveness to requests from the frontend.
+
+Ultimately, you should be able to develop and maintain functional and stable web applications to meet our company’s needs.
+
+Responsibilities:
+
+Design and build data-driven products that power and scale with the operations of our end-users.
+Keep our services fast and reliable: monitor performance and uptime, find and fix bottlenecks, and reduce errors and downtime as usage grows.
+Work across the whole backend (APIs, business logic, databases, and infrastructure), and ship clean, maintainable code backed by well-written unit tests.
+You will be working closely with the team to launch and test new event technology. At the same time, you will have ownership of your projects as you lead them and make design decisions at the code and infrastructure level.
+
+Requirements:
+
+Strong backend experience in Python, including web frameworks (e.g., Flask) and databases.
+Hands-on experience building RAG (retrieval-augmented generation) applications, including embeddings, vector databases, and LLM APIs.
+Strong system design skills: you can design services and data models that scale reliably, and explain the trade-offs behind your choices.
+AI workflow proficiency: comfortable using AI tools in your day-to-day engineering work, from writing and reviewing code to debugging and documentation.
+Solid computer science fundamentals and a good grasp of modern software development practices.
+Strong spoken and written English: you can discuss ideas, write clearly, and present confidently, as English is our daily working language.
+
+Nice to have:
+
+Experience with agentic coding: working with AI coding agents that plan, write, and test code across a codebase.
+Machine learning fundamentals.
+Understanding of data pipelines and experience with big data tools.
+Experience with continuous integration (CI) tools and test automation.
+
+Why Jublia:
+
+This is going to be a learning experience like no other! Be prepared to be challenged in a fast-paced environment.
+Our global clientele will challenge your thinking about matchmaking in different geographical cultures, across more than 40 different industry sectors. 
+The products you build will be used by leading B2B events with over 100,000 unique users monthly. 
+We take pride in our coding and want you to do the same. Together, we are all about shipping clean and efficient code. 
+We are detail-oriented, especially with solving issues. We never do shoddy patching of codes. 
+We take your career growth and skills development to heart. We strive to help you lead a professional and personal life with us.
+
+Our Great Range of Perks:
+
+We are mostly remote with quarterly onsite program, where you can work from the comfort of your home, and enjoy flexible working time.
+Competitive range of health benefits to support your well beings.
+A generous budget to spend on setting up your home office or to support your continuous learning.
+Additional end of year paid holiday leave entitlement besides the common yearly paid leave. Spend the rest of the year with your beloved or enjoy the time by yourself.",2026-12-01T17:08:47

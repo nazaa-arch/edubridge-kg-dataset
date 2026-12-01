@@ -1,0 +1,63 @@
+semester,code,name,sks
+1,UIN62001,Al-Quran Hadis,2
+1,UIN62002,Ilmu Tauhid,2
+1,UIN62007,Bahasa Indonesia dan Penulisan Artikel,2
+1,UIN62009,Bahasa Arab,2
+1,UIN62010,Bahasa Inggris,2
+1,UIN62006,Kewarganegaraan,2
+1,SND62102,Aljabar Linear Elementer,2
+1,SND62101,Kalkulus,2
+1,SND63103,Sistem Operasi dan Arsitektur Komputer,3
+1,SND63104,Pemprograman Dasar,3
+2,UIN62003,Fiqh,2
+2,UIN62005,Pancasila,2
+2,SND62205,Matematika Diskrit,2
+2,SND62206,Statistika Deskriptif dan Probabilitas,2
+2,SND63207,Pemprograman Lanjut,3
+2,SND62208,Struktur Data dan Algoritma,2
+2,SND63209,Basis Data SQL,3
+2,SND62210,Optimasi dan Regresi,2
+2,SND62211,Statistika Inferensial,2
+3,UIN62004,Akhlak Tasawuf,2
+3,SND63312,Desain Web,3
+3,SND62313,Visualisasi Data,2
+3,SND62314,Time Series,2
+3,SND63315,Supervised Machine Learning,3
+3,SND62316,Pemprograman Paralel,2
+3,SND62317,Teknik Simulasi,2
+3,SND62318,Jaringan Komputer,2
+3,SND62319,Artificial Intelligence,2
+4,UIN62008,Wasathiyah Islam,2
+4,SND63420,Unsupervised Machine Learning,3
+4,SND63421,Pengembangan Aplikasi Web,3
+4,SND63422,Data Mining,3
+4,SND62423,Basis Data NoSQL,2
+4,SND62424,Analisa Big Data,2
+4,SND62425,Dashboard dan Laporan,2
+4,SND62426,Analisis Data Multivariat,2
+5,SND62527,Metodologi penelitian,2
+5,SND63528,Feature Engineering untuk Machine Learning,3
+5,SND63529,Deep Learning dan Neural Networks,3
+5,SND63530,Optimasi dan Deployment Model,3
+5,SND63531,Pengolahan Bahasa Alami,3
+5,SND62532,Komunikasi dan Presentasi,2
+5,SND63533,Analisis Data Teks,3
+6,TIK62002,Etika Profesi,2
+6,SND62634,Analisis Jaringan,2
+6,SND62635,Analisis Data Spasial,2
+6,SND62636,Analisis Data Streaming,2
+6,SND62637,Manajemen Proyek,2
+6,SND62638,Keamanan Data,2
+6,TIK620A1,Kewirausahaan,2
+6,TIK620B1,Desain Grafis dan Media Animasi,2
+6,TIK620C1,Literasi Digital Kritis,3
+7,UIN64011,Praktikum Pengabdian Masyarakat,4
+7,SND62739,Proyek Ilmu Data,2
+7,SND62740,Sistem Rekomendasi,2
+7,SND62741,Ekonomi Data Science,2
+7,SND62742,Cloud Computing,2
+7,SND62743,Visualisasi Data Lanjutan,2
+7,TIK620B2,Sinematografi,2
+7,TIK620C2,Literasi Big Data,2
+6,NAGEMENT,10 SND636A1 Data Warehousing,
+7,TIK620A2,Digital Marketing,

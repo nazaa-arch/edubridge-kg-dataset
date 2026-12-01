@@ -1,0 +1,58 @@
+semester,code,name,sks,category
+1.0,UBK1CCB2,Bahasa Indonesia,2,Wajib
+1.0,UBK1BCB2,Pancasila,2,Wajib
+1.0,CDK1ADB3,Pendidikan Karakter,3,Wajib
+1.0,CDK1BDB2,Statistika,2,Wajib
+1.0,CDK1CAB3,Pengenalan Pemrograman,3,Wajib
+1.0,CDK1DAB3,Logika Matematika,3,Wajib
+1.0,CDK1EAB3,Kalkulus,3,Wajib
+1.0,CDK1FAB2,Aljabar Linear untuk Sains Data,2,Wajib
+2.0,UAK1WCB2,Agama,2,Wajib
+2.0,CDK1GAB4,Algoritma Pemrograman,4,Wajib
+2.0,CDK1HAB3,Organisasi dan Arsitektur Komputer,3,Wajib
+2.0,CDK1IAB3,Matematika Diskrit,3,Wajib
+2.0,CDK1JAB3,Teori Peluang dan Implementasi,3,Wajib
+2.0,CDK1KAB3,Perancangan dan Implementasi Basis Data,3,Wajib
+3.0,UCK2ADB2,Bahasa Inggris,2,Wajib
+3.0,CDK2AAB4,Struktur Data,4,Wajib
+3.0,CDK2BAB2,Analisis Kompleksitas Algoritm,2,Wajib
+3.0,CDK2CAB3,Sistem Manajemen Basis Data,3,Wajib
+3.0,CDK2DAB3,"Pemodelan, Simulasi, dan Optimasi",3,Wajib
+3.0,CDK2EAB3,Infrastruktur dan Platform untuk Sains Data,3,Wajib
+3.0,CDK2FAB3,Kecerdasan Buatan,3,Wajib
+4.0,CDK2GDB2,Wawasan Global TIK,2,Wajib
+4.0,CDK2HAB3,Interaksi Manusia dan Komputer,3,Wajib
+4.0,CDK2IAB3,Sistem Operasi,3,Wajib
+4.0,CDK2JAB3,Analisa Data,3,Wajib
+4.0,CDK2KAB3,Perancangan Aplikasi Sains Data,3,Wajib
+4.0,CDK2LAB3,Metode Visualisasi Data,3,Wajib
+4.0,CDK2MAB3,Pembelajaran Mesin,3,Wajib
+5.0,CDK3AAB3,Manajemen Proyek,3,Wajib
+5.0,CDK3BAB4,Pemrograman Berorientasi Objek,4,Wajib
+5.0,CDK3CAB3,Keamanan Data,3,Wajib
+5.0,CDK3DAB3,Infrastruktur dan Teknologi Big Data,3,Wajib
+5.0,CDK3EAB3,Analisis Deret Waktu,3,Wajib
+5.0,CDK3FAB3,Rekayasa Sistem Informasi,3,Wajib
+5.0,CDK3GAB1,Sains Data untuk Masyarakat,1,Wajib
+6.0,UBK3ACB2,Kewarganegaraan,2,Wajib
+6.0,UCK3ADB2,Kewirausahaan,2,Wajib
+6.0,CDK3HAB3,Sains Data pada Industri,3,Wajib
+6.0,CDK3IAB3,Penambangan Teks,3,Wajib
+6.0,CDK3JAB3,Teknologi Cloud Computing untuk Big Data and Data Analytics,3,Wajib
+6.0,CDK3KAC3,Proyek Sains Data (Capstone),3,Wajib
+6.0,CDK3LAB3,Rekayasa dan Organisasi Sistem Big Data,3,Wajib
+7.0,CDK4AAA2,Penulisan Proposal,2,Wajib
+7.0,CDK4BAB3,Kerja Praktik,3,Wajib
+7.0,CDK4CAB3,Bahasa Inggris Komunikasi Tertulis,3,Wajib
+7.0,CDK4DAB3,Tata Tulis Ilmiah dan Metode Penelitian,3,Wajib
+7.0,CDK4EBB3,MK Pilihan 1,3,Wajib
+7.0,CDK4FBB3,MK Pilihan 2,3,Wajib
+8.0,CDK4GAA4,Tugas Akhir,4,Wajib
+8.0,CDK4HBB3,MK Pilihan 3,3,Wajib
+8.0,CDK4IBB3,MK Pilihan 4,3,Wajib
+,CDK4JBY3,Pembelajaran Mesin Otomatis,3,Pilihan
+,CDK4KBY3,Analitik Big Data untuk IoT,3,Pilihan
+,CDK4LBY3,Data Warehouse,3,Pilihan
+,CDK4MBY3,Tata Kelola Data,3,Pilihan
+,CDK4NBY3,Intelijen Bisnis,3,Pilihan
+,CDK4OBY3,Analisis Media Sosial,3,Pilihan

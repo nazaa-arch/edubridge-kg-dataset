@@ -1,0 +1,2349 @@
+id,site,job_url,job_url_direct,title,company,location,date_posted,job_type,salary_source,interval,min_amount,max_amount,currency,is_remote,job_level,job_function,listing_type,emails,description,company_industry,company_url,company_logo,company_url_direct,company_addresses,company_num_employees,company_revenue,company_description,skills,experience_range,company_rating,company_reviews_count,vacancy_count,work_from_home_type,search_keyword,scraped_at
+in-e07fff0eff27bb5c,indeed,https://id.indeed.com/viewjob?jk=e07fff0eff27bb5c,,Senior AI Engineer (CST),Mitra MSBU konsultan,"Yogyakarta, JW, Indonesia",2026-12-01,contract,direct_data,monthly,11000000.0,13700000.0,IDR,False,,,,,"Key Requirements:  
+1. Bachelor's degree (S1) from a reputable university, preferably in Computer Science, Information Technology, Information Systems, Software Engineering, Data Science, Artificial Intelligence, or a related field.  
+2. Minimum 5 years of experience in Software Engineering, AI/ML Engineering, Data Engineering, or related fields.  
+3. Hands-on experience in developing and deploying AI/ML solutions, including Generative AI, LLMs, AI Agents, or Machine Learning applications.  
+4. Strong proficiency in Python and modern AI/ML frameworks (e.g., PyTorch, TensorFlow, LangChain, or similar).  
+5. Experience in backend development, API integration, and microservices architecture.  
+6. Familiarity with Prompt Engineering, RAG, Vector Databases, and LLM-based application development.  
+7. Good understanding of relational and NoSQL databases (e.g., PostgreSQL, MongoDB).  
+8. Experience with cloud platforms (Azure, AWS, or GCP) and DevOps/MLOps practices, including CI/CD, Docker, and Kubernetes.  
+9. Strong analytical, problem-solving, and communication skills.  
+10. Passion for learning and applying emerging AI technologies to solve business problems.  
+11. Experience mentoring junior engineers or leading technical initiatives is a plus.
+
+Jenis Pekerjaan: Kontrak
+
+Lokasi Kerja: Tatap muka",,,,,,,,,,,,,,,Machine Learning Engineer,2026-12-01T16:51:04
+in-bfed332d9f3888b3,indeed,https://id.indeed.com/viewjob?jk=bfed332d9f3888b3,,Data Analyst,Mitra MSBU konsultan,"Jakarta, JW, Indonesia",2026-12-01,contract,direct_data,monthly,8000000.0,9600000.0,IDR,False,,,,,"Required Technical Skills
+
+* Programming: Strong Python, Advanced SQL, Shell Scripting (preferred)
+* AWS: Amazon S3, AWS Glue, Glue Data Catalog, Amazon Redshift, Amazon Athena, Lambda (preferred), IAM, CloudWatch, EventBridge, Step Functions
+* Database: Amazon Redshift, PostgreSQL, SQL Server, MySQL, DB2, Singlestore
+* BI Tools: Tableau Cloud & Tableau Prep • Data Engineering: ETL/ELT, Data Lake, Data Warehouse, Data Modeling, Data Quality, Metadata Management
+* AI/ML: Scikit-learn, TensorFlow/PyTorch, OpenAI/LLMs, LangChain, Vector Database, RAG, Basic MLOps
+
+Key Responsibilities  
+1. Data Engineering & Pipeline Development : Design, develop, and maintain scalable ETL/ELT pipelines. • Build automated data ingestion processes from multiple source systems: Develop and optimize AWS Glue data pipelines. • Ensure data quality, consistency, and integrity. • Monitor, troubleshoot, and optimize pipeline performance.  
+2. AWS Data Platform : Manage Amazon S3, AWS Glue, Glue Data Catalog, Amazon Redshift, Amazon Athena. • Optimize data lake, data warehouse, metadata, partitioning, security, and cost.  
+3. Data Warehouse: Design dimensional models (Redshift/Singlestore Schema). • Optimize Redshift tables, SQL queries, and analytical datasets.  
+4. Business Intelligence: Develop interactive Tableau dashboards and reports. • Perform dashboard optimization, KPI visualization, data storytelling, and publishing.  
+5. Data Analysis: Analyze business data, generate insights, and support strategic decisions.  
+6. Python Development: Develop automation for ETL, API integration, data cleansing, transformation, reporting, and batch processing.  
+7. AI & Machine Learning (Advantage): Support predictive analytics, forecasting, customer segmentation, NLP, LLM integration, prompt engineering, and AI-assisted analytics.  
+8. Data Governance: Maintain data quality, data dictionary, lineage, and governance compliance.  
+9. Collaboration: Work with business users, conduct requirement analysis, support testing/UAT, documentation, and production support.
+
+Soft Skills :
+
+* Analytical thinking
+* Problem-solving
+* Communication
+* Business acumen
+* Attention to detail
+* Collaboration
+* Continuous learning mindset
+
+Jenis Pekerjaan: Kontrak
+
+Lokasi Kerja: Tatap muka",,,,,,,,,,,,,,,Machine Learning Engineer,2026-12-01T16:51:04
+in-d3af9e149771b931,indeed,https://id.indeed.com/viewjob?jk=d3af9e149771b931,https://careers.bat.com/en/job/malang/impact-internship-operations-smd-january-intake-2027/1045/47280481344,Impact Internship - Operations (SMD) January Intake 2027,BAT,"Malang, JW, Indonesia",2026-11-27,internship,,,,,,False,,,,,"Contract Type Fixed Term
+
+Career Level Internship
+
+Functions Operations
+
+Salary Range Competitive salary
+
+  
+
+**Why Operations?**
+-------------------
+
+We intelligently connect our teams globally enabling thinking beyond conventional boundaries. We share knowledge at an unfathomable pace, facilitate cross-functional collaboration and transform processes to create the world’s best operational network. Our work enables our experts to feel in control of their ability to explore New Categories, acquire fresh expertise and accelerate the rate at which they can deliver results.
+
+**Why BAT?**
+------------
+
+At BAT, we’re committed to more than just jobs, we’re dedicated to purposeful careers - It's one of the many reasons we have been named as a Global Top Employer for the eighth consecutive year.
+  
+  
+We believe that Leadership shouldn’t be confined to titles. It’s a mindset and through our leading Learning and Development programmes, you’ll continuously develop your skills and experience. With our unwavering support, you’ll work in cross functional teams connecting with industry leaders and expanding your professional network.
+  
+  
+Join us at BAT, where purpose meets possibility, and your career story unfolds.
+
+**A Better Tomorrow**
+---------------------
+
+Building a Smokeless World is no small feat—it’s fueled by the collective efforts of talented individuals, each bringing their unique perspective. This is the most innovative chapter in BAT’s history, and you can help shape it.
+
+Strategy and Purpose Brand and Innovation
+
+**Impact Internship - Operations (SMD) January Intake 2027**
+------------------------------------------------------------
+
+**BAT is evolving at pace into a global multi-category business. Our purpose is to create A Better Tomorrow™ by Building a Smokeless World.**  
+**To achieve our ambition, we are looking for colleagues who are ready to join us on this journey! Tomorrow can’t wait, let’s shape it together!**
+
+**British American Tobacco Indonesia has an exciting opportunity for an Impact Internship – Operations (SMD) in Malang, Indonesia.**
+
+**SENIORITY LEVEL** Intern
+  
+  
+**DEPARTMENT** Operations (SMD)
+  
+  
+**LOCATION** Malang, Indonesia
+  
+  
+**PROBABILITY TO CONVERT TO PERMANENT** Yes
+
+You will support digitalization and automation initiatives within the production environment. You will contribute to projects involving manufacturing data collection, system integration, dashboard development, and process improvement while collaborating with internal stakeholders, OEMs, and external vendors to drive operational excellence and digital transformation.
+
+**Reports to** Functional Manager
+  
+  
+**Reporting Level** Individual Contributor
+  
+  
+**Geographic Scope** Local
+  
+  
+**What You Will Be Accountable For**
+
+* Support digitalization initiatives within the Secondary Manufacturing Department (SMD).
+* Connect production data from HMI machines for automated reporting.
+* Develop and improve interfaces between HMI machines and PCs.
+* Create and maintain Power BI dashboards to visualize production data.
+* Support automated data and assist in maintaining and enhancing change management applications.
+Support continuous improvement and operational excellence initiatives through data-driven insights.  
+
+**CAN THIS BE YOUR FUTURE ROLE?**
+
+* Are you seeking for a fast start to a dynamic career?
+* Are you ready to build global experience?
+Ability to work well in a team and independently handle work results.  
+
+**Essential Experience, Skills And Knowledge**
+
+* A degree holder or final-year student in Engineering, Electrical Engineering, Mechatronics, Automation, Physics, Information Technology, Computer Science, or related disciplines
+* Basic understanding of PLC systems and industrial automation concepts
+* Proficient in Microsoft Excel and Data Analysis
+* Developing and maintaining relationships with internal and external stakeholders
+* Fluent in Bahasa Indonesia, with basic English
+
+**BENEFICIAL**
+
+* Exposure to automation, digitalization, or manufacturing-related projects
+* Proficient in Power BI, Power Apps, SQL, or Networking fundamentals
+
+**What we offer you?**
+
+* We offer a market leading annual performance bonus (subject to eligibility)
+* Our range of benefits varies by country and includes diverse health plans, initiatives for work-life balance, transportation support, and a flexible holiday plan with additional incentives
+* Your journey with us isn't limited by boundaries; it's propelled by your aspirations. Join us at BAT and become a part of an environment that thrives on internal advancement, where your career progression isn't just a statement – it's a reality we're eager to build together. Seize the opportunity and own your development; your next chapter starts here.
+* You'll have access to online learning platforms and personalized growth programs to nurture your leadership skills
+* We prioritise continuous improvement within a transformative environment, preparing for ongoing changes
+
+**WHY JOIN BAT?**
+  
+We’re one of the few companies named as a Global Top Employer by the Top Employers Institute – certified in offering excellent employee conditions.
+  
+  
+Collaboration, inclusion and partnership underpin everything we do here at BAT. We are looking forward to enabling every individual to thrive, regardless of gender, sexual orientation, marital or civil partnership status, gender reassignment, race, religion or belief, colour, nationality, ethnic or national origin, disability, age, skills, experience, education, socio-economic and professional background, veteran status, perspectives and thinking styles. We know that embracing talent from all backgrounds is what makes us stronger and best prepared to meet our business goals.
+  
+  
+We see the career breaks as opportunities not obstacles. Through The Global Returners program, we support professionals looking to restart their careers after an extended absence from the workforce (e.g. time out caring for family, parental leave, national service, sabbatical and/or starting an own venture).
+  
+  
+Come bring your difference and see what is possible for you at BAT. Learn more about our culture and our award winning employee experience here.
+  
+  
+If you require any reasonable adjustments or accommodations to help you perform at your best during the recruitment process, you are encouraged to notify us. We are fully committed to support you by making appropriate arrangements for you to demonstrate your full potential.
+
+**Values**
+----------
+
+At BAT, our values show us the way to bring our purpose to life. Serving as our compass, they navigate every aspect of our path towards A Better Tomorrow™ defining how we innovate, grow, and achieve success while setting high standards for individual achievement and collective progress. Rooted in integrity and collaboration, they empower us as pioneers of change in a world that never stands still ensuring we shape BAT's legacy with confidence and purpose.
+
+* Truly inclusive
+* Do the right thing
+* Love for our consumer
+* Passion to win
+* Empowered through trust
+* Stronger together
+
+**Take Control of Your Future with BAT**
+----------------------------------------
+
+At BAT, we’re committed to more than just jobs, we’re dedicated to purposeful careers.
+  
+  
+**We believe that everyone has a place in our organization.** Whether you are seeking mentorship, diversifying your experience through international assignments or embracing innovative work methods, we’re here to propel your career aspirations and unleash your full potential.
+  
+  
+**We believe in you.**
+  
+Join us at BAT, where purpose meets possibility, and your career story unfolds.
+
+  
+
+**Benefits**
+------------
+
+At our core, we understand your best work happens when you feel fully supported. Our meticulously
+  
+designed reward and benefits package are shaped to acknowledge your contributions and to magnify
+  
+your impact. As you grow, so do we.
+
+This section contain controls for the upcoming carousel.
+
+Social Wellbeing
+
+Emotional Wellbeing
+
+Physical Wellbeing
+
+Financial Wellbeing
+
+### **Social Wellbeing**
+
+Wellbeing is better when it’s shared. Benefits that foster a sense of community and connection among employees. The more time we make to give back and share what it means to live well with the communities around us, the closer we’ll be to them. We encourage positive social interactions inside and outside BAT, enhance collaboration, and create a supportive work environment where employees feel valued and connected.
+
+### **Emotional Wellbeing**
+
+Balancing work and life to help you recharge and stay resilient. Benefits and initiatives that are designed to bolster our employees' mental health. At BAT we're fostering a culture of to help our employees to better manage life’s pressures and build resilience, no matter what life throws your way.
+
+### **Physical Wellbeing**
+
+Good health is the cornerstone that allows everything else in our lives to align. Benefits that support our employees' physical health, expand coverage where needed it and promote healthy lifestyles, reducing stress and boosting overall energy and productivity.
+
+### **Financial Wellbeing**
+
+Peace of mind is priceless, but it shouldn’t cost the earth. Benefits and initiatives designed to assist you in achieving financial stability and security, empowering you to make well informed financial decisions, alleviate financial stress, and enhance your short and long-term prospects.",,https://id.indeed.com/cmp/Bat-a1595c2c,https://d2q79iu7y748jz.cloudfront.net/s/_squarelogo/256x256/0282be5afafae06a71948b6704351e24,https://careers.bat.com/,"London, England","10,000+",more than $10B (USD),"We Are BAT, a Top Employer! 48,000 talented people working together to build A Better Tomorrow™. With passion. With pride. Join our team today! Because Tomorrow Can't Wait!",,,4.3,2827.0,,,Machine Learning Engineer,2026-12-01T16:51:04
+in-23405c376c53cdb9,indeed,https://id.indeed.com/viewjob?jk=23405c376c53cdb9,https://bico.wd103.myworkdayjobs.com/en-US/External/job/Bandung/iOS-Engineer---AI-first---Microscopy_JR100276-1,iOS Engineer – AI-first & Microscopy,cytena GmbH,"Bandung, JW, Indonesia",2026-11-27,fulltime,,,,,,False,,,,,"**Who we are**  
+**BICO** is a global life science company developing technologies that enable and automate the laboratories of the future. Across our group of life science businesses, we combine advanced instrumentation, automation, software and intelligence to help researchers accelerate scientific discovery.
+
+  
+
+Our R&D team in Bandung, Indonesia, is part of BICO's international product development organization and works closely with our teams and businesses around the world. The team contributes to the development of our advanced liquid-handling technologies and microscopy and imaging portfolio, combining precision mechanics, optics, electronics, software and automation in sophisticated life science instruments.
+
+  
+
+Our vision is: To enable and automate the life science lab of the future.
+
+  
+
+We are looking for an **iOS Engineer** to join our team in **Bandung** and take end-to-end ownership of the ECHO iPad app, which controls our Revolve and Rebel microscopes and handles their imaging.
+
+  
+
+**How we work**  
+We develop AI-first. Our engineers no longer write code line by line. They write specs, orchestrate agents and review at the level of structure and system. Our repositories have guardrails and skills, and we work in short iterations.
+
+  
+
+The iOS app works this way too. Every feature starts as a spec, coding agents implement it, and skills support code review and architecture checks. Guardrails protect what must not change by accident, such as the microscope protocol, the data model, dependencies and the release automation. A simulator lets you run the app without a microscope. You own the app with a high degree of autonomy and work directly with our product manager.
+
+  
+
+**Responsibilities:**
+
+* AI-first development as the core of your work: translate requirements and intent from the product manager into precise specs, orchestrate coding agents, and review the results at the level of structure and system
+* End-to-end ownership of the ECHO iPad app: new development and maintenance of the microscope control and imaging app for our Revolve and Rebel microscopes, from requirements through architecture to release on the App Store
+* Releases: run the release process yourself, from pre-releases and TestFlight to App Store submission and review
+* On-device image analysis: integrate the machine learning models delivered by our AI team in Freiburg into the app (Core ML) and develop the algorithmic post-processing on the device, such as cell detection and confluency metrics
+* Keeping pace with Apple's platform: follow WWDC and the iOS/iPadOS and Xcode betas, assess the impact of API deprecations and design changes early, and ship the adaptations before each public iOS release
+* Shaping the guardrails of AI-first development for the app: repository guardrails, skills, specs and decision log, test automation and CI gates
+* Testing against simulator and real devices: extend the automated unit and UI tests that run against the microscope simulator and against real microscopes
+* System view on app and microscope: understand interfaces, communication protocols, device states and failure patterns between the app and networked microscopes, and translate them into robust app behavior
+* Fast prototypes for new imaging and analysis workflows, together with the product manager
+Sharing AI-first practices with our other development teams  
+
+  
+
+**Qualifications:**
+
+* Proven practice in agentic software development (e.g. Claude Code, Cursor, Codex, Copilot agent mode). By that we mean your own workflows, spec-driven work and guardrails, not just autocomplete
+* Several years (typically 5+) of professional iOS development with Swift, with enough depth to judge AI-generated code soundly: Swift Concurrency in strict mode, UIKit in a large codebase, SwiftUI including UIKit interop. You can read Objective-C
+* Experience maintaining a production app across several major iOS releases and owning its App Store releases (TestFlight, App Store Connect, App Review)
+* System thinking: experience with apps that work with hardware or networked devices (communication, timing, device states, failure diagnosis)
+* Working knowledge of camera and image pipelines on iOS (AVFoundation, Core Image, Metal)
+* Experience with test automation (XCTest, UI tests) and CI/CD (e.g. Fastlane, GitHub Actions)
+* A degree in Computer Science, Software Engineering or a related field, or a comparable qualification
+* Excellent written and spoken English
+Nice to have: integrating Core ML models into an app and implementing image-processing algorithms around them on the device; scientific, medical or industrial apps; device simulators or hardware-in-the-loop testing; microscopy or cell image analysis; C++ and OpenCV; Metal shaders; in-app licensing (StoreKit)  
+
+  
+
+**What we offer**  
+Joining BICO means being part of an international life science technology organization developing advanced instruments and solutions for laboratories around the world.
+
+* **Impact:** Develop technologies that help researchers accelerate scientific discovery.
+* **International collaboration:** Work with R&D, product, AI and operations teams across our global organization.
+* **Ownership:** Take real responsibility for a product, from specification through architecture to App Store release.
+* **Innovation:** Work with advanced engineering technologies and an AI-first development setup built around specs, agents and guardrails.
+* **Growth:** Develop your expertise through challenging projects, experienced colleagues and an open, collaborative environment.
+
+  
+
+**Your application**  
+In your application, we are particularly interested in this: describe in a few sentences an agentic workflow you use productively, ideally on an iOS or Swift codebase, and what you have learned from it.
+
+Do you want to become part of our success story? Then apply online via our job portal. Please note that for Data Privacy compliance we are not able to accept any e-mail applications!
+
+  
+
+*BICO leverages a global portfolio of pioneering brands fusing automation, intelligence, and data to unlock scientific discovery at scale in pharma and biotech.* *With 53,600+ instruments installed in over 65 countries, BICO products, software, and solutions are found in more than 3,500 laboratories, including the world’s top 20 pharmaceutical companies, and have been cited in over 13,000 publications. BICO strives towards the vision to enable life-science labs to accelerate the discoveries that change lives. BICO is listed on Mid-Cap, Nasdaq Stockholm under BICO.* *www.bico.com*
+
+  
+
+#DISPENDIX",,https://id.indeed.com/cmp/Cytena-Gmbh,,,,,,,,,,,,,Machine Learning Engineer,2026-12-01T16:51:04
+in-481d57ffef87b5f0,indeed,https://id.indeed.com/viewjob?jk=481d57ffef87b5f0,https://careers.thiess.com/jobs/superintendent-asset-engineering-indonesia-jakarta-head-office-jakarta-raya-indonesia,Superintendent Asset Engineering,Thiess,"Jakarta, JW, Indonesia",2026-11-27,fulltime,,,,,,False,,,,hiring@thiess.com,"### **Superintendent Asset Engineering**
+
+* 933416
+
+* Indonesia - Jakarta Head Office, Jakarta Raya
+
+* Permanent (Indonesia only)
+
+* Closing on: 31 Dec 2026
+
+**Make your mark with Thiess**
+
+Every day, all around the world, Thiess supports and celebrates our people. We recognise talent, reward transparency, champion diversity and embrace change.
+
+Join us and hone your skills and develop new ones. Take on big challenges and grow through mentorship, collaboration, and empowerment.
+
+  
+
+**The Opportunity**
+
+This role is responsible for establishing and maintaining equipment standards and purchase specifications, ensuring fleet compliance and fit-for-purpose performance, driving reliability, safety, and cost improvements, and optimizing asset utilization through effective fleet portfolio and idle equipment management.
+
+  
+
+**As the Superintendent Asset Engineering you will:**
+
+* Develop and maintain equipment **Consist Sheets** and machine specifications to ensure standardization and compliance across all TCI fleet purchases.
+* Ensure all machine and consist documentation contains sufficient detail to prevent installation non-conformances and specification deviations.
+* Gather site feedback and conduct market research to continuously improve equipment specifications, reliability, safety, and operational performance.
+* Review and align machine specifications with applicable corporate policies, engineering standards, and regulatory requirements, managing risks where deviations exist.
+* Provide technical support to Plant Sourcing Engineers and suppliers to ensure equipment specifications and consist requirements are clearly understood and implemented.
+* Evaluate new technologies, equipment options, modifications, auctions, and industry developments to identify opportunities for cost reduction, reliability improvement, and safety enhancement.
+* Perform quality assurance inspections of new equipment, verify compliance with purchase specifications, and issue detailed inspection reports identifying defects and corrective actions.
+* Manage plant procurement and commissioning activities, including supplier engagement, consist installation, licensing, permitting, transport coordination, and delivery schedule management.
+* Oversee fleet portfolio planning through capital expenditure forecasting, equipment replacement and disposal strategies, budget monitoring, and master fleet list maintenance.
+* Support graduate engineering development programs while demonstrating strong leadership, teamwork, stakeholder management, and strategic contribution to Plant Department objectives.
+  
+
+**About you**
+
+* Bachelor’s degree in Mechanical Engineering with 5–10 years of relevant experience in heavy equipment, fleet management, or plant engineering, including exposure to site operations and Balikpapan Support Facility (BSF) environments.
+* Advanced skills in **Microsoft Excel**, data analysis, and reporting.
+* Strong knowledge of heavy mining equipment (CAT, Komatsu, Hitachi, Liebherr, Epiroc, Sandvik fleets).
+* Experience in equipment procurement, commissioning, and asset lifecycle management.
+* Understanding of fleet management, reliability engineering, and maintenance strategies.
+* Ability to interpret engineering drawings, technical specifications, and OEM documentation.
+* Experience in capital expenditure (CAPEX) planning, budgeting, and asset forecasting
+* Strong stakeholder management skills with the ability to engage sites, suppliers, OEMs, and internal departments.
+* Ability to lead cross-functional projects and mentor graduate engineers.
+Good English communication skill  
+
+**What's on offer**
+
+At Thiess, our people are the heart of everything we do. We're committed to creating a workplace where everyone can thrive - safely, confidently and with opportunities to grow.
+
+* Competitive salary package.
+* Ongoing training & development opportunities.
+* A strong safety-first culture across all operations, built on care, respect and accountability.
+  
+
+**About Us**
+
+Thiess works with clients in Australia, Asia, and the Americas in the dynamic field of open-cut and underground mining. The pioneering spirit of our founders - the legendary Thiess brothers - is our legacy and has inspired our vision to harness the power of people and technology to drive sustainable change for more than 90 years.
+  
+  
+Learn more about Our Vision, Purpose & Values.
+
+At Thiess, we're creating a culture of curiosity, knowledge-sharing and continuous learning - supporting our people to contribute to Thiess' success and continued growth in sustainable mining.
+
+We recognise the value of an inclusive and diverse workplace through our vision: everyone matters always. We're focused on creating an inclusive environment to enable our people to bring their best self to work because they feel safe, included, and empowered.
+
+Learn more about working at Thiess.
+
+  
+
+**How to Apply**
+
+This role is an opportunity to take the next step in your career. With our culture of recognition, development, and a stimulating and satisfying work environment, there is no better time to join Thiess.
+
+Please click the ""apply"" button below to apply for this role.
+
+Thiess follows a Pre-Employment Process for all successful applicants, which includes two employment references, a National Police Check, and a medical assessment. These checks are essential to your application, and your recruiter will support you through the process.
+
+Should you require assistance applying for this opportunity, please contact us at hiring@thiess.com.
+
+**Beware of recruitment fraud**
+
+Thiess does not charge fees at any stage of recruitment. If you receive messages asking for money, travel costs, or personal documents via unofficial channels, it is a scam.
+  
+  
+Thiess recruitment representatives will only contact candidates using an official @thiess.com email address.
+
+* Check roles on the official Thiess careers page only
+* Do not make payments or share sensitive information
+* Report suspicious contact to hiring@thiess.com",Energy And Utilities,https://id.indeed.com/cmp/Thiess,https://d2q79iu7y748jz.cloudfront.net/s/_squarelogo/256x256/9b71faa742c415410a99c02e5bd29880,http://www.thiess.com.au/,"179 Grey Street
+South Bank QLD 4101","10,000+",$1B to $5B (USD),"Our 12,000 strong workforce has the skills, experience and resourcefulness to realise opportunities, respond to project challenges and add value to clients’ needs.",,,4.1,320.0,,,Machine Learning Engineer,2026-12-01T16:51:04
+in-7054ce7a5d1fb949,indeed,https://id.indeed.com/viewjob?jk=7054ce7a5d1fb949,https://careers.thiess.com/jobs/engineer-asset-estimating-indonesia-jakarta-head-office-jakarta-raya-indonesia,Engineer Asset Estimating,Thiess,"Jakarta, JW, Indonesia",2026-11-27,fulltime,,,,,,False,,,,hiring@thiess.com,"### **Engineer Asset Estimating**
+
+* 933417
+
+* Indonesia - Jakarta Head Office, Jakarta Raya
+
+* Permanent (Indonesia only)
+
+* Closing on: 31 Dec 2026
+
+**Make your mark with Thiess**
+
+Every day, all around the world, Thiess supports and celebrates our people. We recognise talent, reward transparency, champion diversity and embrace change.
+
+Join us and hone your skills and develop new ones. Take on big challenges and grow through mentorship, collaboration, and empowerment.
+
+  
+
+**The Opportunity**
+
+This role is responsible for providing analytical support for plant and equipment investment decisions through cost forecasting, master rate development, lifecycle cost analysis, and evaluation of hybrid and electric fleet technologies.
+
+  
+
+**As the Engineer Asset Estimating, you will:**
+
+* Develop and maintain equipment Consist Sheets and technical specifications to ensure standardization and compliance across all fleet acquisitions.
+* Ensure consist documentation is complete and accurate to prevent installation non-conformances and specification deviations.
+* Review site feedback, industry trends, and technical requirements to improve equipment reliability, safety, and operational performance.
+* Ensure machine specifications comply with corporate standards, Australian Standards, and applicable risk management requirements.
+* Provide technical support to Plant Sourcing Engineers and suppliers on equipment specifications and consist requirements.
+* Develop and maintain equipment master rates, plant recovery rates, and ownership and operating cost models to support effective cost recovery and financial performance.
+* Conduct lifecycle cost analysis, component cost reviews, supplier reconciliations, and budget forecasting to support informed asset management decisions.
+* Prepare and analyze plant engineering, benchmarking, and cost performance reports, identifying trends and opportunities for cost reduction.
+* Evaluate fleet investment opportunities through technical specification comparisons, lifecycle studies, business case development, and hybrid/electric equipment assessments.
+* Support strategic fleet planning and continuous improvement initiatives while demonstrating strong leadership, stakeholder engagement, teamwork, and professional conduct.
+  
+
+**About you**
+
+* Bachelor’s Degree in Mechanical Engineering with minimum 5 years of experience in mechanical engineering, preferably within mining, heavy equipment, or plant operations, including site-based exposure.
+* Strong understanding of Asset Lifecycle Management, including acquisition, maintenance, replacement, and disposal strategies.
+* Experience in developing and optimizing Preventive Maintenance (PM) Strategies and equipment reliability initiatives.
+* Advanced analytical and problem-solving skills with the ability to perform lifecycle cost and financial analysis.
+* High level of proficiency in Microsoft Excel, including complex formulas, PivotTables, Power Query, and data analysis.
+* Strong spreadsheet modeling and reporting capabilities for budgeting, forecasting, and cost management.
+* Knowledge of heavy mining equipment, plant assets, and equipment performance metrics.
+* Excellent stakeholder management and communication skills, with the ability to work effectively across operational and corporate teams.
+* Demonstrated commitment to continuous improvement, safety, and operational excellence.
+  
+
+**What's on offer**
+
+At Thiess, our people are the heart of everything we do. We're committed to creating a workplace where everyone can thrive - safely, confidently and with opportunities to grow.
+
+* Competitive salary package.
+* Ongoing training & development opportunities.
+* A strong safety-first culture across all operations, built on care, respect and accountability.
+  
+
+**About Us**
+
+Thiess works with clients in Australia, Asia, and the Americas in the dynamic field of open-cut and underground mining. The pioneering spirit of our founders - the legendary Thiess brothers - is our legacy and has inspired our vision to harness the power of people and technology to drive sustainable change for more than 90 years.
+  
+  
+Learn more about Our Vision, Purpose & Values.
+
+At Thiess, we're creating a culture of curiosity, knowledge-sharing and continuous learning - supporting our people to contribute to Thiess' success and continued growth in sustainable mining.
+
+We recognise the value of an inclusive and diverse workplace through our vision: everyone matters always. We're focused on creating an inclusive environment to enable our people to bring their best self to work because they feel safe, included, and empowered.
+
+Learn more about working at Thiess.
+
+  
+
+**How to Apply**
+
+This role is an opportunity to take the next step in your career. With our culture of recognition, development, and a stimulating and satisfying work environment, there is no better time to join Thiess.
+
+Please click the ""apply"" button below to apply for this role.
+
+Thiess follows a Pre-Employment Process for all successful applicants, which includes two employment references, a National Police Check, and a medical assessment. These checks are essential to your application, and your recruiter will support you through the process.
+
+Should you require assistance applying for this opportunity, please contact us at hiring@thiess.com.
+
+**Beware of recruitment fraud**
+
+Thiess does not charge fees at any stage of recruitment. If you receive messages asking for money, travel costs, or personal documents via unofficial channels, it is a scam.
+  
+  
+Thiess recruitment representatives will only contact candidates using an official @thiess.com email address.
+
+* Check roles on the official Thiess careers page only
+* Do not make payments or share sensitive information
+* Report suspicious contact to hiring@thiess.com",Energy And Utilities,https://id.indeed.com/cmp/Thiess,https://d2q79iu7y748jz.cloudfront.net/s/_squarelogo/256x256/9b71faa742c415410a99c02e5bd29880,http://www.thiess.com.au/,"179 Grey Street
+South Bank QLD 4101","10,000+",$1B to $5B (USD),"Our 12,000 strong workforce has the skills, experience and resourcefulness to realise opportunities, respond to project challenges and add value to clients’ needs.",,,4.1,320.0,,,Machine Learning Engineer,2026-12-01T16:51:04
+in-96b0900aeff29d8e,indeed,https://id.indeed.com/viewjob?jk=96b0900aeff29d8e,https://abb.wd3.myworkdayjobs.com/External_Career_Page/job/Jakarta-Jakarta-Indonesia/Senior-Technical-Sales-Specialist_JR00051006,Senior Technical Sales Support Specialist,ABB,"Jakarta, JW, Indonesia",2026-11-27,,,,,,,False,,,,,"At **ABB**, we help industries run leaner and cleaner—and every person here makes that happen. You’ll be empowered to lead, supported to grow, and proud of the impact we create together. Join us and help run what runs the world.
+
+**This position reports to:**
+
+Technical Sales Support Manager
+
+\_\_
+
+**Your role and responsibilities**  
+  
+In this role, you will have the opportunity to support the assigned Sales in Automation Energy Industries division and customers during the proposal process. Each day, you will serve as a key technical resource in the assigned area. You will also showcase your expertise by preparing technical descriptions of the products and technology, determining costs, and preparing final documentation.  
+  
+The work model for the role is: #LI-Hybrid  
+  
+This role is contributing to the Hub Asia Bids & Proposals Team, Automation Energy Industries in Jakarta, Indonesia.
+  
+  
+You will be mainly accountable for:
+
+* Develop and define automation solutions (DCS, PLC, SCADA, SIS) based on customer specifications and URDs, including system architecture, I/O definition, network topology, redundancy concepts, and integration requirements such as PMS, ECMS, cybersecurity, and remote operations.
+* Lead the technical tendering process by preparing technical proposals, compliance matrices, scope of supply documentation, and managing technical clarifications, value engineering, and bid negotiations to deliver competitive and compliant solutions.
+* Support commercial and project execution activities through cost estimation, manhour planning, resource allocation, coordination with Sales, Engineering, Project Management, Supply Chain, and facilitating a smooth handover from tendering to project execution.
+* Engage with customers and industry stakeholders including EPCs, OEMs, system integrators, and consultants, while ensuring compliance with IEC, IEEE, NFPA, API, and project-specific standards and staying abreast of industry trends such as IEC 61850, BESS integration, cybersecurity, and decarbonization.
+
+*Our team dynamics*  
+Our teams support each other, collaborate, and never stop learning. Everyone brings something unique, and together we push ideas forward to solve real problems. Being part of our team means your work matters - because the progress we make here creates real impact out there.
+
+**Qualifications for the role**
+
+* Degree in Electrical / Instrumentation & Control/Mechanical / Chemical Engineering
+* 6–10 years in technical sales support, proposal engineering, bid management (automation / ICSS) or Engineering.
+* Experience in Power Plants, Water & Wastewater, Oil & Gas, Renewables or Petrochemical EPC projects
+* Hands-on knowledge of DCS, PLC, SCADA, and SIS platforms; ABB portfolio familiarity is a plus
+* Strong skills in tender documentation, cost build-ups, and compliance matrices
+* Effective communicator in cross-functional and multicultural environments
+* Fluent in English; Bahasa Indonesia proficiency strongly preferred
+
+**What's in it for you?**  
+We empower you to take initiative, challenge ideas, and lead with confidence. You’ll grow through meaningful work, continuous learning, and support that’s tailored to your goals. Every idea you share and every action you take contributes to something bigger.
+
+**Benefits**  
+We also offer our employees the following benefits:
+
+* Health Insurance for employees and eligible dependents.
+* Annual Leave and other leave entitlements in accordance with company policy.
+* Life and Accident Insurance.
+* Employee Assistance and Wellbeing Programs
+* Learning and Development Opportunities
+* Internal Career Opportunities
+
+**More about us**
+
+The Energy Industries Division serves a wide range of industrial sectors, including hydrocarbons, chemicals, pharmaceuticals, power generation and water. With its integrated solutions that automate, digitalize and electrify operations, the Division is committed to supporting traditional industries in their efforts to decarbonize. The Division also supports the development, integration and scaling up of new and renewable energy models. The Division’s goal is to help customers adapt and succeed in the rapidly changing global energy transition. Harnessing data, machine learning and artificial intelligence (AI), the Division brings over 50 years of domain expertise delivering solutions designed to improve energy, process and production efficiency, as well as reduce risk, operational cost and capital cost, while minimizing waste for customers, from project start-up and throughout the entire plant lifecycle.
+
+#ABBCareers #RunwithABB #Runwhatrunstheworld
+
+Building a cleaner, smarter future takes all kinds of minds: the curious, the courageous, and the creative. That's why we welcome people from all backgrounds and experiences.
+
+Ready to make an impact?
+
+Apply today or visit **https://www.abb.com** to learn more about the impact of our solutions across the globe.",,https://id.indeed.com/cmp/Abb,https://d2q79iu7y748jz.cloudfront.net/s/_squarelogo/256x256/6998783079e0a69c900c56473963cc0c,http://www.global.abb/group/en,Zürich,"10,000+",more than $10B (USD),,,,3.9,5311.0,,,Machine Learning Engineer,2026-12-01T16:51:04
+in-01e4feb71a697353,indeed,https://id.indeed.com/viewjob?jk=01e4feb71a697353,https://careers.bat.com/en/job/malang/module-lead/1045/47213967232,Module Lead,BAT,"Malang, JW, Indonesia",2026-11-25,fulltime,,,,,,False,,,,,"Contract Type Permanent
+
+Career Level Non-management
+
+Functions Operations
+
+Salary Range Competitive salary
+
+  
+
+**Why Operations?**
+-------------------
+
+We intelligently connect our teams globally enabling thinking beyond conventional boundaries. We share knowledge at an unfathomable pace, facilitate cross-functional collaboration and transform processes to create the world’s best operational network. Our work enables our experts to feel in control of their ability to explore New Categories, acquire fresh expertise and accelerate the rate at which they can deliver results.
+
+**Why BAT?**
+------------
+
+At BAT, we’re committed to more than just jobs, we’re dedicated to purposeful careers - It's one of the many reasons we have been named as a Global Top Employer for the eighth consecutive year.
+  
+  
+We believe that Leadership shouldn’t be confined to titles. It’s a mindset and through our leading Learning and Development programmes, you’ll continuously develop your skills and experience. With our unwavering support, you’ll work in cross functional teams connecting with industry leaders and expanding your professional network.
+  
+  
+Join us at BAT, where purpose meets possibility, and your career story unfolds.
+
+**A Better Tomorrow**
+---------------------
+
+Building a Smokeless World is no small feat—it’s fueled by the collective efforts of talented individuals, each bringing their unique perspective. This is the most innovative chapter in BAT’s history, and you can help shape it.
+
+Strategy and Purpose Brand and Innovation
+
+**Module Lead**
+---------------
+
+**BAT is evolving at pace into a global multi-category business. Our purpose is to create A Better Tomorrow™ by Building a Smokeless World.**  
+**To achieve our ambition, we are looking for colleagues who are ready to join us on this journey! Tomorrow can’t wait, let’s shape it together!**
+
+**British American Tobacco****Indonesia has an exciting opportunity for a Module Lead in Malang**
+
+**Your key responsibilities will include:**
+
+* Lead daily operations within the assigned production module, ensuring smooth execution of manufacturing activities and achievement of production targets.
+* Act as the technical expert for machine processes, providing solving support and driving rapid resolution of machine breakdowns, defects, and quality issues.
+* Implement and monitor Daily Management System (DMS) activities, including CL, CIL, DH, MPS, and Co processes, while ensuring timely issue escalation when required.
+* Drive continuous improvement initiatives through Kaizen, UPS, and problem-solving activities to improve productivity, quality, safety, and equipment reliability.
+* Coach, support, and develop Equipment Owners (EOs) and operators by sharing technical knowledge, standard processes, and maintenance expertise.
+* Collaborate closely with Production, Quality Assurance, Engineering, EHS, and Maintenance teams to ensure operational excellence and effective cross-functional problem solving.
+
+**What are we looking for?**
+
+* Bachelor's Degree or Diploma in Mechanical Engineering, Electrical Engineering, Machinery Technology, or a related technical discipline.
+* Minimum 2 years of operational experience as an Operator or Equipment Owner (EO) within a manufacturing environment, preferably FMCG or tobacco manufacturing. Open to fresh graduates as well with experience in digitalization (Power Bi, Power Automate, Power Apps)
+* Strong technical troubleshooting and hands-on maintenance skills, including machine operation, setup, adjustment, cleaning, and defect rectification.
+* Good understanding of Integrated Work Systems (IWS), preventive maintenance practices, and continuous improvement methodologies.
+* Proven ability to analyze equipment performance issues and implement corrective and preventive actions to improve machine efficiency.
+* Demonstrated leadership capability with the ability to lead a small team, coach operators, communicate effectively, and drive teamwork and performance improvements.
+
+**What we offer you?**
+
+* We offer a market leading annual performance bonus (subject to eligibility)
+* Our range of benefits varies by country and includes diverse health plans, initiatives for work-life balance, transportation support, and a flexible holiday plan with additional incentives
+* Your journey with us isn't limited by boundaries; it's propelled by your aspirations. Join us at BAT and become a part of an environment that thrives on internal advancement, where your career progression isn't just a statement – it's a reality we're eager to build together. Seize the opportunity and own your development; your next chapter starts here.
+* You'll have access to online learning platforms and personalized growth programs to nurture your leadership skills
+* We prioritise continuous improvement within a transformative environment, preparing for ongoing changes
+
+**WHY JOIN BAT?**
+  
+We’re one of the few companies named as a Global Top Employer by the Top Employers Institute – certified in offering excellent employee conditions.
+  
+  
+Collaboration, inclusion and partnership underpin everything we do here at BAT. We are looking forward to enabling every individual to thrive, regardless of gender, sexual orientation, marital or civil partnership status, gender reassignment, race, religion or belief, colour, nationality, ethnic or national origin, disability, age, skills, experience, education, socio-economic and professional background, veteran status, perspectives and thinking styles. We know that embracing talent from all backgrounds is what makes us stronger and best prepared to meet our business goals.
+  
+  
+We see the career breaks as opportunities not obstacles. Through The Global Returners program, we support professionals looking to restart their careers after an extended absence from the workforce (e.g. time out caring for family, parental leave, national service, sabbatical and/or starting an own venture).
+  
+  
+Come bring your difference and see what is possible for you at BAT. Learn more about our culture and our award winning employee experience here.
+  
+  
+If you require any reasonable adjustments or accommodations to help you perform at your best during the recruitment process, you are encouraged to notify us. We are fully committed to support you by making appropriate arrangements for you to demonstrate your full potential.
+
+**Values**
+----------
+
+At BAT, our values show us the way to bring our purpose to life. Serving as our compass, they navigate every aspect of our path towards A Better Tomorrow™ defining how we innovate, grow, and achieve success while setting high standards for individual achievement and collective progress. Rooted in integrity and collaboration, they empower us as pioneers of change in a world that never stands still ensuring we shape BAT's legacy with confidence and purpose.
+
+* Truly inclusive
+* Do the right thing
+* Love for our consumer
+* Passion to win
+* Empowered through trust
+* Stronger together
+
+**Take Control of Your Future with BAT**
+----------------------------------------
+
+At BAT, we’re committed to more than just jobs, we’re dedicated to purposeful careers.
+  
+  
+**We believe that everyone has a place in our organization.** Whether you are seeking mentorship, diversifying your experience through international assignments or embracing innovative work methods, we’re here to propel your career aspirations and unleash your full potential.
+  
+  
+**We believe in you.**
+  
+Join us at BAT, where purpose meets possibility, and your career story unfolds.
+
+  
+
+**Benefits**
+------------
+
+At our core, we understand your best work happens when you feel fully supported. Our meticulously
+  
+designed reward and benefits package are shaped to acknowledge your contributions and to magnify
+  
+your impact. As you grow, so do we.
+
+This section contain controls for the upcoming carousel.
+
+Social Wellbeing
+
+Emotional Wellbeing
+
+Physical Wellbeing
+
+Financial Wellbeing
+
+### **Social Wellbeing**
+
+Wellbeing is better when it’s shared. Benefits that foster a sense of community and connection among employees. The more time we make to give back and share what it means to live well with the communities around us, the closer we’ll be to them. We encourage positive social interactions inside and outside BAT, enhance collaboration, and create a supportive work environment where employees feel valued and connected.
+
+### **Emotional Wellbeing**
+
+Balancing work and life to help you recharge and stay resilient. Benefits and initiatives that are designed to bolster our employees' mental health. At BAT we're fostering a culture of to help our employees to better manage life’s pressures and build resilience, no matter what life throws your way.
+
+### **Physical Wellbeing**
+
+Good health is the cornerstone that allows everything else in our lives to align. Benefits that support our employees' physical health, expand coverage where needed it and promote healthy lifestyles, reducing stress and boosting overall energy and productivity.
+
+### **Financial Wellbeing**
+
+Peace of mind is priceless, but it shouldn’t cost the earth. Benefits and initiatives designed to assist you in achieving financial stability and security, empowering you to make well informed financial decisions, alleviate financial stress, and enhance your short and long-term prospects.",,https://id.indeed.com/cmp/Bat-a1595c2c,https://d2q79iu7y748jz.cloudfront.net/s/_squarelogo/256x256/0282be5afafae06a71948b6704351e24,https://careers.bat.com/,"London, England","10,000+",more than $10B (USD),"We Are BAT, a Top Employer! 48,000 talented people working together to build A Better Tomorrow™. With passion. With pride. Join our team today! Because Tomorrow Can't Wait!",,,4.3,2827.0,,,Machine Learning Engineer,2026-12-01T16:51:04
+in-feee93d9396a7c69,indeed,https://id.indeed.com/viewjob?jk=feee93d9396a7c69,https://abb.wd3.myworkdayjobs.com/External_Career_Page/job/Jakarta-Jakarta-Indonesia/HSE-Specialist_JR00052562,HSE Specialist,ABB,"Jakarta, JW, Indonesia",2026-11-25,,,,,,,False,,,,,"At **ABB**, we help industries run leaner and cleaner—and every person here makes that happen. You’ll be empowered to lead, supported to grow, and proud of the impact we create together. Join us and help run what runs the world.
+
+**This position reports to:**
+
+HSE Manager, Southeast Asia
+
+\_\_
+
+**Your role and responsibilities**  
+  
+In this role, you will have the opportunity to contribute to improving Health, Safety, and Environment (HSE) performance in your assigned area of responsibility to cultivate a high-performance culture with a strong focus on HSE. Each day, you will support the business by applying in-depth HSE knowledge and offering solutions and advice. You will also showcase your expertise by ensuring effective risk management through HSE excellence along the ABB value chain.  
+  
+The work model for the role is: #LI-Onsite  
+  
+This role is contributing to the Automation Energy Industries in Indonesia.
+
+You will be mainly accountable for:
+
+* Reporting HSE incidents to the management and relevant stakeholders and taking appropriate actions.
+* Facilitating, assisting, and providing guidance on incident investigations to learn better ways for mitigating risks.
+* Providing feedback to the management and employees on lessons learned and best practices from within their own unit and across ABB.
+* Supporting and driving behavioral change through the local implementation of group-wide and business-specific performance improvement programs and practices.
+
+*Our team dynamics*  
+Our teams support each other, collaborate, and never stop learning. Everyone brings something unique, and together we push ideas forward to solve real problems. Being part of our team means your work matters - because the progress we make here creates real impact out there.
+
+**Qualifications for the role**
+
+* Bachelor's degree in Occupational Health & Safety, Engineering, Environmental Science, or a related discipline.
+* Minimum 3-5 years of HSE experience in industrial automation, energy, oil & gas, power, process industries, or related sectors.
+* Strong knowledge of Indonesian HSE regulations, ISO 45001, ISO 14001, and risk management practices.
+* Experience conducting HSE audits, risk assessments, incident investigations, and implementing corrective actions.
+* Familiarity with project and site-based HSE management, including contractor and permit-to-work systems.
+* Strong stakeholder management, communication, and training facilitation skills.
+* Professional certification such as AK3 Umum, SMK3 Auditor, NEBOSH, or equivalent is preferred.
+
+**What's in it for you?**  
+We empower you to take initiative, challenge ideas, and lead with confidence. You’ll grow through meaningful work, continuous learning, and support that’s tailored to your goals. Every idea you share and every action you take contributes to something bigger.  
+  
+**More about us**
+
+The Energy Industries Division serves a wide range of industrial sectors, including hydrocarbons, chemicals, pharmaceuticals, power generation and water. With its integrated solutions that automate, digitalize and electrify operations, the Division is committed to supporting traditional industries in their efforts to decarbonize. The Division also supports the development, integration and scaling up of new and renewable energy models. The Division’s goal is to help customers adapt and succeed in the rapidly changing global energy transition. Harnessing data, machine learning and artificial intelligence (AI), the Division brings over 50 years of domain expertise delivering solutions designed to improve energy, process and production efficiency, as well as reduce risk, operational cost and capital cost, while minimizing waste for customers, from project start-up and throughout the entire plant lifecycle.
+
+#ABBCareers #RunwithABB #Runwhatrunstheworld
+
+Building a cleaner, smarter future takes all kinds of minds: the curious, the courageous, and the creative. That's why we welcome people from all backgrounds and experiences.
+
+Ready to make an impact?
+
+Apply today or visit **https://www.abb.com** to learn more about the impact of our solutions across the globe.",,https://id.indeed.com/cmp/Abb,https://d2q79iu7y748jz.cloudfront.net/s/_squarelogo/256x256/6998783079e0a69c900c56473963cc0c,http://www.global.abb/group/en,Zürich,"10,000+",more than $10B (USD),,,,3.9,5311.0,,,Machine Learning Engineer,2026-12-01T16:51:04
+in-a1ac22cd37049b34,indeed,https://id.indeed.com/viewjob?jk=a1ac22cd37049b34,https://tmicc.wd502.myworkdayjobs.com/Magnum_External_Career_Site/job/Grha-Unilever/R-D-Process-and-Product-Manager_R-56,R&D Process and Product Manager,The magnum ice cream company,"Tangerang, JW, Indonesia",2026-11-24,,,,,,,False,,,,,"**Life tastes better with ice cream**
+
+With 19.000 expert ice cream colleagues and iconic brands like Wall’s, Cornetto and Ben & Jerry’s, loved in 76 countries, we are the world’s largest Ice Cream company leading the industry.
+
+We create iconic ice cream brands that are part of everyday life, bringing moments of joy to millions of people around the world. Everybody loves ice cream. And as the world’s biggest pure‑play ice cream company, we have the scale and ambition to make a real difference.
+
+What truly sets us apart is how we work.
+
+We move fast and keep things simple. We turn ideas into action, trust people to take ownership, and work as one team to win together with integrity. Our culture is high‑performance, collaborative and focused on getting things done.
+
+We’re curious and ready for what’s next. We embrace digital, use data to make better decisions, and keep learning, including how AI can help us work smarter and serve consumers better.
+
+ABOUT THE MAGNUM ICE CREAM COMPANY:
+  
+The Magnum Ice Cream Company is all about growth. Growing our business. Growing our customers’ businesses. Growing our people’s careers. Growth begins with empowerment. So, we free our people to be innovative, responsible entrepreneurs, driven and equipped to give our consumers more amazing products and unforgettable moments – and having fun doing it.  
+With 19.000 expert ice cream colleagues and iconic brands like Wall’s, Cornetto and Ben & Jerry’s, loved in 80 countries, we are the world’s largest Ice Cream company leading the industry. We have been taking pleasure seriously for more than 100 years, serving happiness with every lick or scoop of ice cream for generations.  
+On December 8, 2025, The Magnum Ice Cream Company was listed on the stock exchanges in Amsterdam, London and New York. We are investing to unlock the full growth potential of The Magnum Ice Cream Company as a standalone entity.  
+We dream big but keep things simple to act fast.  
+If you want to grow with us, make an impact, and shape the future of Ice Cream, this is the place for you!
+
+**THE ROLE:**
+
+The R&D Process and Product Manager, is responsible for:
+
+* Leading the design, development, scale up, optimization of ice cream manufacturing processes for new and existing products for Indonesia, bridging lab scale prototypes to commercial industrial scale productions.
+* Leading the execution of regional multi-countries Wall’s R&D projects across innovation, renovation, and overseeing the full Indonesia country innovation funnel, working closely with Business, Supply Chain, and cross-functional teams, the TPL ensures projects are delivered On Time In Full (OTIF) from concept through commercialization.
+* Driving the productivity and design for value programe to optmise cost, improve margin of new and existing products.
+* Serving as the primary R&D point of contact for assigned projects and coordinates technical teams to achieve project objectives while managing timelines, risks, and stakeholder alignment.
+
+**KEY RESPONSIBILITIES:**
+
+**Process Development & Innovation**
+
+* Develop and optimize manufacturing processes for innovations and renovations
+* Translating formulation insight, Lead process scale up & validation from lab, pilot scale to factory productions, establish critical process parameters
+* Drive process capability studies, including ingredients, machine and equipment, facilitate technology transfer to build new technology pipeline, and process improvement.
+
+**Project Leadership**
+
+* Lead and deliver R&D projects from concept through scale-up and launch.
+* Own project plans, milestones, risks, and delivery timelines.
+* Manage multiple projects across brands and categories simultaneously.
+
+**Cross-Functional Partnership**
+
+* Serve as the single R&D point of contact for project stakeholders.
+* Partner with Business Development, Supply Chain, Marketing, and regional/global teams to drive project success.
+* Facilitate alignment, decision-making, and stakeholder engagement throughout the project lifecycle.
+
+**Governance and Risk Management**
+
+* Identify and manage project risks, dependencies, and resource requirements.
+* Ensure compliance with company processes, quality standards, and project governance requirements.
+* Drive effective project reviews and escalation where required.
+
+**Innovation Delivery**
+
+* Contribute technical expertise to shape innovation opportunities and business cases.
+* Translate business objectives into executable R&D solutions.
+* Capture and share project learnings and technical knowledge.
+
+**People Management**
+
+* Lead and coach R&D/ Process engineers and junior team members
+* Build technical capability in ice cream processing
+
+**EXPERIENCE & QUALIFICATIONS :**
+
+* Degree in Food Science, Engineering, Chemistry, Product Development, or related discipline.
+* Significant experience in R&D, process development, working with factory and manufacturing, end to end product development, technical project management.
+* Proven track record leading complex cross-functional projects from concept to commercialization.
+* Experience working across multiple markets and stakeholders in a regional or global environment.
+
+**WHAT YOU NEED TO SUCCEED:**
+
+* Technical expertise in formulation, processing and End to End product development
+* Project and portfolio management
+* Stakeholder management and influencing
+* Leadership in matrix organizations
+* Risk management and problem solving
+* Communication and collaboration
+* Innovation and commercialization expertise
+
+**LEADERSHIP: The Ice Cream Way**
+
+We are looking for bold, driven individuals who thrive in a fast-paced, dynamic environment and share our approach to growth, collaboration, and innovation. Here’s what defines success in our organization:
+
+**Focus on Growth** – Embracing new challenges, seeking opportunities to innovate, and continuously looking for ways to expand and improve. Whether it’s scaling markets, evolving roles, or leading teams, we value those who see possibilities and take initiative.
+
+**Speed & Simplicity** – Working efficiently, adapting quickly, and simplifying processes by leveraging technology to drive better outcomes. With ethical decision-making as the backbone to this, we drive agility and stay focused.
+
+**Winning with Fun** – Collaborating, integrating seamlessly with a founder/owner mindset, keeping what’s best for the company at the heart of all that is done. We build diverse, inclusive, and winning teams that drive our business.
+
+**Bold Innovations** – Experimenting with fresh ideas and innovative thinking that shape our industry, through product development, process improvements, and customer experiences. Being obsessed with the consumer, we embrace change to drive growth.
+
+**Care & Challenge** – Fostering an open, transparent environment where team members can grow, share feedback openly, holding themselves and each other to high standards while maintaining a strong sense of support and camaraderie.
+
+**Expertise in our category** – A deep understanding of our industry, customers, and market trends enabling us to stay ahead and turn challenges into opportunities. Curiosity, insight, and a willingness to learn and lead enables us to remain market makers.
+
+If these qualities resonate with you, we’d love to connect and explore how you can be part of our team.
+
+**ADDITIONAL INFORMATION**
+
+The Magnum Ice Cream Company embraces diversity and encourages applicants from all walks of life. This means giving full and fair consideration to all applicants and continuing development of all employees regardless of age, disability, gender reassignment, race, religion or belief, sex, sexual orientation, marriage and civil partnership, and pregnancy and maternity.
+
+For the recruitment of this position, we would like to emphasize that local conditions apply to the position
+
+**ARE YOU EXCITED TO CRAFT THE ICE CREAM FUTURE?**
+
+Please apply online and do not forget to upload your CV. Your application will be reviewed against the requirements, and we will be in touch shortly after the closing date, with an update on the status of your application.
+
+**Why join us?**
+
+This is a place for people who are passionate about ice cream and are growth obsessed - both for the business and for themselves. People who act like an owner and drive our business end-to-end. People who are driven by success to deliver more than we ever thought we could!
+
+You’ll thrive here if you value an inclusive culture, with low ego and hierarchy - and if you’re excited to continuously learn and challenge how we work, using digital, data, and new thinking to push us forward.
+
+* Roles with real accountability and visible impact
+* Free to move fast, experiment and challenge how things are done
+* Continuous learning and development as the business grows
+* Reward linked to performance and contribution.
+
+Your career here is shaped by what you deliver, as you work across functions and markets and grow with the business.
+
+**Ready to build the future of Ice Cream?**
+
+If this sounds like the place where you'd thrive, we'd love to hear from you. Apply online and share your CV. We'll review your application and be in touch with the next steps.
+
+If you are an individual with a disability and require assistance at any time during our recruitment process, please let your Talent Acquisition Partner know.
+
+**Additional information**
+
+The Magnum Ice Cream Company is an Equal Opportunity Employer. We embrace diversity and are committed to creating an inclusive environment where everyone can do their best work regardless of age, disability, gender identity, race, religion, sexual orientation, or any other protected characteristic.",,https://id.indeed.com/cmp/The-Magnum-Ice-Cream-Company,,,,,,,,,3.0,4.0,,,Machine Learning Engineer,2026-12-01T16:51:04
+in-87f385dc4f016f9c,indeed,https://id.indeed.com/viewjob?jk=87f385dc4f016f9c,https://bintang7.com/career/Quality-Assurance-Analyst-5c3580f1099e,Quality Assurance Analyst,PT Bintang Toedjoe,"Jakarta, JW, Indonesia",2026-11-23,,,,,,,False,,,,,"Site Pulogadung
+
+Experience Fresh Graduate / Entry Level
+
+Senior High School
+
+Chemical Analysis | Chemical Engineering | Pharmacy | Industrial Chemical Engineering | Industrial Engineering
+
+Fixed-Term (Contract)
+
+Apply Limit : 31 December 2026
+
+Share this job
+
+About this job
+
+A Quality Assurance Analyst is responsible for ensuring that equipment, instruments, and machines used in production and testing processes comply with quality standards and regulatory requirements. This role performs qualification, calibration, and validation activities, manages calibration standard inventories, and conducts analytical evaluations to support the company's quality management system.
+
+Requirements :
+
+* Graduate of Vocational High School (SMK) in Pharmacy, Chemical Analysis, or Industrial Chemical Engineering.
+* Fresh graduates are welcome to apply.
+* Previous experience as a Quality Assurance staff in the pharmaceutical or FMCG industry is an advantage.
+
+Responsibilities :
+
+* Perform qualification, calibration, and validation processes for equipment, instruments, and machines in accordance with established procedures.
+* Ensure proper control and management of calibration standard inventory and return processes.
+* Monitor and maintain calibration standard stock availability.
+* Conduct EHM (Environmental/Equipment Health Monitoring) analysis to support quality assurance activities.
+
+Compensation :
+
+* Mentorship from experienced leaders.
+* Internal mobility & job rotation.
+* Access to learning platforms.
+* Innovation days.
+* Team engagement activities.",,https://id.indeed.com/cmp/PT-Bintang-Toedjoe,,http://www.bintang7.com,Jakarta,"5,001 to 10,000",,,,,4.5,8.0,,,Machine Learning Engineer,2026-12-01T16:51:04
+in-a21444f27118d70c,indeed,https://id.indeed.com/viewjob?jk=a21444f27118d70c,https://apply.workable.com/j/58A0554B01,Senior AI/ML Engineering (Agentic AI),GoTymeX,"Jakarta, JW, Indonesia",2026-11-21,fulltime,,,,,,False,,,,,"### **About us**
+
+**GoTyme** is a multi-country digital banking group with global ambitions, building simple and trusted money tools that help more people access financial services. We serve 23M+ customers through 2,000+ employees across seven locations: South Africa, the Philippines, Singapore, Hong Kong, Indonesia, India, and Vietnam.
+
+GoTymeX is GoTyme’s Technology and Product Development Hub, building the engine behind the business. Our engineers, data scientists, product managers, and architects create and scale the platforms, products, and experiences that power GoTyme across markets.
+
+**About the role**
+
+We're looking for an AI/ML Engineer to join our Insights & Personalization pod within TymeX, a team building the intelligence layer that makes digital banking adaptive, transparent, and deeply personalized. This role is perfect for someone who understands that production ML in financial services isn't just about model accuracy; it's about building trustworthy, explainable systems that customers can rely on with their money.
+
+You'll design and deploy machine learning systems across the full stack, from transaction intelligence and behavioral pattern recognition to predictive forecasting, conversational AI, and agentic solutions. **You'll be building production systems that customers interact with directly, making the impact of your work tangible and immediate.** As part of the Tyme Group operating across multiple markets, you'll build systems that create compounding value as they learn from more data and usage, with the opportunity to see your work scale globally across our digital banking platforms.
+
+### **What you will do**
+
+As an AI/ML Engineer, you'll work across the full ML lifecycle, from model design and experimentation to large-scale deployment and performance optimization, within a distributed, microservices-based, and cloud-native environment.
+
+You will:
+
+* Design, build, and optimize AI/ML pipelines for real-time and batch inference, leveraging modern MLOps practices.
+* Collaborate with data engineers and software developers to integrate models into TymeX's banking platform, ensuring reliability, monitoring, and version control.
+* Research, prototype, and productionize models in areas such as credit scoring, fraud detection, transaction classification, personalization, and conversational AI.
+* Implement robust model evaluation, A/B testing, and drift detection frameworks to ensure accuracy and stability over time.
+* Contribute to internal frameworks and libraries to standardize ML development workflows across teams.
+* Explore and evaluate emerging techniques in LLMs, Generative AI, and reinforcement learning applicable to TymeX's ecosystem.
+* Mentor junior engineers and collaborate closely with product and infrastructure teams to ensure model readiness for global scale.
+
+  
+**Requirements**  
+
+### **Who are we looking for**
+
+**Experience:**
+
+* **5+ years of hands-on experience in machine learning engineering, data science, or related software development roles.**
+* **Proven experience deploying and maintaining ML models in production environments (preferably in fintech, e-commerce, or large-scale consumer products).**
+
+**Technical Skills:**
+
+* **Strong proficiency in Python and core ML libraries (TensorFlow, PyTorch, Scikit-learn, XGBoost, etc.).**
+* **Solid understanding of algorithms, data structures, and distributed computing concepts.**
+* **Hands-on experience building LLM applications using agent frameworks, tool calling, prompt design, context management, Agent to UI.**
+* **Experience with MCP servers and secure tool integration, including authentication, authorization and sensitive-data protection.**
+* **Experience with MLOps tools (e.g., MLflow, Kubeflow, Airflow, Docker, Kubernetes, CI/CD pipelines).**
+* **Familiarity with data engineering stacks such as Spark, Kafka, and cloud data warehouses (e.g., BigQuery, Redshift).**
+* Strong understanding of model monitoring, versioning, and observability in live systems.
+* Ability to build automated evaluations and monitor AI quality, reliability, latency and cost.
+* Experience with cloud environments (AWS, GCP, or Azure) and IaC (Terraform, CloudFormation) is a plus.
+* Familiarity with secure data handling and compliance within regulated environments (e.g., banking or financial data) is advantageous.
+
+**Mindset:**
+
+* A system-thinking approach to ML development, viewing models as part of a continuous delivery ecosystem.
+* Curiosity for applied AI research balanced with pragmatism for production constraints.
+* Clear communication and ability to create reusable tools, document patterns and help teams adopt them.
+
+### **Working model/location**
+
+We follow a hybrid working model, based out of our office in Vietnam. Flexible working arrangements are available for discussion.
+
+ **Benefits**
+
+### **What we will offer**
+
+* **Competitive rewards:** Performance-based bonus of up to 2 months, a pro-rated 13th-month salary, and equity participation in GoTyme Group.
+* **Benefits from day one:** Full salary and benefits during probation, meal and parking allowances, insurance in line with Vietnamese labor law, and premium healthcare coverage for you and your family, with no seniority requirement.
+* **Time to recharge:** 15 days of annual leave, 3 sick days, 1 birthday leave, and 1 Christmas leave.
+* **Room to grow:** SMART goals and clear career opportunities, with access to technical seminars, conferences, and career talks.
+* **International exposure:** A values-driven, agile working environment, with opportunities to travel overseas for training and work.
+* **A connected team:** Internal hackathons and company events, including Town Halls, company trips, and team events.
+* **Work–life balance:** A 40-hour workweek, Monday to Friday.
+
+***Disclaimer***
+
+* *We receive a high volume of applications, so we may not be able to respond to every candidate individually. If your profile matches our requirements, our team will contact you to discuss next steps.*
+* *Information shared during the recruitment process, including interview materials and case studies, is confidential to GoTymeX. We ask that candidates respect this and do not share it publicly or with third parties.*
+* ***GoTymeX*** *does not charge candidates any fees at any stage of the recruitment process.*
+* ***GoTymeX*** *will only contact candidates through official @ email addresses. Please stay alert to messages, emails, or websites impersonating our company.*",,https://id.indeed.com/cmp/Gotymex,,,,,,,,,,,,,Machine Learning Engineer,2026-12-01T16:51:04
+in-fde76b3ff5c322d2,indeed,https://id.indeed.com/viewjob?jk=fde76b3ff5c322d2,https://careers.mandarinoriental.com/jobs/kitchen-laundry-technician-jakarta-daerah-khusus-ibukota-jakarta-indonesia,Kitchen & Laundry Technician,Mandarin Oriental Hotel Group,"Jakarta, JW, Indonesia",2026-11-20,"temporary, fulltime",,,,,,False,,,,,"Kitchen & Laundry Technician
+
+  
+  
+
+Mandarin Oriental Jakarta is looking for a Kitchen & Laundry Technician to join our Engineering team.
+
+  
+  
+
+Are you a master of craft? Do you thrive in a team that succeeds together, demonstrating integrity and respect while acting responsibly? Do you embrace a growth mindset? We invite you to become a fan of the exceptional.
+
+  
+  
+
+Mandarin Oriental is the award-winning owner and operator of some of the most luxurious hotels, resorts and residences located in prime destinations around the world, with a strong development pipeline. Increasingly recognised for creating some of the world’s most sought-after properties, the Group provides legendary service inspired by Asian heritage whilst representing the very cutting-edge of luxury experiences.
+
+  
+  
+
+After completion of an extensive renovation, Mandarin Oriental, Jakarta, will emerge fully rejuvenated to reclaim its status as the city’s premier address for both business and leisure. Mandarin Oriental, Jakarta will be positioned as Jakarta’s most luxurious and contemporary hotel, offering exemplary personalized service in well-appointed surroundings. Mandarin Oriental, Jakarta is operated and owned by the Mandarin Oriental Hotel Group.
+
+  
+  
+
+**About the job**
+
+Based Mandarin Oriental Jakarta, the Kitchen & Laundry Technician is responsible for but not limited to, performing routine repair, troubleshooting, and preventive maintenance of all kitchen and laundry equipment. The Kitchen & Laundry Technician reports to the Supervisor Kitchen & Laundry Maintenance.
+
+  
+  
+
+**As Kitchen & Laundry Technician, you will be responsible for the following duties:**
+
+**1. Operation & Maintenance**
+
+* Carry out preventive and corrective maintenance of kitchen and laundry equipment (dishwashers, ovens, refrigerators, washing machines, dryers, ironers, etc.).
+* Perform regular inspections to identify potential problems and take corrective actions.
+* Respond promptly to work orders and breakdown calls related to kitchen and laundry equipment.
+* Assist the Supervisor/Engineering team in troubleshooting complex issues.
+
+  
+
+**2. Compliance & Safety**
+
+* Ensure all maintenance activities comply with safety standards and hotel policies.
+* Perform Emergency Response Team duties as required.
+
+  
+
+**3. Documentation & Reporting**
+
+* Record and update maintenance checklists, logs, and reports accurately.
+
+  
+
+**4. Energy & Sustainability**
+
+* Support energy-saving initiatives by ensuring equipment is operated and maintained efficiently.
+
+  
+
+**5. Housekeeping & Professionalism**
+
+* Maintain proper housekeeping of workshops, tools, and spare parts storage.
+* Ensure personal grooming and presentation remain neat and professional at all times.
+
+  
+
+**6. Training & Development**
+
+* Participate in training programs to improve technical skills and knowledge.
+  
+
+  
+
+**7. Performance Indicators (KPIs)**
+
+Work Order Response Time – Average time taken to respond to ALICE work orders, with
+
+* 80% of maintenance requests completed on time.
+* Equipment Downtime – Reduction in kitchen & laundry equipment breakdowns.
+* Preventive Maintenance Compliance – 100% of scheduled PM tasks completed on time.
+* Energy Efficiency – Contribution to energy-saving measures and equipment efficiency.
+* Guest & Department Feedback – Reduction in complaints related to kitchen & laundry equipment.
+FLHSSE Compliance – Audit results on Fire, Life, Health, Safety, Security, and Environment standards.  
+
+**As Kitchen & Laundry Technician, we expect from you:**
+
+**Educational Background**
+
+* Minimum SMA/SMK in Mechanical, Electrical, Refrigeration, or related technical field.
+
+  
+
+**Experience**
+
+* At least 1–2 years of experience in maintenance, preferably with kitchen and/or laundry equipment.
+
+  
+
+**Skills & Competencies**
+
+* Attention to Detail – accuracy in performing maintenance and updating logs/checklists.
+* Problem-Solving – ability to diagnose issues quickly and provide solutions.
+* Time Management – completing tasks efficiently and within deadlines.
+* Teamwork – ability to work well with supervisors, fellow technicians, and other departments.
+* Communication Skills – reporting issues clearly and coordinating with other teams.
+* Adaptability – flexibility to handle different types of equipment and shifting priorities.
+* Customer Service Orientation – professional and courteous when interacting with colleagues and guests.
+* Work Under Pressure – able to perform during emergencies or equipment breakdowns.
+* Proactive Attitude – suggesting improvements and preventive solutions to reduce downtime.
+
+  
+
+**Technical Proficiency**
+
+* Knowledge of kitchen equipment (dishwasher, oven, steamer, fryer, refrigerator, freezer, chiller, etc.).
+* Knowledge of laundry equipment (washer, dryer, flatwork ironer, dry-cleaning machines, steam press, etc.).
+* Basic knowledge of mechanical, electrical, and refrigeration systems.
+* Ability to troubleshoot, repair, and perform preventive maintenance on kitchen & laundry equipment.
+* Familiarity with energy efficiency practices in equipment operation.
+* Ability to read technical manuals, schematics, and wiring diagrams.
+* Safe handling and usage of hand tools, power tools, and testing instruments.
+* Knowledge of safety procedures and FLHSSE standards.
+* Familiarity with maintenance software (ACTBL) and basic Microsoft Office.
+  
+
+  
+
+**Our commitment to you**
+
+* Learning & Development. Your success is our success. We craft unique learning and development programmes for various stages in your career so that you grow, continuously.
+* MOstay. When you work as hard as our colleagues do, it’s important to take time off. As a member of the #MOfamily, you can stay with us wherever you go in the world. The MOstay programme offers complimentary nights and additionally attractive rates on rooms for you and your loved ones.
+* Heath & Colleague Wellness. Finding the right work-life balance is important. Your wellbeing matters to us. A variety of health benefits and wellness programmes are offered to all our colleagues, globally.
+* Retirement Plans. When you show commitment to us, we reciprocate. We offer different retirement plans depending on the length of your service and your role.
+* Health Insurance. Supporting your health is part of supporting your success. Comprehensive health coverage is provided to support your wellbeing and your family.
+* Duty Meals. Good food fuels great work. Enjoy daily meals prepared fresh by our MO Makan - Colleague Restaurant Kitchen.
+  
+
+  
+
+**We’re Fans. Are you?**",Restaurants Travel And Leisure,https://id.indeed.com/cmp/Mandarin-Oriental-Hotel-Group,https://d2q79iu7y748jz.cloudfront.net/s/_squarelogo/256x256/f6700069dd20549f462cbfc01dddadf6,http://www.mandarinoriental.com/,"Hong Kong, HK","10,000+",$1B to $5B (USD),,,,4.1,656.0,,,Machine Learning Engineer,2026-12-01T16:51:04
+in-8b42d3e13a8b2ae9,indeed,https://id.indeed.com/viewjob?jk=8b42d3e13a8b2ae9,,Customer Engineer,PT VALDO TNG,"Tangerang, JW, Indonesia",2026-11-19,,direct_data,monthly,5700000.0,,IDR,False,,,,,"Customer Engineer
+
+1. Freshgarduated
+
+2. Pria , Usia Maksimal 25 th
+
+3. S1 jurusan teknik Komputer,Telekomunikasi, Teknik mesin, Teknik Listrik,
+
+4. Paham Bhs Inggris lebih di sukai
+
+5. Mempunyai SIM C aktif
+
+6. Mempunyai Motor
+
+7. Mengikuti pelatihan perangkat keras dasar selama 1 bulan di Pusat Pembelajaran (Learning Center)
+
+Jobdesk :1. Pemeliharaan Korektif: Perbaikan di lokasi, Inspeksi2. Pemeliharaan Preventif3. Penanganan Perangkat Keras dan Perangkat Lunak4. Pelaporan teknis terkait penyelesaian masalah
+
+Jenis Pekerjaan: Kontrak
+
+Lokasi Kerja: Kombinasi di kantor dan jarak jauh di Tangerang",,https://id.indeed.com/cmp/PT-Valdo-Tng,,,,,,,,,,,,,Machine Learning Engineer,2026-12-01T16:51:04
+in-094e33b3b5c0927d,indeed,https://id.indeed.com/viewjob?jk=094e33b3b5c0927d,https://bintang7.com/career/Utility-Technician-38c1c1d1560e,Utility Technician,PT Bintang Toedjoe,"Karawang, JW, Indonesia",2026-11-18,,,,,,,False,,,,,"Site Cikarang
+
+Experience Fresh Graduate / Entry Level
+
+Diploma 3 (D3)
+
+Mechatronics Engineering | Electrical Engineering | Mechanical Engineering
+
+Fixed-Term (Contract)
+
+Apply Limit : 31 December 2026
+
+Share this job
+
+About this job
+
+Utility Technician is responsible for monitoring, maintaining, repairing, and modifying utility facilities and equipment to ensure reliable operation and compliance with quality, safety, and food safety standards.
+
+Requirements :
+
+* Diploma (D3) in Mechanical Engineering, Electrical Engineering, Mechatronics Engineering, or a related field.
+* Open for fresh graduates.
+* Basic mechanical, electrical, and programming skills.
+* Able to read mechanical engineering drawings.
+* Proficient in basic computer applications, including Microsoft Office and drawing software.
+* Able to perform troubleshooting.
+* Able to prepare inspection, maintenance, and machine repair reports.
+
+Responsibilities :
+
+* Monitor and perform maintenance of utility facilities and equipment.
+* Perform machine repairs and troubleshooting.
+* Perform machine modifications as required.
+* Record and document monitoring, maintenance, and machine repair activities.
+* Implement QHSE, 5R, and food safety management systems within the scope of responsibility.
+
+Compensation :
+
+* Mentorship program with experienced leaders.
+* Job rotation and internal mobility opportunities.
+* Access to learning platforms.
+* Opportunities for innovation.
+* Employee engagement and team bonding activities.",,https://id.indeed.com/cmp/PT-Bintang-Toedjoe,,http://www.bintang7.com,Jakarta,"5,001 to 10,000",,,,,4.5,8.0,,,Machine Learning Engineer,2026-12-01T16:51:04
+in-f0b04f12a0adfd1f,indeed,https://id.indeed.com/viewjob?jk=f0b04f12a0adfd1f,https://wrshealth.applytojob.com/apply/fTdx0stvWm/AI-Data-Architect?source=INDE&~,AI & Data Architect,WRS Health,"Remote, Indonesia",2026-11-17,,,,,,,False,,,,,"### **Company Overview**
+
+Voted #1 EHR by PCMag, WRS Health delivers fully integrated, cloud-based EMR and practice management solutions. We support physicians through continuous enhancements to our products and services, including EHR, practice management, marketing, patient coordination, and billing.
+
+### **Job Purpose and Role**
+
+We are seeking a highly skilled AI/Data Architect to design and manage the data infrastructure that supports reporting, advanced analytics, and AI applications across WRS Health. This role will work closely with AI Engineers, developers, and business stakeholders to make healthcare data accessible, reliable, secure, and ready for use in machine learning and large language model (LLM) applications.
+
+### **Key Responsibilities**
+
+* Design and maintain scalable data architectures and pipelines that support reporting, analytics, and AI applications.
+* Define data models, storage strategies, and integration patterns for structured and unstructured healthcare data.
+* Build and maintain pipelines to collect, clean, transform, and validate data from clinical, financial, operational, and marketing systems.
+* Partner with AI Engineers to define data requirements and prepare datasets for model development, fine-tuning, and evaluation.
+* Design the data foundation for retrieval-augmented generation (RAG), including document processing, embeddings, vector storage, and retrieval.
+* Establish shared data interfaces and APIs that enable AI Engineers to integrate LLM capabilities into EHR applications.
+* Manage data storage and retrieval for patient records, IoT, genomic, microbiome, and government datasets.
+* Support healthcare interoperability using FHIR, HL7, JSON, XML, C-CDA, NCPDP, and X12 standards.
+* Design and manage AWS data and analytics infrastructure supporting QuickSight, SageMaker, Bedrock, and Amazon Q.
+* Develop reports and dashboards that provide actionable insights across departments.
+* Establish data quality checks, lineage, versioning, and documentation so datasets and AI outputs can be traced to their sources.
+* Implement access controls and appropriate handling of sensitive healthcare data across analytics and AI workflows.
+* Collaborate with AI Engineers on MLOps and LLMOps requirements, including reproducible data pipelines, monitoring, and deployment integration.
+* Monitor and improve infrastructure reliability, retrieval performance, processing speed, and operating costs.
+* Translate stakeholder needs into technical specifications and maintain architecture documentation.
+
+### **Qualifications**
+
+* Master’s degree in Computer Science, Data Science, Statistics, Mathematics, or a related field.
+* Proven experience in data architecture and engineering, including infrastructure supporting AI or machine learning applications.
+* Strong expertise in data modeling, database design, and scalable data processing.
+* Strong proficiency in Python and SQL, with experience building data pipelines and API integrations.
+* Experience designing solutions using relational databases, data warehouses or data lakes, and vector databases.
+* Hands-on experience with data preparation for LLM applications, including document processing, chunking, embeddings, and retrieval-augmented generation.
+* Understanding of how data quality, retrieval design, and source context affect LLM response accuracy and relevance.
+* Experience with AWS data and AI services, including familiarity with QuickSight, SageMaker, Bedrock, and Amazon Q.
+* Familiarity with MLOps and LLMOps practices, including dataset versioning, evaluation datasets, and production monitoring.
+* Working knowledge of LLM APIs and frameworks such as LangChain or LlamaIndex to collaborate effectively with AI Engineers.
+* Understanding of data governance, privacy, security, and access controls for sensitive healthcare information.
+* Experience with FHIR, HL7, JSON, XML, X12, and healthcare data exchange is highly preferred.
+* Experience with visualization tools such as QuickSight, Tableau, or Power BI.
+* Excellent analytical, problem-solving, communication, and cross-functional collaboration skills.
+* Healthcare industry experience and familiarity with HubSpot are a plus.
+
+### **A Day in the Life**
+
+You’ll review pipeline health and data quality, collaborate with AI Engineers to prepare datasets and improve data retrieval, and build data models, integrations, and dashboards. Throughout the day, you’ll work with stakeholders to resolve data issues and ensure the infrastructure supports reporting and AI application needs.
+
+### **Success Metrics**
+
+* Pipeline reliability, data freshness, and data quality meet agreed targets.
+* AI Engineers receive validated, traceable datasets within agreed timelines.
+* Retrieval accuracy, response times, and infrastructure costs meet project targets.
+* Reporting and data automation reduce manual work and support stakeholder adoption.
+
+If you are passionate about building the data foundation for practical healthcare AI solutions, we encourage you to apply.
+
+**Hours:** Available during standard U.S. Eastern business hours (9:00 a.m.–5:00 p.m. or 8:30 a.m.–4:30 p.m.)  
+**Location:** Remote | Full-time
+
+This job description outlines the general requirements of the position and is not a complete statement of duties, responsibilities, or qualifications. Other duties may be assigned as necessary to support departmental operations.
+
+WRS Health is an equal opportunity employer.
+
+fTdx0stvWm",,https://id.indeed.com/cmp/Wrs-Health,https://d2q79iu7y748jz.cloudfront.net/s/_squarelogo/256x256/1981ed290150865cccc316739602b7fb,http://www.wrshealth.com/,,51 to 200,,Technology that frees physicians to do what they do best – Patient Care,,,2.6,12.0,,,Machine Learning Engineer,2026-12-01T16:51:04
+in-e66107c8bb9dae07,indeed,https://id.indeed.com/viewjob?jk=e66107c8bb9dae07,https://wrshealth.applytojob.com/apply/Jn7uCCMJpL/AI-Engineer?source=INDE&~,AI Engineer,WRS Health,"Remote, Indonesia",2026-11-16,,,,,,,False,,,,,"### **Company Overview**
+
+Voted #1 EHR by PC Mag, WRS Health delivers a fully integrated cloud based EMR and practice management solutions to its clients. We bring solutions to physicians by providing constant enhancement of our products and services including EHR, practice management, marketing, patient coordination and billing.
+
+### **Job Purpose and Role**
+
+We are seeking a skilled Artificial Intelligence Engineer to join our team and contribute to enhancing our AI-driven Electronic Health Record (EHR) systems. This role focuses on developing and refining AI prompts to improve natural language processing (NLP) applications for healthcare workflows. Additionally, you will build applications that enhance user interactions with language-based data, ensuring seamless integration and effective utilization of AI capabilities within our healthcare solutions.
+
+### **Key Responsibilities:**
+
+* Develop and refine prompts to ensure optimal performance of Large Language Models (LLMs) in healthcare applications.
+* Experiment with various prompt strategies and assess their impact on model responses.
+* Collaborate with developers and domain experts to integrate LLM capabilities into WRS Health’s EHR platforms.
+* Ensure prompts support accurate, context-aware responses tailored to healthcare-specific needs.
+* Evaluate and analyze model outputs to identify inconsistencies or areas for improvement.
+* Collaborate with data scientists to fine-tune models using healthcare-specific datasets.
+* Work closely with healthcare professionals and cross-functional teams to ensure LLMs align with user needs.
+* Educate internal teams on prompt engineering best practices and AI applications in healthcare.
+* Document prompt engineering methodologies, experiments, and outcomes for future reference.
+* Regularly report progress, challenges, and insights to stakeholders.
+
+### **Qualifications:**
+
+* Bachelor’s or Master’s degree in Computer Science, Data Science, Computational Linguistics, or a related field.
+* Proven experience with prompt engineering and fine-tuning Large Language Models (e.g., OpenAI GPT, Claude, Llama)
+* Hands-on experience in developing and deploying NLP models, particularly in the healthcare domain, is a plus.
+* Proven experience in developing and deploying machine learning models.
+* Strong programming skills in Python and other relevant languages
+* Proficiency in Python and NLP libraries (e.g., Hugging Face, spaCy, NLTK).
+* Familiarity with APIs for interacting with LLMs and cloud platforms
+* Knowledge with Lang Chain or other following LLM system building framework such as LlamaIndex, AgentGPT, Flowise, Tensorflow, GPT3 by OpenAI and others
+* Background in Machine Learning Operations (MLOps) and Large Language Model Operations (LLMOps)
+* Understanding of healthcare terminology and workflows is highly desirable.
+* Strong problem-solving and analytical abilities.
+* Excellent communication skills and the ability to work in cross-functional teams.
+* Detail-oriented with a focus on delivering high-quality solutions.
+
+Location: Remote  
+Hours: Available during standard US business hours (9am-5pm EST or 8:30am-4:30pm EST)
+
+This job description is intended to describe the general requirements for the position. It is not a complete statement of duties, responsibilities or requirements. Other duties not listed here may be assigned as necessary to ensure proper operations of the department.
+
+WRS Health is an equal opportunity employer.
+
+Jn7uCCMJpL",,https://id.indeed.com/cmp/Wrs-Health,https://d2q79iu7y748jz.cloudfront.net/s/_squarelogo/256x256/1981ed290150865cccc316739602b7fb,http://www.wrshealth.com/,,51 to 200,,Technology that frees physicians to do what they do best – Patient Care,,,2.6,12.0,,,Machine Learning Engineer,2026-12-01T16:51:04
+in-537fb63b5c98aff5,indeed,https://id.indeed.com/viewjob?jk=537fb63b5c98aff5,https://akulaku.kantorku.id/data-scientist-credit-scoring?source=indeed,Data Scientist (Credit Scoring),Akulaku Group,"Jakarta, JW, Indonesia",2026-11-16,fulltime,,,,,,False,,,,,"**Responsibilities**  
+
+* Develop, train, validate, and optimize machine learning models for alternative credit scoring and risk assessment.
+* Analyze alternative data sources to identify relevant variables, patterns, and predictive signals for credit risk evaluation.
+* Perform data exploration, feature engineering, and statistical analysis to improve model accuracy and predictive performance.
+* Build and maintain data processing workflows to support model development, validation, and deployment.
+* Evaluate model performance using appropriate statistical metrics and conduct ongoing model monitoring and improvement.
+* Ensure data quality, completeness, consistency, and reliability across various alternative data sources.
+* Translate complex analytical findings into actionable insights and recommendations for business and risk decision-making.
+* Collaborate with Product, Business, Risk, and Engineering teams to translate business requirements into data-driven solutions.
+* Prepare model documentation, validation reports, and analytical reports to support internal reviews, audits, and regulatory requirements.
+* Conduct research and experimentation on new modeling techniques, alternative data variables, and credit scoring methodologies
+
+  
+**Requirements**  
+
+* Bachelor's degree in Computer Science, Data Science, Artificial Intelligence, Statistics, Mathematics, Software Engineering, or a related field.
+* Strong programming skills in Python, particularly for data analysis and machine learning.
+* Strong understanding of statistical modeling, machine learning algorithms, predictive analytics, and model evaluation techniques.
+* Hands-on experience developing, training, and validating machine learning models, rather than solely implementing pre-built or off-the-shelf models.
+* Experience with machine learning libraries such as XGBoost, Scikit-learn, TensorFlow, or PyTorch.
+* Proficiency in SQL and experience working with large or complex datasets.
+* Experience in data preprocessing, feature engineering, exploratory data analysis, and model optimization.
+* Understanding of credit risk modeling, credit scoring, and risk assessment methodologies.
+* Experience in Alternative Credit Scoring, Lending, Fintech, Banking, or Credit Bureau industries is preferred.
+* Understanding of model validation, model monitoring, and data governance.
+* Ability to interpret analytical results and communicate technical findings to non-technical stakeholders.
+
+  
+**About Akulaku Group**
+
+Akulaku is a leading banking and digital finance platform in Southeast Asia, with a presence in Indonesia, the Philippines, and Malaysia. Akulaku exists to help meet the daily financial needs of underserved customers in emerging markets through digital banking, digital financing, digital investment, and insurance brokerage services.
+
+In addition to the Akulaku virtual credit card and ecommerce platform, the company operates Asetku, an online wealth management platform and Neobank, a mobile digital bank supported by Bank Neo Commerce. Akulaku’s mission is to serve 50 million users across Southeast Asia by the year 2025.",,https://id.indeed.com/cmp/Akulaku-Group,,,,,,,,,,,,,Machine Learning Engineer,2026-12-01T16:51:04
+in-7506ef462958f7d9,indeed,https://id.indeed.com/viewjob?jk=7506ef462958f7d9,https://jobs.lever.co/payjoy/a3e7606b-529a-49d3-9345-60e307bc78aa,Project Management Associate Hybrid — Contractor Jakarta,PayJoy,"Jakarta, JW, Indonesia",2026-11-16,,,,,,,False,,,,,"**About PayJoy**
+
+PayJoy, a Public Benefit Corporation, is a mission-first credit provider dedicated to helping under-served customers in emerging markets to achieve financial stability and success. Our patented technology for secured credit provides an on-ramp for new customers to enter the credit system. Through PayJoy’s point-of-sale financing and card offerings, customers gain access to a modern quality of life. PayJoy’s credit also allows our customers to seize opportunities as micro-entrepreneurs, and acts as insurance for tough times. Through our cutting-edge machine learning, data science, and anti-fraud AI, we have served over 18 million customers as of 2025 while achieving solid profitability for sustainable growth.
+
+**This role**
+
+  
+
+Join PayJoy and help bring financial inclusion to the next billion people worldwide. You'll work alongside a team of high performers drawn from top MBA schools and ex-MBB backgrounds.
+
+The Project Management Associate (contract) owns the day-to-day running of Payjoy’s offline expansion — from front-line operations and customer handling to vendor coordination and basic administrative tasks. The role blends operational discipline, people coaching, and hands-on involvement in booth design and finance/payment admin.
+
+### **Responsibilities**
+
+* Oversee operations across multiple booths, ensuring consistent service, cleanliness, and adherence to standards at every location.
+* Develop, document, and roll out SOPs so each booth runs smoothly and uniformly without direct daily supervision.
+* Coach and support booth staff across locations to improve performance and service quality.
+* Contribute to booth design and layout — proposing improvements to display, flow, and customer experience that can be standardized across sites.
+* Handle administrative tasks such as finance reporting, payment processing, and basic record-keeping for the booth network.
+* Monitor performance across booths and troubleshoot issues remotely, stepping in on-site when needed.
+
+### **Requirements**
+
+* Bachelor’s degree in business or engineering, or a related field from a reputable university (UI, ITB, UGM, or overseas).
+* 1–3 years of experience in retail or front-line operations.
+* Strong communication and customer-service skills.
+* Basic finance/payment handling and administrative ability.
+* Comfortable coordinating with vendors and coaching junior staff.
+* Detail-oriented, reliable, and able to work independently.
+
+PayJoy is proud to be an Equal Employment Opportunity employer and we welcome and encourage people of all backgrounds. We do not discriminate based upon race, religion, color, national origin, gender (including pregnancy, childbirth, or related medical conditions), sexual orientation, gender identity, gender expression, age, status as a protected veteran, status as an individual with a disability, or other applicable legally protected characteristics.
+
+**PayJoy Principles**
+
+Finance for the next billion \* Ownership \* Break Through Walls \* Live Communication \* Transparency & Directness \* Focus on Scale \* Work-Life Balance \* Embrace Diversity \* Speed \* Active Listening
+
+We may use artificial intelligence (AI) tools to support parts of the hiring process, such as reviewing applications, analyzing resumes, or assessing responses and identifying potential inconsistencies or verification signals in application materials based on available information. These tools assist our recruitment team but do not replace human judgment. Final hiring decisions are ultimately made by humans. If you would like more information about how your data is processed, please contact us.",,https://id.indeed.com/cmp/Payjoy,https://d2q79iu7y748jz.cloudfront.net/s/_squarelogo/256x256/6ae7820067840d1723a864e7a5894b18,http://www.payjoy.com,San Francisco,11 to 50,,,,,3.5,76.0,,,Machine Learning Engineer,2026-12-01T16:51:04
+in-bf61286457d9dff9,indeed,https://id.indeed.com/viewjob?jk=bf61286457d9dff9,https://careers.traveloka.com/jobs/mj000455-senior-data-analyst,Senior Data Analyst,Traveloka,"Tangerang, JW, Indonesia",2026-11-16,,,,,,,False,,,,,"Job Posting Date 2026.11.16
+  
+  
+Job Type Regular
+  
+  
+Team Data & Business Intelligence
+  
+  
+Location
+  
+  
+BSD City, Indonesia
+  
+  
+About Traveloka Traveloka is Southeast Asia’s leading all-in-one travel platform connecting millions globally with trusted, world-class experiences. With over 140 million app downloads and more than 40 million monthly active users, Traveloka stands as one of the most popular travel apps in the region.
+  
+  
+Job Description
+  
+  
+**Job ID:** MJ000455
+  
+  
+Job Description
+  
+  
+We are looking for a Senior Data Analyst to be a key thinking partner for business stakeholders and product teams across our business and product domains. You will use data to drive insights, guide decisions, and make actionable recommendations that shape our products and business strategy. You will own analytical problems from start to finish, set a high bar for analytical rigor, and mentor other analysts. Your key responsibilities will include:
+  
+  
+**Data foundations:** Design, test, and work with Product Engineering and Data Engineering to enable, extract, and enrich data and data pipelines.
+  
+  
+**Reporting:** Design, build, and share dashboards and other self-serve data products that help stakeholders track business performance, explore data, and get quick insights.
+  
+  
+**Analysis:** Lead descriptive and diagnostic analyses that turn findings into clear, actionable insights about the business.
+  
+  
+**Experimentation:** Design, analyze, and share experiments and causal-impact studies that test hypotheses, variants, and initiatives, and recommend the best option based on the right success metrics.
+  
+  
+**Modeling:** Develop supervised and unsupervised models and work with Product Engineering, Machine Learning Engineers, and Data Scientists to deploy them where they improve business performance.
+  
+  
+**Leadership:** Shape the analytics roadmap with stakeholders, influence decisions with data storytelling, and coach junior analysts.
+  
+  
+Job Requirements
+  
+  
+Bachelor's or Master's degree in Statistics, Mathematics, Physics, Computer Science/Informatics, Engineering, Economics, or a related field.
+  
+  
+5+ years of full-time experience as a data analyst, data scientist.
+  
+  
+5+ years of hands-on experience with SQL, spreadsheets, and R or Python.
+  
+  
+Strong experience building dashboards with BI or data visualization tools such as Tableau, Looker Studio, or Domo.
+  
+  
+Proven experience designing and analyzing statistical experiments or A/B tests.
+  
+  
+Strong communication, presentation, and storytelling skills, with a track record of influencing senior stakeholders.
+  
+  
+High curiosity and a genuine passion for data, analysis, and insights.
+  
+  
+Experience developing supervised or unsupervised models
+  
+  
+Experience with cloud platforms such as GCP, AWS, or Azure is a plus.",,https://id.indeed.com/cmp/Traveloka,https://d2q79iu7y748jz.cloudfront.net/s/_squarelogo/256x256/e17bdacd93d298b4601d675e7c1b986d,https://www.traveloka.com,Jakarta,11 to 50,,,,,4.5,49.0,,,Machine Learning Engineer,2026-12-01T16:51:04
+in-0085fdc7d39f3250,indeed,https://id.indeed.com/viewjob?jk=0085fdc7d39f3250,https://career.stickearn.com/jobs/8661371-geospatial-data-scientist,Geospatial Data Scientist,StickEarn,"Cempaka Putih Timur, JW, Indonesia",2026-11-15,fulltime,,,,,,False,,,,,"**Job Opportunity: Geospatial Data Scientist at StickEarn**
+
+**About StickEarn**
+
+StickEarn is one of Indonesia's leading Out-of-Home (OOH) advertising technology companies. Through products such as StickEarn, Playlog, and LYNX SSP, we help brands transform outdoor advertising through technology, data, and creativity, making campaigns more measurable, effective, and impactful.
+
+**About the Role**
+
+We are looking for a **Geospatial Data Scientist** to develop data-driven methodologies and analytical models for measuring advertising audiences, understanding human mobility, and optimizing OOH media planning. In this role, you will work with geographic, demographic, mobility, and advertising datasets to build reliable audience measurement methodologies, validate quantitative models, and translate complex data into actionable insights and media planning recommendations.
+
+**What You'll Do**
+
+* **OOH Audience Measurement:** Develop methodologies to estimate advertising audience metrics, including reach, impressions, frequency, audience duplication, and demographic profiles across different OOH formats.
+* **Geospatial & Mobility Analytics:** Analyze geographic, population, transportation, and human mobility datasets to understand audience distribution, movement patterns, and potential exposure to OOH advertising.
+* **Statistical Modeling & Validation:** Develop, test, and validate reproducible statistical or probabilistic models for audience estimation, population calibration, and extrapolation. Compare model outputs against benchmarks, assess performance across different geographic areas and inventory types, and document assumptions, limitations, and validation results.
+* **Media Planning & Optimization:** Translate analytical findings into recommendations for OOH media selection, location combinations, audience coverage, reach, and frequency based on campaign objectives.
+* **Location Intelligence:** Conduct catchment area analysis, spatial clustering, proximity analysis, points-of-interest (POI) analysis, and geographic segmentation to generate location-based insights.
+* **Measurement Framework & Research:** Establish sound measurement methodologies, evaluate data sources, document analytical approaches, and continuously improve the reliability and accuracy of audience estimates.
+* **Media Effectiveness Analysis:** Explore approaches to evaluate advertising exposure, incremental reach, footfall attribution, and campaign performance.
+* **Cross-functional Collaboration:** Work closely with Data Engineers, Data Analysts, Product Managers, and business stakeholders to develop, validate, and operationalize data-driven solutions. Communicate analytical findings and data limitations to support informed product and business decisions.
+
+**What We're Looking For**
+
+* Bachelor's degree (S1) in Statistics, Geography/GIS, Geomatics, Data Science, Transportation Engineering, or a related field, or equivalent practical experience.
+* 3+ years of experience in Data Science, Geospatial Analytics, Audience Measurement, Marketing Science, Quantitative Research, or a related field, with strong proficiency in Python and SQL.
+* Hands-on experience with geospatial analytics, including spatial joins, proximity analysis, geographic segmentation, and spatial data processing. Familiarity with tools such as GeoPandas, Shapely, PostGIS, QGIS, or H3.
+* Strong understanding of statistics, probability, sampling, regression, and quantitative model development and validation.
+* Experience working with geographic, demographic, consumer, mobility, or location-based datasets to generate actionable insights.
+* Demonstrated experience validating quantitative models or analytical methodologies against benchmarks or reference data, identifying potential bias and limitations, and translating validation results into practical recommendations.
+* Ability to assess data quality, explain uncertainty, document assumptions, and communicate analytical findings and limitations to both technical and non-technical stakeholders.
+* Strong analytical thinking, research, problem-solving, and cross-functional collaboration skills.
+* Familiarity with GPS/mobile location data, human mobility analysis, population calibration, survey weighting, or demographic attribution.
+* Exposure to machine learning, geospatial predictive modeling, location intelligence platforms, Indonesian geospatial data sources (e.g., BPS or OpenStreetMap), or cloud-based geospatial tools such as BigQuery GIS.
+* Experience in OOH/DOOH or media measurement, audience analytics, or media planning, with an understanding of metrics such as reach, impressions, frequency, GRP, or CPM would be an advantage.
+
+**What We Offer**
+
+* Flexibility with our hybrid working setup
+* Private insurance to keep you covered
+* Training budget & laptop ownership program to boost your productivity & growth
+* Competitive compensation package with yearly bonus
+* Flexible & anniversary leaves to support work-life balance and celebrate milestones
+
+If you're passionate about geospatial analytics, statistical modeling, and turning complex datasets into meaningful insights that shape the future of OOH advertising, we'd love to hear from you!
+
+**Join StickEarn and help us make outdoor advertising more measurable, intelligent, and impactful.**
+
+*Only shortlisted candidates will be contacted.*",,https://id.indeed.com/cmp/Stickearn,,,,,,,,,,,,,Machine Learning Engineer,2026-12-01T16:51:04
+in-e78bc38a7896c84d,indeed,https://id.indeed.com/viewjob?jk=e78bc38a7896c84d,https://jobs.smartrecruiters.com/Kataai/744000161410759-partnership-product-marketing-manager-full-time-remote-,"Partnership & Product Marketing Manager (Full-time, Remote)",Kata.ai,"Jakarta, JW, Indonesia",2026-11-13,fulltime,,,,,,False,,,,,"**Company Description**
+
+Kata.ai is an Indonesian Conversational Artificial Intelligence company with a focus on creating technology to enhance the understanding of human conversations, improving the way humans collaborate with machines. Kata.ai’s Natural Language Processing (NLP) technology powers MultiPurpose chatbots (virtual customer service / virtual friend) for major corporations in Indonesia across different kinds of industries such as Unilever (FMCG), Telkomsel (Telco), Bank BRI (Financial Services), and Alfamart (Retail).
+
+The company’s proprietary Kata Bot Platform can be leveraged to create feature-rich chatbots on top of Kata.ai’s robust and scalable AI technology platform, ensuring company of any size can easily build their own chatbot on any messaging platform. With this platform, it is now possible for the business to focus on designing engaging interaction for their customers, while Kata.ai handles all the technology aspects of the chatbots.
+
+Established in 2015, the company has become a trusted partner for major corporations such as Microsoft, Accenture, and Line. In 2020, the company received Series-B funding from TransPacific Technology Fund and MDI Venture.
+
+ **Job Description**
+
+To develop and execute strategic partnerships, product marketing initiatives, and go-to-market strategies for the company's AI products and solutions by identifying market opportunities, building strategic alliances, strengthening product positioning, and enabling commercial teams to drive revenue growth, market penetration, and sustainable business expansion.
+
+ **Qualifications**
+
+**Experience**
+
+* Minimum 5–7 years of professional experience in Strategic Partnerships, Business Development, Product Marketing, Go-to-Market Strategy, or related commercial roles.  
+  Experience working in the technology industry, particularly AI, SaaS, cloud computing, enterprise software, or digital solutions.
+* Proven track record in developing and managing strategic partnerships, technology alliances, or ecosystem collaborations.
+* Experience in developing and executing product marketing strategies, product launches, and go-to-market initiatives.
+* Experience engaging with enterprise clients, technology partners, system integrators, and senior-level stakeholders.
+* Demonstrated ability to translate technology capabilities into business opportunities, commercial propositions, and measurable market outcomes.
+* Experience working in B2B and/or B2G environments is highly preferred.
+* Experience in managing cross-functional projects and driving initiatives from strategy development through execution.
+
+**Qualifications & Education :**
+
+* Bachelor's degree (S1) in Business Administration, Marketing, Management, Information Technology, Communication, or other relevant fields.
+* Master's degree (S2) in Business, Management, Marketing, Technology Management, or related disciplines is an advantage.
+* Strong understanding of B2B business models, enterprise technology ecosystems, and commercial strategies.
+* Familiarity with AI, Applied AI, SaaS, cloud computing, digital transformation, and enterprise technology solutions is highly preferred.
+
+**Technical Skills :**
+
+* Understanding of Artificial Intelligence (AI), Generative AI, Large Language Models (LLMs), AI Agents, and enterprise AI applications.
+* Familiarity with SaaS business models, cloud infrastructure, API-based solutions, and enterprise software ecosystems.
+* Knowledge of product marketing frameworks, including product positioning, value proposition development, market segmentation, and go-to-market strategy.
+* Ability to conduct market research, competitive analysis, industry mapping, and business opportunity assessments.
+* Proficiency in developing business proposals, partnership decks, product presentations, commercial proposals, and strategic business plans.
+* Familiarity with CRM platforms, sales pipeline management, project management tools, and data analysis tools.
+* Proficiency in Microsoft Office / Google Workspace, particularly PowerPoint / Slides and Excel / Sheets.
+
+**Skills & Competencies :**
+
+* Strategic Thinking: Ability to develop partnership strategies, identify market opportunities, and translate business objectives into actionable initiatives.
+* Business Acumen: Strong understanding of B2B commercial models, revenue generation, business development, and enterprise sales cycles.
+* Strategic Negotiation: Ability to establish, manage, and negotiate strategic partnerships with senior stakeholders and external business partners.
+* Relationship Management: Excellent stakeholder management and relationship-building capabilities across internal and external ecosystems.
+* Product Marketing: Ability to develop product positioning, value propositions, messaging, and go-to-market strategies.
+* Communication & Presentation: Strong verbal and written communication skills, with the ability to communicate complex technology solutions into clear business value.
+* Analytical & Problem-Solving: Ability to analyze market trends, business opportunities, competitive landscapes, and commercial performance.
+* Cross-functional Collaboration: Ability to work effectively with Sales, Product, Engineering, Marketing, and Executive Management teams.
+* Ownership & Execution: Proactive, results-oriented, and capable of managing multiple strategic initiatives independently.
+
+**What We Offer**
+
+* Health & medical insurance
+* Annual leave & paid time off
+* Remote working arrangement
+* Collective leave (*cuti bersama*) that does not deduct from your annual leave
+
+ **Additional Information**
+
+**We value a flexible working hour for our employees.**
+
+**The most important is we provide a learning experience in Conversational AI Industry.**",,https://id.indeed.com/cmp/Kata.ai,https://d2q79iu7y748jz.cloudfront.net/s/_squarelogo/256x256/7e91bb5fa316e2db6eb261c2924fc937,,,,,,,,,,,,Machine Learning Engineer,2026-12-01T16:51:04
+in-6ec8f90cb676772f,indeed,https://id.indeed.com/viewjob?jk=6ec8f90cb676772f,https://lawencon.kantorku.id/data-scientist-48?source=indeed,Data Scientist,PT Lawencon Internasional,"Jakarta, JW, Indonesia",2026-11-12,fulltime,,,,,,False,,,,,"**Responsibilities**  
+
+* Handle, process, and analyze credit-related data to support credit risk assessment and modeling.
+* Develop, build, and enhance credit risk models using statistical and machine learning techniques.
+* Perform data exploration, data cleansing, feature engineering, and variable selection for credit risk modeling.
+* Conduct model performance evaluation, validation, and backtesting.
+* Monitor model performance and recommend improvements to ensure model accuracy and reliability.
+* Collaborate with business and risk management teams to deliver data-driven solutions.
+* Develop and deploy model APIs to support integration with business systems.
+* Prepare technical documentation and present model development results and analytical insights.
+
+ **Requirements**  
+
+* Minimum 5 years of experience in Data Science, preferably within banking, financial services, or fintech industries.
+* Proven experience in handling and analyzing credit data.
+* Proven experience in developing and building Credit Risk Models.
+* Intermediate to Advanced proficiency in R/Python and SQL.
+* Strong understanding of statistical modeling, machine learning, and predictive modeling techniques.
+* Experience in conducting model backtesting and performance validation is a plus.
+* Experience in developing and deploying model APIs is a plus.
+* Familiarity with credit bureau data and SLIK OJK is a plus.
+* Strong analytical thinking, problem-solving, and communication skills.
+
+ **About PT Lawencon Internasional**
+
+We are a rapid-growth and highly innovative IT company based in South Jakarta. We are looking for talented and motivated candidates to be part of our team.Our employees are youthfully enthusiatic and highly passionate about advancement in Information Technology. Thus, we invite you to futher develop your professional expertise and join us in our path to become the chosen software provider in business enterprise application. Contact us immediately.",,https://id.indeed.com/cmp/PT-Lawencon-Internasional,,,,,,,,,5.0,1.0,,,Machine Learning Engineer,2026-12-01T16:51:04
+in-636f132da64ac710,indeed,https://id.indeed.com/viewjob?jk=636f132da64ac710,https://apply.workable.com/j/C3C4B9D9FD,Risk Analytics Sr Analyst,PT Amartha Mikro Fintek,"Jakarta, JW, Indonesia",2026-11-12,fulltime,,,,,,False,,,,,"Amartha is a technology company focused on creating shared prosperity by developing digital financial solutions for the grassroots economy. Founded in 2010 as a microfinance institution, Amartha connects rural, women-led micro-enterprises with affordable capital. Amartha is expanding as a tech company, building a microfinance ecosystem that connects to the growing digital economy through capital, investment, and payment services. By boosting the competitiveness of micro and small entrepreneurs, Amartha empowers women-led MSMEs, creates jobs, and fosters inclusive economic growth.
+
+**About the team**
+
+Amartha is actively expanding its digital risk management team as part of our strategic commitment to digital transformation in 2025. We aim to enhance our capabilities in managing digital lending risks to support the growth of our digital financial product portfolio. To that end, we are seeking a highly skilled Risk Analytics Senior Analyst to join our team. This role will be instrumental in supporting risk management strategies for our digital lending platforms by developing robust forecasting models. The ideal candidate will contribute to ensuring that we continue delivering secure, data-driven, and effective financial solutions to our customers.
+
+**Roles and Responsibilities**
+
+* + Risk Modeling & Analysis – Develop, implement, and improve statistical and predictive models to assess credit risk, predict default probabilities, and measure portfolio risk.
+  + Data Analysis & Insights – Analyze large datasets to identify risk patterns, trends, and potential early warning indicators. Perform data extraction, transformation, and feature engineering to improve model accuracy.
+  + Portfolio Monitoring – Monitor lending portfolio performance, assess risk trends, and identify potential credit quality issues through data analysis and predictive insights.
+  + Model Validation & Scenario Analysis – Conduct model testing, back-testing, and performance evaluation. Perform scenario and sensitivity analysis to assess the impact of economic changes and portfolio factors on credit risk.
+  + Cross-functional Collaboration & Governance – Work closely with Risk Strategy, Product, Data, and Technology teams to translate analytical findings into actionable risk strategies. Ensure proper model documentation, governance, regulatory compliance, and reporting.
+
+  
+**Requirements**  
+
+* Minimum 7+ years of relevant experience in risk modeling, credit analytics, or a similar quantitative risk role.
+* Bachelor’s or Master’s degree in Statistics, Mathematics, Data Science, Economics, Finance, or a related quantitative field.
+* Strong proficiency in statistical modeling and machine learning techniques (e.g., logistic regression, random forest, etc.).
+* Solid understanding of credit risk principles, including PD/LGD modeling (IFRS9, PSAK71), and portfolio risk management.
+* Ability to design, validate, and optimize models based on business goals and risk appetite.
+* ⁠Have analytical skills (moderate to advanced level using SQL) especially on forecast analysis, risk performance.
+* Experience in digital lending, consumer finance, or fintech risk environments is highly desirable.
+* SQL and Python skill is required.
+* Fluent in both Bahasa Indonesia and English.
+
+*At Amartha, we are dedicated to creating a workplace that celebrates diversity, ensures equity, and fosters inclusion. We believe that diverse perspectives—shaped by factors such as gender, age, race, ethnicity, education, culture, and life experiences—drive innovation and growth.*
+
+*We actively welcome individuals from all backgrounds to join us in building an environment where everyone feels respected, valued, and empowered. Our commitment is to provide equal opportunities and foster a sense of belonging that enables our employees to thrive and make meaningful contributions.*",,https://id.indeed.com/cmp/PT-Amartha-Mikro-Fintek-1,,,,,,,,,,,,,Machine Learning Engineer,2026-12-01T16:51:04
+in-81a49e55adc1d8c7,indeed,https://id.indeed.com/viewjob?jk=81a49e55adc1d8c7,,SME Task Creator – different sectors - Indonesia,DataForce by TransPerfect,Indonesia,2026-11-11,contract,,,,,,False,,,,,"**Work Location:** Remote in Indonesia
+
+**Engagement model:** Independent Contractor/Freelance
+
+**Project start:** November 2026
+
+**Estimated project duration:** until end of 2026
+
+**Estimated workload:** up to 20 hours in total
+
+**Required Languages:** English
+
+**About the Role**
+
+We are looking for experienced professionals and subject-matter experts to contribute to an AI training and evaluation project focused on the creation of realistic professional knowledge-based tasks.
+
+The ideal candidate has hands-on experience and understands how real workplace assignments are completed in the following sectors:
+
+* Data, Business & BI Analysts
+* Product Manager, Business Operations, Project/PMO & Managers
+* Financial Analysis, Investment, Banking, Finance & Risk Professionals
+* Designers, Creative Producers & Prototypers
+* Sales, Account Managers & Business Development
+* Arts, Entertainment, Literature, Beauty, Fitness, Sports, Current Events, etc.
+* Human Resources, Finance, Education, Economics, Marketing/Sales
+* Statistics, Computer Science, Engineering
+* Law, Medicine, Data Science, Coding
+
+The ideal candidate is also comfortable using modern LLM tools such as ChatGPT, Claude, Gemini, or similar platforms.
+
+**What You’ll Do**
+
+* Develop realistic professional task scenarios based on your work experience in different roles within the above-mentioned sectors.
+* Create and review supporting business materials such as spreadsheets, reports, presentations, documents, datasets, or other occupation-specific files.
+
+**Requirements**
+
+* Bachelor’s degree or equivalent professional qualification, where appropriate.
+* Minimum 3 years of relevant professional work experience in an applicable role within the above-mentioned sectors.
+* Be located in Indonesia
+* Strong practical knowledge of workflows, tools, terminology, standards, and deliverables used in your profession.
+* Have experience using tools such as ChatGPT, Claude, Gemini, or similar AI tools.
+* Strong analytical and problem-solving skills.
+* Experience working with multiple documents, data sources, reports, spreadsheets, presentations, or similar professional materials.
+* Strong written English (all the project related task creation will be done in English)
+* High attention to detail and ability to produce accurate, internally consistent work.
+* Ability to distinguish realistic professional work from overly simplified or artificial scenarios.
+* Experience creating, reviewing, validating, auditing, or quality-checking professional work is a plus.
+* Experience developing training materials, case studies, or professional assessments is a plus.
+
+DataForce by TransPerfect is part of the TransPerfect family of companies, the world’s largest provider of language and technology solutions for global business, with offices in more than 100 cities worldwide.
+
+We offer high-quality data for Human-Machine Interaction to some of the most prestigious technology companies in the world. Our department focuses on gathering, enriching and processing data for Machine Learning in different AI domains.
+
+To learn more about DataForce please visit us at https://www.transperfect.com/dataforce.
+
+Work Location: Remote",,https://id.indeed.com/cmp/Dataforce-By-Transperfect,,,,,,,,,3.4,13.0,,,Machine Learning Engineer,2026-12-01T16:51:04
+in-0621ff8e288afea8,indeed,https://id.indeed.com/viewjob?jk=0621ff8e288afea8,https://careers.thalesgroup.com/global/en/job/TGPTGWGLOBALR0346818EXTERNALENGLOBAL/AI-Engineer-IS-IT-International?utm_source=indeed&utm_medium=phenom-feeds,AI Engineer – IS/IT International,Thales,"Jakarta, JW, Indonesia",2026-11-03,fulltime,,,,,,False,,,,,"Location: Jakarta, Indonesia
+
+Thales is a global technology leader trusted by governments, institutions, and enterprises to tackle their most demanding challenges. From quantum applications and artificial intelligence to cybersecurity and 6G innovation, our solutions empower critical decisions rooted in human intelligence. Operating at the forefront of aerospace and space, cybersecurity and digital identity, we’re driven by a mission to build a future we can all trust.
+
+Thales has been present in the Republic of Indonesia for 45 years in the defence, aerospace and space domains, delivering a wide range of civil and defence solutions that highlight our strong commitment to working with the Indonesian government and local stakeholders. In recent years, our innovative solutions in air traffic management systems and telecom satellites have further strengthened our presence in the country alongside our digital portfolio of solutions such as biometrics, data protection and cybersecurity now serving the needs of diverse customers in civil sectors.
+
+**Key Responsibilities**
+
+**1. AI Solution Development & Deployment**
+
+* Design, develop, test, and deploy AI applications, including generative AI assistants, knowledge search solutions, workflow automation, and machine learning use cases.
+* Translate business requirements into technical designs and working solutions, from proof of concept through production deployment.
+* Integrate AI solutions with enterprise applications, approved AI platforms, APIs, and business data sources.
+* Implement evaluation methods to assess accuracy, relevance, reliability, and business suitability.
+* Develop reusable components and deployment practices that support adoption across regions.
+
+**2. Business Engagement & Value Delivery**
+
+* Work with business stakeholders to identify challenges and assess where AI can deliver practical benefits.
+* Evaluate use cases based on business value, feasibility, data readiness, cost, and risk.
+* Define success criteria and track outcomes such as time saved, improved quality, adoption, and operational efficiency.
+* Support demonstrations, user testing, training, and adoption.
+* Act as an accessible IS/IT partner, helping business teams navigate AI opportunities and use approved capabilities.
+
+**3. IS/IT AI Vision & Regional Roadmap**
+
+* Contribute to a shared AI vision and roadmap for AMEWA, Asia, and India.
+* Assess existing initiatives, capabilities, and business needs across the three regions.
+* Identify opportunities to reuse solutions, share knowledge, and coordinate related initiatives.
+* Align regional delivery with Group AI strategy, architecture, and approved platforms.
+* Collaborate with the AI Champions program to communicate business needs and connect them with relevant Group capabilities.
+
+**4. Production Operations & Continuous Improvement**
+
+* Monitor deployed AI solutions for availability, performance, output quality, usage, and cost.
+* Troubleshoot incidents and maintain reliable integrations and data flows.
+* Implement version control, automated testing, and CI/CD practices for AI applications.
+* Establish operational documentation, support procedures, and clear ownership before production release.
+* Improve solutions based on user feedback, evaluation results, and changing business requirements.
+
+**5. Security, Governance & Knowledge Sharing**
+
+* Work with cybersecurity, data protection, architecture, and relevant governance teams throughout delivery.
+* Apply appropriate access controls, data handling practices, human oversight, and safeguards against misuse.
+* Document solution designs, data dependencies, evaluation results, limitations, and operating procedures.
+* Share practical guidance and reusable approaches with IS/IT colleagues and business teams.
+
+**Requirements Technical Skills**
+
+**Must Have**
+
+* Strong proficiency in Python and software engineering practices.
+* Hands-on experience developing AI or machine learning applications and deploying them into production.
+* Practical experience with large language models, prompt design, retrieval-augmented generation (RAG), embeddings, and vector search.
+* Experience integrating applications through REST APIs and connecting AI solutions to enterprise data sources.
+* Experience with cloud platforms, preferably Microsoft Azure and enterprise AI services.
+* Solid understanding of SQL, data preparation, and data quality.
+* Experience with Git-based source control, automated testing, and CI/CD pipelines.
+* Understanding of AI evaluation, monitoring, security, and responsible AI principles.
+* Ability to assess trade-offs between solution quality, latency, scalability, and cost.
+
+**Nice to Have**
+
+* Experience with Azure AI services, Azure Machine Learning, or comparable enterprise AI platforms.
+* Familiarity with Microsoft 365, Power Platform, and enterprise AI assistant capabilities.
+* Experience with containerization, infrastructure automation, and MLOps or LLMOps practices.
+* Experience with document processing, enterprise knowledge management, or workflow automation.
+* Familiarity with ITSM platforms such as ServiceNow and delivery tools such as Jira and GitLab.
+
+**Soft Skills**
+
+* Strong analytical and problem-solving skills, with a practical focus on business outcomes.
+* Ability to explain AI capabilities, limitations, and technical choices to nontechnical stakeholders.
+* Excellent communication and stakeholder management skills.
+* Ability to work independently and collaborate across functions, cultures, and time zones.
+* Sound judgment when balancing innovation, operational reliability, and security.
+* A continuous learning mindset and willingness to share knowledge.
+* Professional fluency in English; French is a plus.
+
+**Education / Experience**
+
+* Bachelor’s degree in Computer Science, Artificial Intelligence, Data Science, Software Engineering, or a related field.
+* At least 3 years of relevant experience in software engineering, AI/ML engineering, or a related role, including hands-on AI solution delivery.
+* Experience taking solutions from business requirements and prototyping through deployment and operational support.
+* Experience working with business stakeholders to deliver measurable improvements.
+* Experience working in Agile delivery environments.
+* Experience collaborating in multinational organizations, preferably across multiple regions.
+
+At Thales, we’re committed to fostering a workplace where respect, trust, collaboration, and passion drive everything we do. Here, you’ll feel empowered to bring your best self, thrive in a supportive culture, and love the work you do. Join us, and be part of a team reimagining technology to create solutions that truly make a difference – for a safer, greener, and more inclusive world.",,https://id.indeed.com/cmp/Thales,https://d2q79iu7y748jz.cloudfront.net/s/_squarelogo/256x256/cb7cd4ed538015d391f0f28490b9b08b,https://www.thalesgroup.com,Paris,"10,000+",more than $10B (USD),"Thales is a global technology leader with more than 77,000 employees on five continents, investing in digital and 'deep tech' innovations to build a future we can all trust.",,,3.9,2893.0,,,Machine Learning Engineer,2026-12-01T16:51:04
+in-9f24a0a3967ff387,indeed,https://id.indeed.com/viewjob?jk=9f24a0a3967ff387,https://valmet.wd103.myworkdayjobs.com/en-US/External/job/Pekanbaru/Service-Technician-FC_R61097,Service Technician FC,Valmet,"Pekanbaru, SM, Indonesia",2026-11-03,fulltime,,,,,,False,,,,,"**Drive Operational Excellence as a Service Technician**
+========================================================
+
+  
+
+**Are you looking for a next step or a kick-start to your professional career?** Join us as a Service Technician and play a hands-on role in supporting Valve and Services operations. In this position, you will work with workshop equipment, mechanical maintenance, and assembly activities while helping ensure production specifications, schedules, quality standards, cost targets, and waste reduction goals are achieved. You will contribute directly to safe and efficient operations in a local manufacturing environment, solving day-to-day challenges that require practical analysis and sound judgment. This is an opportunity to develop your expertise, work independently, and support the success of critical flow control solutions.
+
+  
+
+**Your responsibilities**
+-------------------------
+
+* Operate workshop machines and equipment safely and according to established instructions for Valve and Services operations.
+* Support manufacturing activities in line with production specifications, schedules, quality standards, volume targets, cost objectives, and waste reduction requirements.
+* Load materials into workshop machines efficiently to maintain workflow and productivity.
+* Pack, sort, organize, and move raw materials and finished products as required.
+* Collect, segregate, and dispose of production waste in accordance with company waste-handling and recycling procedures.
+* Clean workshop equipment and maintain work areas to meet health, safety, and housekeeping standards.
+* Perform mechanical maintenance activities for rollers and other equipment.
+* Carry out assembly work and workshop-related tasks to support operational requirements.
+* Assist in training and supporting less experienced employees when needed.
+Complete other duties assigned by the Workshop Supervisor.  
+
+  
+
+**Expectations from you**
+-------------------------
+
+* Diploma (D3) in Mechanical Engineering.
+* 3–5 years of relevant experience with broad knowledge of operational procedures and workshop tools.
+* Fresh graduates with a Mechanical Engineering background are also welcome to apply.
+* Experience in the pulp and paper industry is considered an advantage.
+* Ability to work independently and complete assigned tasks with limited supervision.
+* Strong understanding of work instructions, operational procedures, and safety requirements.
+* Ability to meet production specifications, schedules, quality standards, and cost targets.
+* Physical strength and willingness to perform hands-on workshop work.
+* Strong analytical approach to resolving non-routine operational challenges.
+Willingness to work in Pekanbaru.  
+
+  
+
+**To succeed in this role**
+---------------------------
+
+Success in this role requires hands-on mechanical and workshop experience, a strong commitment to safety and quality standards, and the ability to work independently while meeting operational targets. You will need practical problem-solving skills to analyze and address non-routine challenges, along with the flexibility to support maintenance, assembly, and production activities across the workshop environment.
+
+  
+
+We also expect you to align with Valmet’s Leadership Principles—practical behaviors that guide how we lead, collaborate, and succeed together:
+
+* **Take accountability** – Act with ownership, set clear expectations, and follow through
+* **Lead with courage** – Champion change, try bold ideas, and learn quickly
+* **Build on trust** – Listen to understand, be open, and create psychological safety
+* **Collaborate for growth** – Work across boundaries, value diverse perspectives, and focus on customer value
+
+  
+
+**We offer**
+------------
+
+You will join Valmet’s Flow Control business line, a global leader in flow control solutions and services. Our team supports customers across industries including oil and gas refining, pulp, paper and bioproducts, chemicals, and other process industries. Known for quality, reliability, and safety, we deliver valve and valve automation technologies that help customers operate efficiently and effectively. In this role, you will contribute to workshop operations that support these critical solutions while working alongside experienced professionals in a collaborative environment.
+
+  
+
+Valmet offers an inspiring and challenging position with an excellent opportunity to contribute to our success. Our international and team-oriented environment encourages innovation and continuous development. We value employees who thrive in a dynamic setting and provide opportunities for learning, growth, and professional development.
+
+  
+
+**When everything works together**
+----------------------------------
+
+*Valmet is where the best talent from a wide variety of backgrounds comes together. We work together with our customers throughout the entire lifecycle, delivering cutting-edge technologies and services as well as mission-critical automation and flow control solutions. Backed by more than 225 years of industrial experience and a global team of over 19,000 professionals close to customers; we are uniquely positioned to transform industries toward a regenerative tomorrow.*
+
+*At Valmet, diversity of thought drives innovation. We are committed to a respectful and inclusive environment, where people can be themselves and are supported to contribute at their best. We welcome applicants from all backgrounds and make hiring decisions based on skills, experience, and potential, never on personal characteristics such as gender, gender identity, age, ethnicity, nationality, disability, neurodiversity, religion, sexual orientation, or political views.*
+
+  
+
+*Join the team – and lead the way with us!*
+
+  
+
+*www.valmet.com/careers*",,https://id.indeed.com/cmp/Valmet,https://d2q79iu7y748jz.cloudfront.net/s/_squarelogo/256x256/81312cd0d451652bea78dac202a6854c,https://www.valmet.com/,Espoo,"10,000+",,"We work together with our customers throughout the entire lifecycle, delivering cutting-edge technologies and services as well as mission-critical automation and flow control solutions.",,,3.7,169.0,,,Machine Learning Engineer,2026-12-01T16:51:04
+in-ec846201617e1829,indeed,https://id.indeed.com/viewjob?jk=ec846201617e1829,https://valmet.wd103.myworkdayjobs.com/en-US/External/job/Cikarang/Mechanical-Maintenance_R61286,Mechanical Maintenance ( Roll Grinder),Valmet,"Karawang, JW, Indonesia",2026-11-03,fulltime,,,,,,False,,,,,"**Shape Production Excellence as a Workshop Machinist**
+=======================================================
+
+  
+
+Are you passionate about precision manufacturing and machine operations? Join a hands-on role where your work directly impacts safety, quality, efficiency, and reliable production performance. You will operate and maintain workshop machinery, manufacture and repair components to established standards, and help ensure products are delivered according to production schedules, quality requirements, and operational targets. This is an opportunity to apply your technical expertise, contribute to continuous operational excellence, and support a safe and productive workshop environment.
+
+  
+
+**Your responsibilities**
+-------------------------
+
+* Operate machines and production equipment safely and according to established procedures and standards.
+* Manufacture and repair components in line with production specifications, schedules, quality standards, and operational targets.
+* Load materials into production machines efficiently to support smooth workflow and productivity.
+* Remove, sort, and pack raw materials and finished products accurately and safely.
+* Maintain a safe working environment by collecting and disposing of waste according to recycling and waste-management procedures.
+* Clean machinery, equipment, and work areas to meet health, safety, and operational requirements.
+* Perform lathe operations, roll grinding activities, and basic mechanical maintenance tasks.
+* Monitor machine condition and maintain machinery and process equipment in reliable working order.
+* Ensure built-in quality at every stage of the manufacturing process and perform all work to high quality standards.
+Follow Quality, Health, Safety, Environmental, and company management system requirements while supporting the Workshop Supervisor and Manager with assigned tasks.  
+
+  
+
+**Expectations from you**
+-------------------------
+
+* Associate Degree (Diploma) in a Technical or Engineering field with a minimum of 2 years of relevant experience, or a Bachelor's Degree in a Technical or Engineering field.
+* Broad knowledge of workshop operations, machinery, production processes, and maintenance practices.
+* Ability to read and understand technical drawings.
+* Basic knowledge of machine maintenance.
+* Familiarity with measurement devices and inspection tools.
+* Computer literacy in MS Office; knowledge of CAD/CAM software is an advantage.
+* Ability to communicate in English.
+* Strong communication skills and willingness to learn.
+* Open-minded approach with a collaborative team-player mindset and commitment to excellence.
+Willingness to work in shifts.  
+
+  
+
+**To succeed in this role**
+---------------------------
+
+Success in this role requires a strong commitment to safety, quality, and operational efficiency in every task you perform. You bring practical experience operating workshop machinery, an understanding of technical drawings and measurement equipment, and the ability to maintain machinery in reliable working condition. You are comfortable working under limited supervision, solving non-routine challenges through analysis, and supporting and guiding less experienced colleagues while consistently delivering work to established standards.
+
+  
+
+We also expect you to align with Valmet’s Leadership Principles—practical behaviors that guide how we lead, collaborate, and succeed together:
+
+* Take accountability – Act with ownership, set clear expectations, and follow through
+* Lead with courage – Champion change, try bold ideas, and learn quickly
+* Build on trust – Listen to understand, be open, and create psychological safety
+Collaborate for growth – Work across boundaries, value diverse perspectives, and focus on customer value  
+
+  
+
+**We offer**
+------------
+
+You will join a workshop environment focused on safe, high-quality, and efficient manufacturing operations. The team is responsible for machine operation, component manufacturing and repair, equipment maintenance, product quality, and adherence to health, safety, environmental, and operational standards. Working closely with the Workshop Supervisor and fellow team members, you will contribute to reliable production performance while helping maintain workshop equipment and processes in optimal condition. The role offers opportunities to expand your technical capabilities across machining, roll grinding, mechanical maintenance, and production operations. You will also have the opportunity to share your knowledge by supporting and assisting less experienced colleagues.
+
+  
+
+Valmet offers an inspiring and challenging position with opportunities for professional growth and development. We value our employees and provide modern tools, learning opportunities, and a collaborative work environment where individuals can contribute and succeed together.
+
+  
+
+**When everything works together**
+----------------------------------
+
+*Valmet is where the best talent from a wide variety of backgrounds comes together. We work together with our customers throughout the entire lifecycle, delivering cutting-edge technologies and services as well as mission-critical automation and flow control solutions. Backed by more than 225 years of industrial experience and a global team of over 19,000 professionals close to customers; we are uniquely positioned to transform industries toward a regenerative tomorrow.*
+
+  
+
+*At Valmet, diversity of thought drives innovation. We are committed to a respectful and inclusive environment, where people can be themselves and are supported to contribute at their best. We welcome applicants from all backgrounds and make hiring decisions based on skills, experience, and potential, never on personal characteristics such as gender, gender identity, age, ethnicity, nationality, disability, neurodiversity, religion, sexual orientation, or political views.*
+
+  
+
+*Join the team – and lead the way with us!*
+
+  
+
+*www.valmet.com/careers*",,https://id.indeed.com/cmp/Valmet,https://d2q79iu7y748jz.cloudfront.net/s/_squarelogo/256x256/81312cd0d451652bea78dac202a6854c,https://www.valmet.com/,Espoo,"10,000+",,"We work together with our customers throughout the entire lifecycle, delivering cutting-edge technologies and services as well as mission-critical automation and flow control solutions.",,,3.7,169.0,,,Machine Learning Engineer,2026-12-01T16:51:04
+in-9fed119567723d8e,indeed,https://id.indeed.com/viewjob?jk=9fed119567723d8e,,IT Project Manager (Junior),PT Asia Leader Unlimited,"Jakarta, JW, Indonesia",2026-11-02,,direct_data,monthly,14000000.0,17000000.0,IDR,False,,,,,"* Pendidikan minimal S1 Teknik Informatika, Sistem Informasi, Ilmu Komputer, atau bidang terkait.
+* Memiliki pengalaman kerja minimal 1–2 tahun sebagai IT Project Manager (Junior)
+* Memimpin dan mengelola proyek pengembangan solusi Artificial Intelligence (AI), Machine Learning (ML), Generative AI, dan Digital Transformation dari tahap perencanaan hingga implementasi.
+* Menyusun dan mengelola Project Charter, Project Plan, timeline, budget, resource plan, serta risk register untuk memastikan proyek berjalan sesuai target.
+* Berkolaborasi dengan Product Owner, Business Analyst, Data Scientist, AI Engineer, Data Engineer, Software Developer, dan stakeholder bisnis dalam menentukan kebutuhan serta prioritas proyek.
+* Memastikan seluruh hasil pekerjaan proyek memenuhi standar kualitas, keamanan, dan kepatuhan perusahaan.
+* Mengelola komunikasi dan hubungan dengan stakeholder internal maupun eksternal, termasuk vendor, partner teknologi, dan manajemen.
+* Menyusun laporan perkembangan proyek secara berkala kepada Steering Committee, Executive Management, dan stakeholder terkait.
+* Memastikan solusi AI yang dikembangkan sesuai dengan kebutuhan bisnis, regulasi perusahaan, dan prinsip Responsible AI Governance.
+* Melakukan evaluasi setelah implementasi proyek (Post Implementation Review) serta mengidentifikasi lesson learned untuk meningkatkan proses dan pelaksanaan proyek berikutnya.
+
+**Kualifikasi:**
+
+* Menguasai framework Agile seperti scrum, kanban, SAFe (Scaled Agile Framework) dan Lean Agile Practices.
+* Memiliki pengalaman sebagai Scrum Master, Product Owner, atau Agile Project Manager menjadi nilai tambah.
+* Memahami siklus pengembangan perangkat lunak (SDLC) dan DevOps Lifecycle.
+* Berpengalaman menggunakan tools manajemen proyek Jira, Confluence, Azure DevOps, Microsoft Project dan Trello / Asana.
+* Memahami konsep Artificial Intelligence (AI), Machine Learning (ML), dan Generative AI.
+* Memiliki pengalaman memimpin implementasi salah satu atau lebih teknologi seperti AI Chatbot, Large Language Models (LLM), Predictive Analytics, Computer Vision, Natural Language Processing (NLP) dan Intelligent Automation.
+* Memahami proses AI Project Lifecycle seperti Data Collection, Data Preparation, Model Training, Model Validation, Deployment dan Monitoring & Continuous Improvement.
+* Memahami integrasi AI dengan platform cloud seperti Microsoft Azure AI Services, Azure OpenAI, AWS AI/ML Services dan Google Cloud AI.
+* Memiliki kemampuan dalam penyusunan seperti Project Charter, Business Requirement Document (BRD), Functional Specification, Project Plan, Risk Register dan Project Status Report.
+* Berpengalaman mengelola proyek dengan anggaran dan tim lintas fungsi (Cross Functional Team).
+* Memahami manajemen risiko, kualitas, perubahan (Change Management), serta tata kelola proyek IT.
+* Memiliki kemampuan stakeholder management dan executive reporting yang baik.
+* Memahami prinsip keamanan informasi, data privacy, dan AI Governance.
+
+Education:
+
+* S1 (Preferred)
+
+Experience:
+
+* Project Manager: 1 year (Preferred)
+
+Location:
+
+* Jakarta (Preferred)
+
+Work Location: In person",,,,,,,,,,,,,,,Machine Learning Engineer,2026-12-01T16:51:04
+in-39e28ae58c56081d,indeed,https://id.indeed.com/viewjob?jk=39e28ae58c56081d,https://bithealth.kantorku.id/senior-ai-engineer-1?source=indeed,Senior AI Engineer (Jogja),BitHealth,"Tangerang, JW, Indonesia",2026-11-02,fulltime,,,,,,False,,,,,"**Responsibilities**  
+
+* Design and implement scalable machine learning models for real-world applications (e.g., NLP, computer vision, recommendation systems)
+* Lead end-to-end AI solution development: data preprocessing, model training, evaluation, deployment, and monitoring
+* Collaborate with cross-functional teams including Data Science, Product, and Engineering to integrate AI into products
+* Research and prototype new algorithms and techniques to solve complex problems
+* Optimize models for performance, accuracy, and efficiency in production environments
+* Mentor and guide junior AI engineers and data scientists
+* Stay current with the latest AI trends, tools, and technologies
+
+  
+**Requirements**  
+
+* Bachelor's or Master's degree in Computer Science, AI, Machine Learning, or related field (PhD preferred)
+* 5+ years of experience in AI/ML or software engineering with a strong portfolio of deployed models
+* Proficiency in Python and ML frameworks (e.g., TensorFlow, PyTorch, Scikit-learn)
+* Deep understanding of supervised, unsupervised, and reinforcement learning techniques
+* Experience with cloud platforms (AWS, Azure, GCP) and MLOps tools (e.g., MLflow, Kubeflow)
+* Strong knowledge of data structures, algorithms, and software engineering principles
+* Excellent problem-solving, communication, and leadership skills
+
+  
+**About BitHealth**
+
+BitHealth is the digital health solution provider company in Indonesia that specializes in digital health technology and transformation partner to healthcare organization.
+
+Established since 2020, we will continue on developing various breakthroughs which could escalate the effectiveness and efficiency of our health industry in the future.
+
+Our Vision is to be the Indonesia Largest Digital Services Provider in Healthcare with the Mission to help our clients transforming patient experience, operation excellence, and clinical outcome through innovative digital technology.",,https://id.indeed.com/cmp/Bithealth,,,,,,,,,,,,,Machine Learning Engineer,2026-12-01T16:51:04
+in-89a480685efdf6ab,indeed,https://id.indeed.com/viewjob?jk=89a480685efdf6ab,https://kredivo-group.breezy.hr/p/80630addffcc-associate-product-manager-data?source=indeed,Associate Product Manager - Data,Kredivo Group,"Jakarta, JW, Indonesia",2026-10-28,fulltime,,,,,,False,,,,,"We are seeking an Associate Product Manager (APM) who is eager to take on new challenges in product management, particularly in managing third-party data and working with external vendors. This role requires a combination of analytical thinking, technical knowledge, and strong collaboration and communication skills to work effectively with both internal teams and external partners.
+
+**About the Job**
+
+  
+
+* Stakeholder Collaboration: Work closely with internal teams (Engineering, Data Scientists, Machine Learning Engineers) and external teams to communicate product requirements and ensure alignment on goals, timelines, and deliverables across all stakeholders.
+* Product Development: Drive end-to-end product development from idea initiation, drafting product requirements, and leading grooming sessions to defining key projects milestones.
+* Data Analysis: Define and monitor key metrics to evaluate product performance and identify areas for improvement.
+
+  
+  
+
+**About you**
+
+**Must-Have**
+
+* Bachelor's degree or equivalent, preferably in Computer Science, Information Systems, or a related field.
+* Minimum of 1 year of experience in product management or project management.
+* Strong analytical skills; experience with data analysis; SQL & Python is preferred.
+* Excellent communication skills and the ability to work effectively in a team-oriented environment.
+* Proficient in English, both written and verbal.
+
+  
+
+**Nice to Have**
+
+* Experience in fintech, SaaS, startups, or the financial industry.
+* Cloud/microservices understanding
+* AI/ML product experiences
+* Involvement in application or system development projects.
+
+  
+
+#LI-AL1",,https://id.indeed.com/cmp/Kredivo-Group,,,,,,,,,4.0,1.0,,,Machine Learning Engineer,2026-12-01T16:51:04
+in-2d808203502aae67,indeed,https://id.indeed.com/viewjob?jk=2d808203502aae67,https://careers.ioh.co.id/job/ML-Ops-Engineers/61019544/,ML Ops Engineers,Indosat,Indonesia,2026-10-27,,,,,,,False,,,,,"Date: Nov 25, 2026
+
+**ML Ops Engineers**
+====================
+
+Description:
+
+**Role Overview**
+-----------------
+
+As a Senior AI/MLOps Engineer specializing in ML Pipeline & Platform Engineering, you will play a pivotal role in scaling Indosat Ooredoo Hutchison's AI and data intelligence capabilities across our digital ecosystem. In this role, you will be responsible for the end-to-end design, automation, and operational management of high-throughput machine learning pipelines and cloud platform environments on Google Cloud Platform (GCP). You will empower data scientists and AI engineers by building robust CI/CD deployment automation, optimizing high-scale BigQuery workflows, enforcing zero-trust platform security guardrails, and supporting emerging Agentic AI platform integrations to accelerate Indonesia's digital transformation.
+
+  
+
+Key Responsibilities
+
+  
+
+* Architect and Operate ML Pipelines: Design, build, compile, and maintain enterprise-grade Kubeflow Pipelines (KFP) and Vertex AI Pipelines for automated training, evaluation, continuous batch inference, and automated retraining.
+* Optimize High-Scale Data Workflows: Engineer and optimize large-scale BigQuery data extraction, partitioned and clustered dataset transformations, and automated data pipelines handling multi-million row operational datasets.
+* Drive Platform Provisioning & Governance: Review Architectural Requirement Specifications (ARS) and execute infrastructure provisioning across GCP services (Vertex AI, BigQuery, Cloud Run, Cloud Spanner, Cloud Storage, and GKE).
+* Enforce Platform Security & Guardrails: Implement least-privileged Identity & Access Management (IAM), per-pipeline service account bindings, and VPC Service Controls (VPC-SC) perimeters to prevent unauthorized data access and egress leaks.
+* Champion Blast Radius Governance: Conduct comprehensive pre-deployment verification checklists for IAM policies, dependencies, and external partner integrations to guarantee zero service disruption.
+* Standardize CI/CD Automation: Build and maintain reusable GitLab CI/CD runner pipelines for pipeline compilation, automated testing, container image packaging, and progressive environment promotion.
+* Secure AI Tooling & Developer Harnesses: Establish security guardrails and governance policies for internal AI tooling, CLI assistants, and IDE developer harnesses, ensuring secret isolation, token sanitization, and auditability.
+* Support Emerging Agentic AI Integrations: Enable operational runtime configurations and backend service connectivity for Agentic AI frameworks, Model Context Protocol (MCP) integrations, and conversational agent deployments.
+* Lead Technical Problem Resolution: Troubleshoot complex container dependency builds, private package repository configurations (Google Artifact Registry), and runtime environment discrepancies across Workbench and Cloud Build runners.
+* Foster Cross-Functional Collaboration: Partner closely with Data Governance, Cloud Operations, Enterprise Security, and external technology partners to ensure platform compliance, high availability, and rapid time-to-market.
+
+**Qualification**
+-----------------
+
+Professional Experience & Technical Qualifications
+
+  
+
+* Education: Bachelor's or Master's degree in Computer Science, Information Technology, Computer Engineering, Data Science, or a related technical discipline.
+* Experience: Minimum 5+ years of total experience in software, data, or ML engineering, with at least 3+ years of dedicated hands-on experience in MLOps, DataOps, or DevOps within enterprise production environments.
+* Cloud & Big Data Mastery:
+  + Deep operational expertise with Google Cloud Platform, specifically Vertex AI, BigQuery, Cloud Storage, IAM, and VPC Service Controls.
+  + Strong experience in BigQuery performance tuning, partitioning, clustering, and stored procedures.
+* ML Pipeline & Orchestration:
+  + Proven track record of designing, building, compiling, and monitoring production Kubeflow Pipelines (KFP) or Vertex AI Pipelines.
+  + Deep familiarity with model registry workflows, artifact versioning, and lifecycle management.
+* Programming & Automation:
+  + Expert-level proficiency in Python, including object-oriented programming, packaging, data structures, and cloud SDK integrations.
+  + Strong foundation in Linux environments and shell scripting.
+* DevOps & CI/CD Tooling:
+  + Hands-on expertise building enterprise CI/CD workflows using GitLab CI/CD, Docker containerization, Helm, and GitOps methodologies.
+  + Experience managing private package repositories using Google Artifact Registry.
+* Security & Governance Acumen:
+  + Practical experience securing day-to-day engineering AI harnesses, managing service account tokens, and implementing Data Loss Prevention (DLP) best practices.
+* Certifications:
+  + Google Cloud Certified Professional Machine Learning Engineer (Preferred / Nice to have).
+  + Google Cloud Certified Professional Data Engineer (Preferred / Nice to have).
+  + Google Cloud Certified Professional Cloud Architect (Preferred / Nice to have).
+* Value-Add / Bonus Qualifications:
+  + Experience with Agentic AI engineering frameworks (Google ADK, LangGraph, AutoGen, CrewAI, or MCP servers).
+  + Familiarity with RAG evaluation frameworks (such as Ragas or DeepEval) and vector databases.
+  + Exposure to Cloud Spanner, Redis/Memorystore, or GraphDB integrations.
+
+Behavioral Competencies
+
+  
+
+* Problem-Solving Agility: Exceptional analytical and diagnostic skills with the ability to resolve complex infrastructure, pipeline, and security challenges under fast-paced operational conditions.
+* Proactive Ownership Mindset: High sense of accountability, initiative, and drive to transform operational lessons into scalable, automated standards.
+* Collaborative Communication: Strong communication and interpersonal skills to collaborate effectively across multidisciplinary squads, data science teams, and vendor partners.
+* Continuous Learning & Adaptability: Eagerness to stay ahead of the curve in emerging MLOps practices, GenAI platform engineering, and modern cloud technologies.
+
+Location:
+ID
+
+Level:
+
+Employment Status:
+
+Department: Group Data Analytics & AI",,https://id.indeed.com/cmp/Indosat,,http://www.indosat.org,"Jl Medan Merdeka Barat No Jakarta Pusat1, Jakarta, Indonesia",,,,,,4.1,8.0,,,Machine Learning Engineer,2026-12-01T16:51:04
+in-144592d303cea5f7,indeed,https://id.indeed.com/viewjob?jk=144592d303cea5f7,https://jobs.dsm-firmenich.com/careers/job/562949978794897?hl=en_US&domain=dsm.com,Automation Engineer,dsm-firmenich,"Jakarta, JW, Indonesia",2026-10-26,fulltime,,,,,,False,,,,,"**Job title – Automation Engineer**
+
+**Location – Karawang, Jakarta**
+
+The Automation Engineer is responsible for designing, developing, and maintaining automated systems and control processes to improve manufacturing efficiency, quality, and safety. This role involves programming PLCs, troubleshooting automation issues, and collaborating with cross-functional teams to implement innovative solutions.
+
+This function will be reporting to the Engineering & Maintenance Manager and will be based at our office at Karawang.
+
+**Key Responsibilities:**
+
+* Follows and implement Health, Safety & Environment policies/procedures, Food safety and Quality, including GMP if applicable
+* Design, program, and troubleshoot PLC, HMI, and SCADA systems
+* Develop and implement automation solutions for production lines and equipment
+* Analyze production processes to identify opportunities for automation and optimization
+* Maintain documentation for control systems, wiring diagrams, and software
+* Participate in commissioning and validation of new automated systems
+
+**We offer**
+
+  
+
+* Unique career paths across health, nutrition and beauty – explore what drives you and get the support to make it happen
+* A chance to impact millions of consumers every day – sustainability embedded in all we do
+* A science led company, cutting edge research and creativity everywhere – from biotech breakthroughs to sustainability game-changers, you’ll work on what’s next
+* Growth that keeps up with you – you join an industry leader that will develop your expertise and leadership
+* A culture that lifts you up – with collaborative teams, shared wins, and people who cheer each other on
+* A community where your voice matters – it is essential to serve our customers well
+
+**You bring:**
+
+* Bachelor’s degree in Electrical Engineering, Mechatronics, Automation, or related field
+* 2+ years of experience in industrial automation or control systems
+* Proficient in PLC programming (e.g., Siemens, Allen-Bradley, Omron)
+* Experience with HMI/SCADA systems (e.g., WinCC, FactoryTalk, iFIX)
+* Knowledge of industrial networks (Ethernet/IP, Profibus, Modbus)
+* Familiarity with safety systems (e.g., SIL, machine guarding)
+
+**About dsm-firmenich**
+
+At dsm-firmenich, we don’t just meet expectations – we go beyond them.
+
+Join our global team powered by science, creativity, and a shared purpose: to bring progress to life.
+
+From elevating health to making fortified food and sustainable skincare, the impact of your work here will be felt by millions – every single day. Whether it’s fragrance that helps you focus, alternative meat that’s better for the planet, or reducing sugar without losing flavor, this is where you help shape the future of nutrition, health, and beauty for everyone, everywhere.
+
+And while you’re making a difference, we’ll make sure you’re growing too. With learning that never stops, a culture that lifts you up and the freedom to move across businesses, teams, and borders. Your voice matters here. And your ideas? They’re essential to our future.
+
+Because real progress only happens when we **go beyond, together.**
+
+**Inclusion, belonging and equal opportunity statement**
+
+At dsm-firmenich, we believe being a force for good starts with the way we treat each other. When people feel supported, included, and free to be themselves, they do their best work – and that’s exactly the kind of culture we’re building. A place where opportunity is truly equal, authenticity is celebrated, and everyone has the chance to grow, contribute, and feel they belong.
+
+We’re proud to be an equal opportunity employer, and we’re serious about making our hiring process as fair and inclusive as possible. From inclusive language and diverse interview panels to thoughtful sourcing, we’re committed to reflecting the world we serve.
+
+We welcome candidates from all backgrounds — no matter your gender, ethnicity, sexual orientation, or anything else that makes you, you.
+
+And if you have a disability or need any support through the application process, we’re here to help – just let us know what you need, and we’ll do everything we can to make it work.
+
+**Agency statement**
+
+We’re managing this search directly at dsm-firmenich. If you’re applying as an individual, we’d love to hear from you. We’re not accepting agency submissions or proposals involving fees or commissions for this role.",,https://id.indeed.com/cmp/Dsm--firmenich-1,https://d2q79iu7y748jz.cloudfront.net/s/_squarelogo/256x256/1bc9731ee6872392e8319f73d723a53a,https://www.dsm-firmenich.com,Maastricht,"10,000+",more than $10B (USD),"We’re a Swiss-Dutch company with many curious, committed people across almost 60 countries. At dsm-firmenich, we go beyond to create what’s next – for people, for progress, and for the planet.",,,3.7,936.0,,,Machine Learning Engineer,2026-12-01T16:51:04
+in-c32392b10b58a068,indeed,https://id.indeed.com/viewjob?jk=c32392b10b58a068,https://apply.workable.com/j/04E1246376,AI Lead,TechConnect GmbH,"Jakarta, JW, Indonesia",2026-10-23,,,,,,,False,,,,,"* The AI Lead is responsible for defining and executing the organization’s artificial intelligence strategy, ensuring AI initiatives align with business objectives, digital transformation priorities, and measurable value creation. The role identifies high-impact use cases and translates them into scalable AI-driven solutions across business functions.
+* This position leads the end-to-end AI lifecycle, including use case identification, data strategy alignment, model development oversight, deployment governance, and performance monitoring. It ensures AI solutions are secure, ethical, compliant, and integrated with enterprise architecture and operational systems.
+* Strategically, the AI Lead drives innovation by embedding advanced analytics, machine learning, and automation capabilities into core business processes. The role builds internal AI capabilities, establishes governance frameworks for responsible AI adoption, and positions artificial intelligence as a competitive differentiator that enhances efficiency, decision-making, and long-term organizational growth.
+
+ **Requirements**
+
+* Current Role: AI Lead / Head of AI)Experience: 10–15 years total; 5–8+ years leading AI/Data teams with proven enterprise-scale delivery across multiple business units/industries
+* Education: Bachelor’s in Computer Science / Engineering / Data Science; MBA or equivalent business exposure preferred; cloud/AI certifications (AWS/Azure/GCP) advantageous
+* Track Record: Delivered measurable AI impact (EBITDA uplift, cost optimization), scaled cross-business use cases, built AI platforms/CoE, and driven adoption at C-level
+* Leadership & Governance: Strong stakeholder influence (C-suite), with hands-on experience in AI governance, risk, compliance, and building high-performing AI teams and ecosystems",,https://id.indeed.com/cmp/Techconnect-Gmbh,https://d2q79iu7y748jz.cloudfront.net/s/_squarelogo/256x256/2ecaa677a47cfd35b66faadf16117552,http://www.techconnect.de,"Headquarter & Engineering Center - 
+Parkring 15 - 85748 Garching b. München",51 to 200,$25M to $100M (USD),"TechConnect ist Teil einer Technologierevolution. Wir entwickeln, integrieren, testen, analysieren und beraten.",,,3.4,5.0,,,Machine Learning Engineer,2026-12-01T16:51:04
+in-afba06b226eb80ec,indeed,https://id.indeed.com/viewjob?jk=afba06b226eb80ec,https://apply.workable.com/j/27B27331FB,AI Platform Engineer,TechConnect GmbH,"Jakarta, JW, Indonesia",2026-10-23,,,,,,,False,,,,,"* The AI Platform Engineer is responsible for designing, building, and maintaining the scalable infrastructure and tooling that enable efficient development, deployment, and monitoring of AI and machine learning solutions across the enterprise.
+
+* This role develops and manages end-to-end AI platforms, including data pipelines, model training environments, MLOps frameworks, CI/CD automation, containerization, cloud infrastructure, and monitoring systems. It ensures reliability, scalability, security, and performance optimization of AI workloads while aligning with enterprise architecture and governance standards.
+
+* Strategically, the AI Platform Engineer accelerates AI adoption by providing standardized, reusable, and production-ready environments that reduce time-to-market for AI initiatives. The role strengthens operational stability, model lifecycle governance, and cross-team collaboration—ensuring AI capabilities are sustainable, secure, and enterprise-grade
+
+ **Requirements**
+
+* Experience (YoE): 6–10 years total; 3–5+ years in AI platform / MLOps within large-scale environments
+* Education: Bachelor’s in Computer Science / Engineering / Data; cloud or DevOps certifications (AWS/Azure/GCP) preferred
+* Project Exposure: Led end-to-end AI platform builds (data pipelines, ML deployment, CI/CD, monitoring) with production-scale impact
+* Company Coverage: Experience in large enterprises, tech companies, or consulting with multi-business / regional exposure
+* Delivery Scope & Scale: Proven track record supporting multiple AI use cases, high data volumes, and enterprise-grade systems",,https://id.indeed.com/cmp/Techconnect-Gmbh,https://d2q79iu7y748jz.cloudfront.net/s/_squarelogo/256x256/2ecaa677a47cfd35b66faadf16117552,http://www.techconnect.de,"Headquarter & Engineering Center - 
+Parkring 15 - 85748 Garching b. München",51 to 200,$25M to $100M (USD),"TechConnect ist Teil einer Technologierevolution. Wir entwickeln, integrieren, testen, analysieren und beraten.",,,3.4,5.0,,,Machine Learning Engineer,2026-12-01T16:51:04
+in-e2ebb1cc80e139e5,indeed,https://id.indeed.com/viewjob?jk=e2ebb1cc80e139e5,https://jsv3.recruitics.com/redirect?rx_cid=3493&rx_jobId=60358_1003&rx_url=https%3A%2F%2Fcareers.bcg.com%2Fglobal%2Fen%2Fjob%2FBCG1US60358EXTERNALENGLOBAL%2FProject-Leader-to-Principal-Technology-Digital-Advantage-Practice%3Frx_a%3D0%26rx_c%3D%26rx_ch%3Djobp4p%26rx_group%3D129838%26rx_id%3D6d509033-ce35-11f1-8afb-fdef2b0b6e36%26rx_job%3D60358_1003%26rx_medium%3Dcpc%26rx_product%3Dprogrammatic-ppc%252Ccore%26rx_r%3Dnone%26rx_source%3Dindeed%26rx_ts%3D20261201T080409Z%26rx_vp%3Dcpc%26utm_campaign%3Dglobal_other-jobs%26utm_medium%3Dglobal_organic%26utm_source%3Djobboard_indeed,"Project Leader to Principal, Technology & Digital Advantage Practice",Boston Consulting Group,"Jakarta, JW, Indonesia",2026-10-23,fulltime,,,,,,False,,,,,"**Locations**: Singapore | Kuala Lumpur | Bangkok | Jakarta
+
+Who We Are
+
+Boston Consulting Group partners with leaders in business and society to tackle their most important challenges and capture their greatest opportunities. BCG was the pioneer in business strategy when it was founded in 1963. Today, we help clients with total transformation-inspiring complex change, enabling organizations to grow, building competitive advantage, and driving bottom-line impact.To succeed, organizations must blend digital and human capabilities. Our diverse, global teams bring deep industry and functional expertise and a range of perspectives to spark change. BCG delivers solutions through leading-edge management consulting along with technology and design, corporate and digital ventures-and business purpose. We work in a uniquely collaborative model across the firm and throughout all levels of the client organization, generating results that allow our clients to thrive.
+
+**Practice Area**
+
+BCG’s Tech and Digital practice area focuses on helping clients deliver competitive advantage and business superior performance through the use of data, technology and digital. Tech and Digital is the fastest growing practice at BCG and at the heart of the strategic impact we have with our clients. Our consultants and experts globally work across all industries and provide deep experience and expertise across a number of topics including Digital Transformation, Data & Digital Platforms, AI at Scale, Agile, Cybersecurity and Digitizing the Tech Function. Our Tech and Digital offer encompasses tech experts across BCG and Platinion, providing seamless multidisciplinary solutions to our clients.
+
+What You'll Do
+
+As a Project Leader/Principal at BCG, you will lead end-to-end AI and digital transformation engagements, helping organizations reinvent business models, transform operating models, and unlock new sources of value. Working with senior clients and multidisciplinary teams, you will drive AI-first transformation from strategy through implementation, scaling, and measurable business impact.
+
+Your responsibilities will include:
+
+* **AI Transformation and Strategy:** Lead the development of end-to-end AI strategies and transformation roadmaps, shaping AI-first operating models, identifying value creation opportunities, and defining strategic priorities to drive enterprise-wide transformation and business impact.
+
+* **Emerging Technologies:** Advise clients on opportunities across generative AI, agentic AI, cloud, and other emerging technologies to accelerate innovation and business transformation.
+
+* **Customer Centricity:**Reinvent customer experiences through AI-powered personalization, customer insights, journey redesign, and digital solutions.
+
+* **Data, AI, and Analytics:** Identify, develop, and scale AI, machine learning, and advanced analytics solutions to unlock business value and improve performance.
+
+* **New Ways of Working:** Drive AI-first ways of working (WOW), operating models (OPM), and product development lifecycles (PDLC) to reinvent workflows, accelerate innovation, and improve productivity.
+
+* **Technology Function Transformation:** Redesign technology functions and engineering capabilities to enable AI-first operations, improve efficiency, and accelerate technology delivery.
+
+What You'll Bring
+
+* At least 6 years of professional consulting experience, with a proven track record of leading multidisciplinary teams and successfully delivering complex, end-to-end AI and digital transformation engagements in a consulting environment.
+
+* Deep expertise in AI strategy, operating model transformation, or AI value delivery, with demonstrated business impact.
+
+* Strong ability to build trusted senior client relationships and align teams around strategic priorities.
+
+* Advanced analytical and problem-solving skills to develop actionable business recommendations.
+
+* Excellent communication skills, translating complex technology concepts for technical and nontechnical audiences.
+
+Who You'll Work With
+
+You will collaborate with BCG consulting teams and multidisciplinary digital specialists, including engineers, architects, and data scientists, to address complex client challenges and deliver impactful digital transformation solutions. Working alongside senior clients and BCG leadership, you will build trusted relationships and bring together diverse perspectives and expertise to drive meaningful outcomes. You will also collaborate with colleagues across regional and global BCG teams, contributing to an inclusive environment built on teamwork, knowledge sharing, and continuous learning.
+
+Additional info
+
+What Can A Career At BCG Offer You?
+
+* An opportunity to innovate and change: We have a legacy of developing deep insights and game-changing ideas and our case teams take ideas from all levels in order to deliver breakthrough insights to our clients
+* Training and mentoring: We embed mentorship and apprenticeship throughout your time at BCG. You will have a support system of career development advisors, the guidance of project leaders, and partnership with your colleagues and teammates at every turn
+* A collaborative approach: You will join a growing team of talented individuals, operating and learning from people with a diverse and broad set of backgrounds
+
+Boston Consulting Group is an Equal Opportunity Employer. All qualified applicants will receive consideration for employment without regard to race, color, age, religion, sex, sexual orientation, gender identity / expression, national origin, disability, protected veteran status, or any other characteristic protected under national, provincial, or local law, where applicable, and those with criminal histories will be considered in a manner consistent with applicable state and local laws.",,https://id.indeed.com/cmp/Boston-Consulting-Group,https://d2q79iu7y748jz.cloudfront.net/s/_squarelogo/256x256/3288c00628b61c03619f52ba9230fa71,https://on.bcg.com/glassdoor?,"Boston, MA","10,000+",more than $10B (USD),"Boston Consulting Group (BCG) is a global management consulting firm with 100+ offices around the world. Our diverse, global teams are passionate about unlocking potential and making change happen.",,,4.2,540.0,,,Machine Learning Engineer,2026-12-01T16:51:04
+in-ce9ad67124596681,indeed,https://id.indeed.com/viewjob?jk=ce9ad67124596681,https://jobs.lever.co/payjoy/f61918c9-08b0-4730-ae22-25f0bcac9916,Sales Operations Analyst Hybrid — Full-Time Jakarta,PayJoy,"Jakarta, JW, Indonesia",2026-10-20,fulltime,,,,,,False,,,,,"**About PayJoy**
+
+PayJoy, a Public Benefit Corporation, is a mission-first credit provider dedicated to helping under-served customers in emerging markets to achieve financial stability and success. Our patented technology for secured credit provides an on-ramp for new customers to enter the credit system. Through PayJoy’s point-of-sale financing and card offerings, customers gain access to a modern quality of life. PayJoy’s credit also allows our customers to seize opportunities as micro-entrepreneurs, and acts as insurance for tough times. Through our cutting-edge machine learning, data science, and anti-fraud AI, we have served over 18 million customers as of 2025 while achieving solid profitability for sustainable growth.
+
+**This role**
+
+  
+
+The Sales Ops Analyst - Jakarta is the execution engine behind PayJoy Indonesia's sales operating model. Where the Commercial team designs pilots, rollouts, and process changes, this role involves getting them into the field: running pilot logistics, standing up and maintaining sales tooling, documenting and enforcing SOPs, and keeping partner and customer acquisition workflows running without friction. This is a hands-on, execution-heavy role. You will take a defined test design and be responsible for the operational reality of running it, coordinating field teams, tracking data quality, maintaining the tools reps and promoters touch daily, and flagging what's breaking before it becomes a bigger problem. This position reports to the Commercial Analyst and will have a direct hand in scaling PayJoy Indonesia's sales force effectiveness as the team grows.
+
+### **Responsibilities**
+
+* Execute pilot and rollout logistics designed by the Commercial team — coordinating store/merchant selection lists, field team briefings, timeline tracking, and on-the-ground issue resolution;
+* Own day-to-day administration of sales and incentive tooling (e.g. Zoho or other CRM tools, commission/incentive tracking platforms), including user setup, data hygiene, and recurring report generation;
+* Document, maintain, train, and enforce standard operating procedures for sales, promoter, and partner-facing processes;
+* Support partner and customer acquisition workflows end-to-end — from lead intake and routing through onboarding — identifying and fixing operational bottlenecks;
+* Monitor pilot and rollout data quality in real time, flagging anomalies or field execution issues to the Commercial Analyst;
+* Coordinate cross-functionally with Promoter Ops, FinOps, and Product to keep field-facing processes and tools running smoothly;
+* Produce recurring operational reports (e.g. pilot progress, tool usage, SOP compliance) for the Commercial team;
+* Escalate systemic issues (tooling gaps, process breakdowns, training gaps) with enough evidence to inform the next design decision, rather than solving them in isolation.
+
+### **Qualifications**
+
+* Aligned with PayJoy’s principles and culture;
+* 3-5 years of experience in sales operations, business operations, or a data/analytics-adjacent role; experience in fintech, lending, or a high-volume field sales environment is a plus;
+* Comfortable owning the operational and administrative side of sales tools (CRM, incentive/commission tracking platforms, dashboarding tools) — configuring, maintaining data hygiene, and building reports, even without prior ownership of tool strategy;
+* Process-oriented: able to write, maintain, and enforce SOPs, and to spot where a process is breaking down before it shows up in the numbers;
+* Working knowledge of SQL and BI tools (Hex, Power BI, Looker, Tableau, or similar) sufficient to pull and sanity-check your own data; advanced modeling is not required;
+* Strong Excel/Google Sheets skills;
+* Exceptional communication and coordination skills, capable of working with field teams, promoters, and merchant partners in Bahasa Indonesia and English;
+* Willing to work on-site in Jakarta and to travel to field/market locations as pilots require;
+* Bachelor’s degree in Business Administration, Industrial Engineering, Finance, or a related field;
+* Must be detail-oriented and comfortable in a fast-paced, ambiguous, early-stage environment;
+* Startup or field operations experience is a plus.
+
+### **Benefits**
+
+* 100% Company Funded : Private Health Insurance for employee and immediate family
+* 20 days vacation
+* Phone finance, headphone, home office equipment and wellness perks.
+* USD$2,000 annual co-working travel benefit
+* USD$2,000 annual professional development benefit
+* USD$500 annual wellness benefit
+
+PayJoy is proud to be an Equal Employment Opportunity employer and we welcome and encourage people of all backgrounds. We do not discriminate based upon race, religion, color, national origin, gender (including pregnancy, childbirth, or related medical conditions), sexual orientation, gender identity, gender expression, age, status as a protected veteran, status as an individual with a disability, or other applicable legally protected characteristics.
+
+**PayJoy Principles**
+
+Finance for the next billion \* Ownership \* Break Through Walls \* Live Communication \* Transparency & Directness \* Focus on Scale \* Work-Life Balance \* Embrace Diversity \* Speed \* Active Listening
+
+We may use artificial intelligence (AI) tools to support parts of the hiring process, such as reviewing applications, analyzing resumes, or assessing responses and identifying potential inconsistencies or verification signals in application materials based on available information. These tools assist our recruitment team but do not replace human judgment. Final hiring decisions are ultimately made by humans. If you would like more information about how your data is processed, please contact us.",,https://id.indeed.com/cmp/Payjoy,https://d2q79iu7y748jz.cloudfront.net/s/_squarelogo/256x256/6ae7820067840d1723a864e7a5894b18,http://www.payjoy.com,San Francisco,11 to 50,,,,,3.5,76.0,,,Machine Learning Engineer,2026-12-01T16:51:04
+in-e523a9c33b734244,indeed,https://id.indeed.com/viewjob?jk=e523a9c33b734244,https://careers.cisco.com/global/en/job/2028176,Commercial Account Manager (Indonesian Market),Cisco,"Jakarta, JW, Indonesia",2026-10-19,fulltime,,,,,,False,,,,,"Join us as we pursue our disruptive new vision to make machine data accessible, usable and valuable to everyone. We are a company filled with people who are passionate about our product and seek to deliver the best experience for our customers. At Splunk, we’re committed to our work, customers, having fun and most importantly to each other’s success. Learn more about Splunk careers and how you can become a part of our journey!Role: Do you have measurable track record in building, managing, and delivering high performing sales results within Commercial/Enterprise Customers? Are you passionate about new technologies, and looking to join a fast-growing, dynamic organization?We are hiring a Commercial Account Manager, to join our expanding team. You will play a key role driving a significant share of revenue for Splunk within the Commercial Market working closely with our Partners across the Indonesian region.Responsibilities:
+  
+
+* Consistently deliver aggressive license, support and service revenue targets – dedication to the number and to deadlines.
+* Non Named Account penetration, account planning and opportunity management.
+* Negotiate favourable pricing and business terms with large commercial enterprises by selling value and return on investment.
+* Effective use of Sales Engineering, in-house and partner services resources, and our sales methodology and processes.
+* Work with partners for maximum effectiveness
+* Collaborate with both international and domestic colleagues to expand deal size and value to the customer.
+* Good corporate citizen – two-way flow of relevant information; work as a team for the most efficient use and deployment of resources.
+* Provide timely and insightful input back to other corporate functions, particularly product management and marketing.
+
+**Requirements:**  
+
+* Extensive, +6 years experience of direct New Business Account Management, selling into Commercial and selling with/& through Channel Partners in Indonesia is essential.
+* Very comfortable in the “C” suite: you have a record of closing six and seven figure software licensing deals. You have the ability to grow and scale upward with the company; first line management experience a plus.
+* Strong executive presence and polish, with extraordinary management, interpersonal, written and presentation skills.
+* Thrives in a dynamic, fast-growing, rapidly changing environment while being able to work independently and remotely from other members of your team and corporate.
+* Relevant software industry experience in any of the following: IT systems, enterprise or infrastructure management, application development and management, security, and/or analytics.
+* Track record of success and knowledge with prospects and customers in the defined territory.
+* Passion: Our customers are very passionate about Splunk and we want the same from our reps. We believe that you should be passionate about the projects you work on.
+* Desire to Learn and Adapt: You will constantly be learning new areas and new technologies.
+* Experience in using CRM systems (Salesforce.com).
+
+Why Cisco?
+  
+  
+At Cisco, we’re revolutionizing how data and infrastructure connect and protect organizations in the AI era – and beyond. We’ve been innovating fearlessly for 40 years to create solutions that power how humans and technology work together across the physical and digital worlds. These solutions provide customers with unparalleled security, visibility, and insights across the entire digital footprint.
+  
+Fueled by the depth and breadth of our technology, we experiment and create meaningful solutions. Add to that our worldwide network of doers and experts, and you’ll see that the opportunities to grow and build are limitless. We work as a team, collaborating with empathy to make really big things happen on a global scale. Because our solutions are everywhere, our impact is everywhere.
+  
+We are Cisco, and our power starts with you.",,https://id.indeed.com/cmp/Cisco,https://d2q79iu7y748jz.cloudfront.net/s/_squarelogo/256x256/6bbb92c37d8935479e9d5f18032b42ba,http://www.cisco.com,"San Jose, CA","10,000+",more than $10B (USD),Our Purpose at Cisco is to Power an Inclusive Future for All. We do that by revolutionizing how data and infrastructure securely connect and protect organizations in the AI era – and beyond.,,,4.1,6659.0,,,Machine Learning Engineer,2026-12-01T16:51:04

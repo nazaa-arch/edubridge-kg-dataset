@@ -1,0 +1,99 @@
+skill_name,n_jobs
+SQL,146
+Python,138
+Kecerdasan Buatan,135
+Statistika,125
+Analitik Data,110
+Business Intelligence,101
+Dashboard,100
+Machine Learning,91
+Microsoft Excel,88
+Deployment Model/Aplikasi,77
+Power BI,75
+REST API,69
+Cloud Computing,67
+Basis Data,66
+Visualisasi Data,63
+Generative AI / LLM,62
+Tata Kelola Data,56
+Pelaporan / Reporting,56
+Pemrograman,55
+Optimasi,54
+Data Pipeline,51
+ETL / ELT,50
+Tableau,49
+Software Engineering,45
+Data Storytelling,44
+Git,43
+AWS,42
+Google Cloud,40
+CI/CD,37
+Pemodelan Data,37
+Looker,37
+LangChain,37
+Data Wrangling / Cleaning,35
+Azure,35
+Data Warehouse,32
+RAG,31
+Struktur Data dan Algoritma,30
+Docker,29
+TensorFlow,29
+JavaScript,28
+PyTorch,26
+Big Data,25
+Scikit-learn,25
+Analisis Deret Waktu,24
+Keamanan & Privasi Data,22
+BigQuery,21
+MLOps,21
+Probabilitas,21
+Metabase / Superset,19
+Analitika Bisnis,19
+Linux,19
+Apache Spark,18
+Airflow,17
+NLP,15
+Regresi,15
+Data Mining,14
+NoSQL,14
+Evaluasi Model,14
+Feature Engineering,14
+Hadoop,13
+Kubernetes,13
+R,13
+Java,12
+Computer Vision,12
+Data Lake,11
+Kafka,11
+Klasifikasi,11
+Snowflake,10
+Clustering,10
+Deteksi Anomali,9
+Komputasi Paralel,8
+Infrastructure as Code,8
+C/C++,7
+Deep Learning,7
+Shell/Bash,7
+Pengendalian Mutu Statistik,7
+dbt,6
+Databricks,6
+Pengujian Hipotesis,6
+XGBoost,6
+Eksplorasi Data (EDA),5
+Jaringan Komputer,5
+Statistika Bayesian,5
+Redshift,4
+Simulasi,4
+Sistem Pendukung Keputusan,3
+Scala,3
+Hugging Face / Transformers,3
+Internet of Things,3
+Analisis Spasial,2
+Teknik Sampling,2
+Pemrograman Berorientasi Objek,2
+SAS/SPSS,2
+Perancangan Eksperimen,2
+Reinforcement Learning,2
+Ekonometrika,1
+MATLAB,1
+Sistem Rekomendasi,1

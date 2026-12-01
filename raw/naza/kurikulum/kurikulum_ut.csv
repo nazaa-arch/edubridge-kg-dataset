@@ -1,0 +1,44 @@
+code,name,sks,semester,elektif_bintang
+MATA4110,Kalkulus I,3.0,1.0,False
+SATS4121,Metode Statistik I,3.0,1.0,False
+STDA4101,Pengantar Sains Data,3.0,1.0,False
+MSIM4304,Dasar Infrastruktur TI,2.0,1.0,False
+MSIM4101,Pengantar Sistem Informasi,3.0,1.0,False
+MKWN4108,Bahasa Indonesia,2.0,1.0,False
+SATS4221,Pengantar Probabilitas,3.0,2.0,False
+SATS4410,Pengantar Statistika Matematis I,3.0,2.0,False
+MSIM4206,Basis Data,3.0,2.0,False
+MATA4112,Aljabar Linear Elementer I,2.0,2.0,False
+MSIM4202,Struktur Data,3.0,2.0,False
+MSIM4203,Algoritma dan Pemrograman,3.0,2.0,False
+STDA4201,Basis Data NoSQL,3.0,3.0,False
+SATS4312,Model Linear Terapan,3.0,3.0,False
+MSIM4403,Data Mining,3.0,3.0,False
+STDA4202,Analitik Big Data,3.0,3.0,False
+STDA4203,Pengantar Kecerdasan Artifisial,3.0,3.0,False
+MSIM4103,Logika Informatika,3.0,3.0,False
+MKWN4109,Pendidikan Kewarganegaraan,2.0,4.0,True
+STIK4243,Analisis Runtun Waktu,3.0,4.0,True
+STIK4242,Metode Statistika Multivariat,3.0,4.0,True
+MKDI4202,Belajar di Era Digital,3.0,4.0,True
+STDA4204,Machine Learning,3.0,4.0,True
+MKDI4201,Bahasa Inggris,3.0,4.0,True
+MKDI4203,Kewirausahaan di Era Digital,3.0,4.0,True
+STSI4406,Manajemen Proyek Sistem Informasi,2.0,5.0,True
+STIK4352,Inferensi Bayesian,3.0,5.0,True
+EMBS4433,E-Business,3.0,5.0,True
+STAG4121,Manajemen Agribisnis,3.0,5.0,True
+ESPA4110,Pengantar Ekonomi Makro,3.0,5.0,True
+STSI4207,Sistem Informasi Manajemen,3.0,5.0,True
+STIK4113,Pengumpulan dan Penyajian Data,3.0,5.0,True
+MSIM4312,Metodologi Penelitian,3.0,6.0,False
+STDA4302,Platform Sains Data dan Kecerdasan Artifisial,2.0,6.0,True
+STSI4202,Rekayasa Perangkat Lunak,3.0,6.0,True
+STPL4211,Sistem Informasi Perencanaan,3.0,6.0,True
+STSI4310,Keamanan Jaringan,3.0,6.0,True
+STSI4301,Sistem Pendukung Keputusan,3.0,6.0,True
+MKKI4301,Pemberdayaan Masyarakat,3.0,6.0,True
+STDA4301,Solusi TI untuk Masyarakat Pilihan (Pilih Salah Satu),,,True
+STDA4401,Pengantar Teknologi Blockchain,3.0,7.0,True
+STDA4402,Pengantar Teknologi Cloud,2.0,7.0,True
+MKWN4110,Pancasila,2.0,7.0,True

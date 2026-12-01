@@ -1,0 +1,228 @@
+[
+ {
+  "code": "SD25-31007",
+  "slug": "sd25-31007",
+  "id": "Pergudangan Data",
+  "en": "Data Warehousing",
+  "semester": 5,
+  "lecture": 2,
+  "lab": 1,
+  "credits": 3,
+  "group": "IP",
+  "elective": false,
+  "hasPage": true,
+  "outcomes": [
+   {
+    "code": "CPL-7",
+    "description": "Mampu mengidentifikasi masalah pada domain spesifik, mempersiapkan data, menganalisis data skala besar dan menginterpretasikannya, serta membangun dan menerapkan model data ke dalam lingkungan operasional."
+   },
+   {
+    "code": "CPL-9",
+    "description": "Mampu merancang dan mengimplementasikan arsitektur manajemen data, baik berupa database, data warehouse, atau sistem pemrosesan data berskala besar, serta menerapkan teknik pengamanan data yang sesuai dengan kebijakan keamanan dan privasi data."
+   },
+   {
+    "code": "CPL-10",
+    "description": "Mampu memilih dan menerapkan metode, sumber daya, dan alat komputasi modern standar industri yang sesuai untuk aktivitas praktik sains data."
+   }
+  ],
+  "courseOutcomes": [
+   {
+    "code": "CPMK 7.5",
+    "description": "Mampu membangun model data menggunakan teknik machine learning yang sesuai dengan dataset yang tersedia"
+   },
+   {
+    "code": "CPMK 9.1",
+    "description": "Mampu merancang arsitektur manajemen data, baik berupa database, data warehouse, atau sistem pemrosesan data berskala besar dengan menggunakan metode yang tepat"
+   },
+   {
+    "code": "CPMK 10.2",
+    "description": "Mampu menerapkan metode ,sumber daya,alat komputasi modern standar industri yang sesuai untuk aktivitas praktik sains data"
+   }
+  ],
+  "prerequisites": [],
+  "sections": {
+   "description": "<div>Mata kuliah Pergudangan Data dirancang untuk membekali mahasiswa dengan kemampuan merancang dan membangun sistem pergudangan data yang andal, skalabel, dan relevan dengan kebutuhan bisnis serta konteks domain sains data. Mahasiswa akan belajar memformulasikan strategi gudang data berdasarkan studi kasus nyata, khususnya di wilayah Sumatera, serta memahami perbedaan arsitektur tradisional dan modern dalam pergudangan data. Materi mencakup pemodelan data dimensional seperti star schema dan snowflake schema, serta implementasi proses ETL (Extract, Transform, Load) secara efektif. Mahasiswa juga dilatih dalam merancang arsitektur gudang data yang memenuhi standar industri, termasuk pengelolaan metadata, penyimpanan data, dan analitik multidimensi dengan OLAP. Selain itu, penerapan alat komputasi modern berbasis cloud dan integrasi teknik data engineering dengan domain ilmu lain menjadi fokus untuk menyelesaikan studi kasus kompleks.</div>",
+   "outcomes": "<div>CPMK072 | Mempersiapkan data dengan membersihkan, mentransformasi, dan memformat data mentah agar siap digunakan untuk analisis lebih lanjut menggunakan alat atau teknik yang tepat<br>CPMK092 | Mengimplementasikan arsitektur manajemen data sesuai dengan desain arsitektur data menggunakan teknologi yang tepat<br>CPMK102 | Menerapkan metode, sumber daya, alat komputasi modern standar industri yang sesuai untuk aktivitas praktik sains data</div>",
+   "plan": "<ol><li>Pengantar Modern Gudang Data</li><li>Desain Database dan Konseptual Gudang Data</li><li>Desain Logikal Gudang Data Bagian 1</li><li>Desain Logikal Gudang Data Bagian 2</li><li>Desain Logikal Gudang Data Bagian 3</li><li>Desain Fisikal Gudang Data Bagian 1</li><li>Desain Fisikal Gudang Data Bagian 2</li><li>UTS (Ujian Tengah Semester)</li><li>Integrasi Multi-Sumber dan Rekonsiliasi Skema</li><li>Proses ETL/ELT</li><li>Metadata, Lineage, dan Auditabilitas Gudang Data</li><li>Pengolahan Data dengan OLAP </li><li>Manajemen Kualitas Data</li><li>Perancangan dan Manajemen Proyek Gudang Data</li><li>Deployment dan Pemantauan Pergudangan Data</li><li>UAS (Ujian Akhir Semester)</li></ol>",
+   "materials": "<div>1. Vaisman, A., &amp; Zimányi, E. (2014). Data warehouse systems. Data-Centric Systems and Applications, 9.<br>2. Taniar, D., &amp; Rahayu, W. (2022). Data warehousing and analytics: fueling the data engine. Springer Nature.</div>",
+   "assessment": "<div>Observasi (Tugas) | 10%<br>Observasi (Praktik) | 30%<br>Tes Tulis (UTS) | 20%<br>Tes Tulis (UAS) | 22%<br>Tes Lisan (Tugas Kelompok) | 5%<br>Partisipasi (Quiz) | 13%</div>"
+  },
+  "lecturers": [
+   {
+    "slug": "dimas",
+    "name": "Dimas Dwi Randa, S.Kom., M.Kom.",
+    "photo": "/uploads/dosen/2026/11/5TwFrsuUgyJ2p82ZGET1.webp",
+    "position": "Koordinator Laboratorium"
+   },
+   {
+    "slug": "ardika-satria",
+    "name": "Ardika Satria, S.Si., M.Si.",
+    "photo": "/site/dosen/ardika-satria.webp",
+    "position": "Koordinator Humas"
+   },
+   {
+    "slug": "yustida",
+    "name": "Yustida Bellini, S.Kom., M.Kom.",
+    "photo": "/site/dosen/yustida.webp",
+    "position": null
+   },
+   {
+    "slug": "yuliana",
+    "name": "Yuliana, S.Pd., M.Cs.",
+    "photo": "/site/dosen/yuliana.webp",
+    "position": "Koordinator Kerjasama"
+   }
+  ],
+  "term": "Ganjil 2026/2027",
+  "classes": [
+   {
+    "day": 1,
+    "start": "10:15",
+    "end": "11:55",
+    "class": "RC",
+    "room": "LABKOM4",
+    "meeting": 0,
+    "totalMeetings": 16
+   },
+   {
+    "day": 2,
+    "start": "09:25",
+    "end": "11:55",
+    "class": "RA",
+    "room": "LABKOM-AKT",
+    "meeting": 0,
+    "totalMeetings": 16
+   },
+   {
+    "day": 2,
+    "start": "13:00",
+    "end": "14:40",
+    "class": "RA",
+    "room": "F212(80)",
+    "meeting": 0,
+    "totalMeetings": 16
+   },
+   {
+    "day": 3,
+    "start": "13:00",
+    "end": "14:40",
+    "class": "RC",
+    "room": "F306(40)",
+    "meeting": 0,
+    "totalMeetings": 16
+   },
+   {
+    "day": 4,
+    "start": "07:30",
+    "end": "09:10",
+    "class": "RB",
+    "room": "F008(80)",
+    "meeting": 0,
+    "totalMeetings": 16
+   },
+   {
+    "day": 5,
+    "start": "13:00",
+    "end": "14:40",
+    "class": "RB",
+    "room": "LABKOM4",
+    "meeting": 0,
+    "totalMeetings": 16
+   }
+  ]
+ },
+ {
+  "code": "SD25-31201",
+  "slug": "sd25-31201",
+  "id": "Komputasi Awan",
+  "en": "Cloud Computing",
+  "semester": 5,
+  "lecture": 2,
+  "lab": 0,
+  "credits": 2,
+  "group": "PL",
+  "elective": true,
+  "hasPage": true,
+  "outcomes": [
+   {
+    "code": "CPL-9",
+    "description": "Mampu merancang dan mengimplementasikan arsitektur manajemen data, baik berupa database, data warehouse, atau sistem pemrosesan data berskala besar, serta menerapkan teknik pengamanan data yang sesuai dengan kebijakan keamanan dan privasi data."
+   },
+   {
+    "code": "CPL-10",
+    "description": "Mampu memilih dan menerapkan metode, sumber daya, dan alat komputasi modern standar industri yang sesuai untuk aktivitas praktik sains data."
+   },
+   {
+    "code": "CPL-11",
+    "description": "Mampu mengevaluasi dan beradaptasi pada penggunaan metode baru pada big data terhadap permasalahan yang dinamis dan memberikan solusi yang sesuai, khususnya permasalahan Sumatera."
+   }
+  ],
+  "courseOutcomes": [
+   {
+    "code": "CPMK 9.1",
+    "description": "Mampu merancang arsitektur manajemen data, baik berupa database, data warehouse, atau sistem pemrosesan data berskala besar dengan menggunakan metode yang tepat"
+   },
+   {
+    "code": "CPMK 10.1",
+    "description": "Mampu memilih metode, sumber daya,alat komputasi modern standar industri yang sesuai untuk aktivitas praktik sains data"
+   },
+   {
+    "code": "CPMK 11.1",
+    "description": "Mampu mengevaluasi penggunaan metode baru pada big data terhadap permasalahan yang dinamis dan memberikan solusi yang sesuai khususnya permasalahan Sumatera"
+   }
+  ],
+  "prerequisites": [
+   {
+    "code": "SD25-10003",
+    "slug": "sd25-10003",
+    "id": "Algoritma Pemrograman",
+    "en": "Algorithms and Programming"
+   },
+   {
+    "code": "SD25-22001",
+    "slug": "sd25-22001",
+    "id": "Struktur Data",
+    "en": "Data Structures"
+   },
+   {
+    "code": "SD25-22005",
+    "slug": "sd25-22005",
+    "id": "Basis Data",
+    "en": "Databases"
+   }
+  ],
+  "sections": {
+   "description": "<div>Mata kuliah ini membahas semua tentang pengertian komputasi awan, virtualisasi, infrastruktur sebagai kode dan mampu membangun infrastruktur komputasi awan dan keamanan nya.</div>",
+   "outcomes": "<ul><li><strong>CPMK 9.1.</strong> Mampu merancang arsitektur manajemen data, baik berupa database, data warehouse, atau sistem pemrosesan data berskala besar dengan menggunakan metode yang tepat</li><li><strong>CPMK 10.1.</strong> Mampu memilih metode, sumber daya,alat komputasi modern standar industri yang sesuai untuk aktivitas praktik sains data</li><li><strong>CPMK 11.1.</strong> Mampu mengevaluasi penggunaan metode baru pada big data terhadap permasalahan yang dinamis dan memberikan solusi yang sesuai khususnya permasalahan Sumatera</li></ul><div><br></div>",
+   "plan": "<div>1. Introduction to Cloud Computing<br>2. Cloud Computing Fundamentals<br>3. Technological Foundations and Key Business Drivers of Cloud Computing<br>4. Cloud Networking<br>5. Storage Fundamentals and Cloud Storage<br>6. Cloud Security<br>7. Cloud Modernization and Migration<br>8. UTS<br>9. Infrastructure as Code <br>10. Design of Infrastructure as Code for Cloud Computing<br>11. Core Infrastructure Delivery Workflows <br>12. Basics of Cloud Management <br>13. Cloud Monitoring and Observability<br>14. Cloud Governance, Management and Brokerage<br>15. Cloud Integration, Orchestration and Demystifying the Cloud-Native Computing Paradigm<br>16. UAS</div>",
+   "materials": "<ul><li>Surianarayanan, C., &amp; Chelliah, P. R. (2023). <em>Essentials of Cloud Computing: A Holistic, Cloud-Native Perspective</em> (edisi ke-2). Springer.</li><li>Morris, K. (2025). <em>Infrastructure as Code: Designing and Delivering Dynamic Systems for the Cloud Age</em> (edisi ke-3). O'Reilly Media.</li><li>Kumar, J., &amp; Singh, M. (2025). <em>System Design on AWS: Building and Scaling Enterprise Solutions</em>. O'Reilly Media.</li><li>Raje, G. (2021). <em>Security and Microservice Architecture on AWS: Architecting and Implementing a Secured, Scalable Solution</em>. O'Reilly Media.</li></ul><div><br></div>",
+   "assessment": "<ul><li>Observasi (Tugas) 15%</li><li>Unjuk Kerja / Presentasi 15%</li><li>Tes Tulis / UAS 25%</li><li>Tes Lisan / Tugas Kelompok 10%</li><li>Partisipasi / Quiz 10%</li><li>Tes Tulis / UTS 25%</li></ul>"
+  },
+  "lecturers": [
+   {
+    "slug": "ardika-satria",
+    "name": "Ardika Satria, S.Si., M.Si.",
+    "photo": "/site/dosen/ardika-satria.webp",
+    "position": "Koordinator Humas"
+   },
+   {
+    "slug": "ira-safitri",
+    "name": "Ira Safitri, S.Si., M.Si., M.Sc.",
+    "photo": "/site/dosen/ira-safitri.webp",
+    "position": "Koordinator Kurikulum dan MBKM"
+   }
+  ],
+  "term": "Ganjil 2026/2027",
+  "classes": [
+   {
+    "day": 2,
+    "start": "10:15",
+    "end": "11:55",
+    "class": "R",
+    "room": "F008(80)",
+    "meeting": 0,
+    "totalMeetings": 16
+   }
+  ]
+ }
+]

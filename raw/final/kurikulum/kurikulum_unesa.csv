@@ -1,0 +1,85 @@
+﻿Kategori,Semester,Mata Kuliah,SKS
+Wajib,Semester I,Pancasila,2
+Wajib,Semester I,Literasi Digital,2
+Wajib,Semester I,Arsitektur Komputer dan Sistem Operasi,3
+Wajib,Semester I,Matematika Dasar,3
+Wajib,Semester I,Pemrograman Dasar,3
+Wajib,Semester I,Aljabar Matriks,3
+Wajib,Semester I,Matematika Diskrit,3
+Wajib,Semester II,Pendidikan Agama,2
+Wajib,Semester II,Pendidikan Kewarganegaraan,2
+Wajib,Semester II,Teori Probabilitas,3
+Wajib,Semester II,Kalkulus Lanjut,3
+Wajib,Semester II,Struktur Data dan Algoritma,3
+Wajib,Semester II,Interaksi Manusia dan Komputer,3
+Wajib,Semester II,Etika Kecerdasan Artifisial,2
+Wajib,Semester II,Konservasi Sumber Daya Alam dan Lingkungan,2
+Wajib,Semester III,Statistika Inferensial,3
+Wajib,Semester III,Kecerdasan Artifisial,3
+Wajib,Semester III,Pengolahan Sinyal Digital,3
+Wajib,Semester III,Pemrosesan Teks,3
+Wajib,Semester III,Data Wrangling,3
+Wajib,Semester III,Basis Data,3
+Wajib,Semester III,Keamanan dan Integritas Data,2
+Wajib,Semester III,Bahasa Indonesia,2
+Wajib,Semester IV,Pendidikan Jasmani dan Kebugaran,2
+Wajib,Semester IV,Analisis Multivariat,3
+Wajib,Semester IV,Data Warehouse,3
+Wajib,Semester IV,Pengolahan Citra Digital,3
+Wajib,Semester IV,Pembelajaran Mesin Dasar,3
+Wajib,Semester IV,Penambangan Data,3
+Wajib,Semester IV,Analisis Data Eksploratif,3
+Wajib,Semester IV,Kewirausahaan,2
+Wajib,Semester V,Bahasa Inggris,2
+Wajib,Semester V,Analisis Big Data,3
+Wajib,Semester V,Tata Tulis Ilmiah,2
+Wajib,Semester V,Pemodelan Stokastik,3
+Wajib,Semester V,MBKM Studi Independen (MK Konversi/Pilihan),10
+Wajib,Semester VI,Graf Sains Data,3
+Wajib,Semester VI,Riset Operasi,3
+Wajib,Semester VI,Komunikasi Publik,2
+Wajib,Semester VI,Kecerdasan Bisnis,2
+Wajib,Semester VI,MBKM Magang Industri (MK Konversi/Pilihan),10
+Wajib,Semester VII,Proposal Tugas Akhir,2
+Wajib,Semester VII,Pilihan 1,3
+Wajib,Semester VII,Pilihan 2,3
+Wajib,Semester VII,Pilihan 3,3
+Wajib,Semester VII,Pilihan 4,3
+Wajib,Semester VII,Pilihan 5,3
+Wajib,Semester VIII,Tugas Akhir,4
+Pilihan - Rekayasa Data (Data Engineering),Pilihan,Microservice untuk Sains Data*,3
+Pilihan - Rekayasa Data (Data Engineering),Pilihan,Rekayasa Perangkat Lunak berpusat Data*,3
+Pilihan - Rekayasa Data (Data Engineering),Pilihan,Jaringan Komputer*,3
+Pilihan - Rekayasa Data (Data Engineering),Pilihan,Cloud Computing*,3
+Pilihan - Rekayasa Data (Data Engineering),Pilihan,Computer Vision*,3
+Pilihan - Rekayasa Data (Data Engineering),Pilihan,Basis Data Lanjut*,3
+Pilihan - Rekayasa Data (Data Engineering),Pilihan,Graf Dinamis*,3
+Pilihan - Rekayasa Data (Data Engineering),Pilihan,Pembelajaran Mesin Lanjut*,3
+Pilihan - Rekayasa Data (Data Engineering),Pilihan,Pemrosesan Bahasa Alami*,3
+Pilihan - Analisis Data (Data Analysis),Pilihan,Berpikir Kreatif**,2
+Pilihan - Analisis Data (Data Analysis),Pilihan,Komputasi Statistika**,3
+Pilihan - Analisis Data (Data Analysis),Pilihan,Sains Kognitif**,3
+Pilihan - Analisis Data (Data Analysis),Pilihan,Analisis Bayesian**,3
+Pilihan - Analisis Data (Data Analysis),Pilihan,Analisis Time Series**,3
+Pilihan - Analisis Data (Data Analysis),Pilihan,Analisis Data Spasial**,3
+Pilihan - Analisis Data (Data Analysis),Pilihan,Matematika Keuangan**,3
+Pilihan - Analisis Data (Data Analysis),Pilihan,Pengendalian Kualitas**,3
+Pilihan - Analisis Data (Data Analysis),Pilihan,Sistem Pengambilan Keputusan**,3
+Pilihan - Metode Formal dan Pemodelan (Formal Method and Mathematics Modelling),Pilihan,Komputasi Numerik***,3
+Pilihan - Metode Formal dan Pemodelan (Formal Method and Mathematics Modelling),Pilihan,Logika Komputasi***,3
+Pilihan - Metode Formal dan Pemodelan (Formal Method and Mathematics Modelling),Pilihan,Teori Bahasa dan Automata***,3
+Pilihan - Metode Formal dan Pemodelan (Formal Method and Mathematics Modelling),Pilihan,Komputasi Fuzzy***,3
+Pilihan - Metode Formal dan Pemodelan (Formal Method and Mathematics Modelling),Pilihan,Kriptografi***,3
+Pilihan - Metode Formal dan Pemodelan (Formal Method and Mathematics Modelling),Pilihan,Sistem even diskrit***,3
+Pilihan - Metode Formal dan Pemodelan (Formal Method and Mathematics Modelling),Pilihan,Optimasi Metaheuristik***,3
+Pilihan - Metode Formal dan Pemodelan (Formal Method and Mathematics Modelling),Pilihan,Pemodelan Matematika***,3
+Pilihan - Metode Formal dan Pemodelan (Formal Method and Mathematics Modelling),Pilihan,Teori Antrian***,3
+Rujukan MK MBKM,Konversi MBKM,Etika Profesi,2
+Rujukan MK MBKM,Konversi MBKM,Manajemen Proyek,3
+Rujukan MK MBKM,Konversi MBKM,Manajemen Resiko,3
+Rujukan MK MBKM,Konversi MBKM,Visualisasi Data,3
+Rujukan MK MBKM,Konversi MBKM,Generative AI,3
+Rujukan MK MBKM,Konversi MBKM,Manajemen Event,2
+Rujukan MK MBKM,Konversi MBKM,Bisnis Digital,2
+Rujukan MK MBKM,Konversi MBKM,Softskill,2
+Rujukan MK MBKM,Konversi MBKM,Komunikasi dan Kerja Tim,2

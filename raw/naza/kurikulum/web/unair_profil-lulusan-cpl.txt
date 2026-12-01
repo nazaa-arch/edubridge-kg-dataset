@@ -1,0 +1,174 @@
+Langsung ke konten
+SMaRT
+Universitas Airlangga
+Beranda
+Fakultas
+Login
+Program studi
+/
+Teknologi Maju dan Multidisiplin
+Sarjana
+S1 Teknologi Sains Data
+
+Teknologi Maju dan Multidisiplin · Universitas Airlangga
+
+Akreditasi nasional
+Baik Sekali
+Koordinator program studi
+Dr. Dwi Rantini, S.Si.
+Jenjang kualifikasi
+Jenjang 6 - Sarjana (S1)
+Tanggal berdiri
+13 September 2019
+Profil prodi
+Profil lulusan dan CPL
+Matriks CPL
+Matriks mata kuliah
+Kurikulum
+Pengukuran
+
+Profil lulusan dan CPL
+
+Profil lulusan
+5 data
+Data Scientist (Ilmuwan Data)
+Kurikulum 2025
+
+Ilmuwan data mampu mengumpulkan, mengolah, dan menganalisis data untuk mendapatkan wawasan yang dapat digunakan untuk mendukung proses pengambilan keputusan serta dapat mengkomunikasikan temuan tersebut. Ilmuwan data adalah orang-orang yang mampu memahami data dari perspektif yang lebih luas untuk membantu proses pengambilan keputusan. Seorang ilmuwan data mampu menerapkan teori, teknik, dan alat dalam seluruh siklus ilmu data, mulai dari pengumpulan hingga analisis dan visualisasi data, serta mampu menggunakan pengetahuan yang dihasilkan untuk memenuhi kebutuhan pemangku kepentingan di berbagai bidang industri.
+
+Deskripsi bahasa Inggris
+Entrepreneur (Wirausahawan)
+Kurikulum 2025
+
+Seorang lulusan S1 Teknologi Sains Data mempu menggunakan kreativitasnya untuk membangun bisnis dengan mendirikan start-up berdasarkan pengetahuan dan keterampilan analisis data yang dimiliki. Lulusan memiliki kemampuan dalam mengembangkan solusi berbasis data yang inovatif, serta menerapkan teknik analitik dan machine learning dalam berbagai bidang industri untuk memecahkan masalah kompleks dan mendukung pengambilan keputusan yang berbasis data.
+
+Deskripsi bahasa Inggris
+Konsultan Analis Data
+Kurikulum 2025
+
+Peran utama konsultan analis data adalah memberikan wawasan kepada pihak yang berkepentingan untuk membantu proses pengambilan keputusan. Konsultan analis data dapat berspesialisasi dalam bidang kesehatan, industri, sosial dan komunikasi, bisnis dan finansial, maupun bidang lainnya. Seorang konsultan analis data mampu mengelola sumber daya dalam proyek sains data dengan berintegritas, bertanggung jawab, akuntabel, serta berlandaskan moral agama (excellence with morality). Perbedaan antara konsultan dan ilmuwan data in-house atau analis data adalah bahwa konsultan dapat bekerja sama dengan pihak yang berbeda dalam periode waktu tertentu.
+
+Deskripsi bahasa Inggris
+Manajer
+Kurikulum 2025
+
+Seorang manajer mampu menerapkan keterampilan analitik data untuk mendukung pengambilan keputusan dalam organisasi. Mereka mampu menggunakan alat analisis untuk melacak kemajuan tim dan efisiensinya serta meningkatkan produktivitas dengan mengubah proses berdasarkan data yang ada. Seiring perkembangan karir, lulusan juga memiliki potensi untuk menempati posisi manajerial yang mengandalkan penguasaan data dan teknologi.
+
+Deskripsi bahasa Inggris
+Data Engineer
+Kurikulum 2025
+
+Data Engineer mampu menciptakan dan memelihara fondasi data suatu organisasi, menjamin data yang ada mudah diakses, terpercaya, dan efisien untuk keperluan analisis. Mereka merancang alur data untuk mengumpulkan, memproses, serta menyimpan data dari bermacam-macam sumber, mengelola tempat penyimpanan data terstruktur dan tidak terstruktur, mengembangkan proses untuk mengambil, mengubah, dan memasukkan data, memastikan mutu data terjaga, dan meningkatkan kinerja sistem data secara menyeluruh. Selain itu, mereka juga bekerja sama dengan tim lain demi memenuhi kebutuhan data organisasi.
+
+Deskripsi bahasa Inggris
+Rumusan CPL
+8 data
+CPL-0
+2025
+
+Mahasiswa mampu menjunjung tinggi nilai kemanusiaan, bertanggung jawab, dan berkontribusi bagi masyarakat sesuai dengan nilai Pancasila, Kewarganegaraan dan Kebangsaan, mampu mengambil keputusan sesuai dengan bidang keilmuan, mengembangkan pelayanan berbasis bukti, mengevaluasi dampak. menyelesaikan masalah secara analitis, membangun jaringan profesional, berkomunikasi secara efektif, serta berkolaborasi lintas sektor untuk mendukung kemajuan ilmu, teknologi, dan peradaban.
+
+CPL-1
+2025
+
+Mahasiswa mampu menerapkan konsep matematika, statistika, dan ilmu komputer yang relevan untuk memperoleh pemahaman menyeluruh tentang prinsip-prinsip sains data pada domain kesehatan, sosial dan komunikasi, industri, serta bisnis dan finansial
+
+CPL-2
+2025
+
+Mahasiswa mampu mengidentifikasi, memformulasikan, dan menganalisis serta menyelesaikan masalah computing yang kompleks dalam melakukan pekerjaan secara profesional di bidang sains data
+
+CPL-3
+2025
+
+Mahasiswa mampu mengidentifikasi masalah pada domain spesifik, mempersiapkan data, menganalisis data skala besar dan menginterpretasikannya, serta membangun dan menerapkan model data ke dalam lingkungan operasional
+
+CPL-4
+2025
+
+Mahasiswa mampu merancang dan mengimplementasikan arsitektur manajemen data, baik berupa database, data warehouse, atau sistem pemrosesan data berskala besar, serta menerapkan teknik pengamanan data yang sesuai dengan kebijakan keamanan dan privasi data
+
+CPL-5
+2025
+
+Mahasiswa mampu memilih dan menerapkan metode/sumber daya/alat komputasi modern standar industri yang sesuai untuk aktivitas praktik sains data
+
+CPL-6
+2025
+
+Mampu mewujudkan perilaku unggul yang berintegritas, akuntabel, serta berlandaskan moral agama (excellence with morality)
+
+CPL-7
+2025
+
+Mampu berkomunikasi secara efektif dan bekerja sama dalam tim yang interdisiplin dan multidisiplin
+
+Data akademik: SMaRT Universitas Airlangga
+SMaRT
+Universitas Airlangga
+Program studi
+Situs UNAIR
+Fakultas dan unit akademik
+Ekonomi dan Bisnis
+14
+, 14 program studi
+Farmasi
+5
+, 5 program studi
+Hukum
+4
+, 4 program studi
+Ilmu Budaya
+7
+, 7 program studi
+Ilmu Kesehatan, Kedokteran dan Ilmu Alam
+6
+, 6 program studi
+Ilmu Sosial dan Ilmu Politik
+14
+, 14 program studi
+Kedokteran
+49
+, 49 program studi
+Kedokteran Gigi
+13
+, 13 program studi
+Kedokteran Hewan
+7
+, 7 program studi
+Keperawatan
+5
+, 5 program studi
+Kesehatan Masyarakat
+8
+, 8 program studi
+Perikanan dan Kelautan
+4
+, 4 program studi
+Psikologi
+6
+, 6 program studi
+Sains dan Teknologi
+13
+, 13 program studi
+Sekolah Pascasarjana
+9
+, 9 program studi
+Teknologi Maju dan Multidisiplin
+5
+, 5 program studi
+Vokasi
+22
+, 22 program studi
+Program studi
+Semua program studi (191)
+Diploma 3 (D3)
+Sarjana Terapan (D4)
+Sarjana (S1)
+Magister (S2)
+Doktor (S3)
+Profesi
+Spesialis
+Subspesialis (Sub Spesialis)
+
+Universitas Airlangga · Kurikulum berbasis capaian pembelajaran

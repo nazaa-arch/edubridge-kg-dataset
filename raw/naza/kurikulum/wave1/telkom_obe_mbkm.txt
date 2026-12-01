@@ -1,0 +1,281 @@
+Kurikulum
+Home Kurikulum
+Kurikulum Outcome Based Education (OBE)
+Pendidikan berbasis hasil (OBE) berfokus pada pencapaian kompetensi yang berhasil
+diperoleh mahasiswa setelah menyelesaikan suatu program. Kurikulum disusun secara
+sistematis untuk memastikan bahwa setiap elemen pembelajaran, termasuk materi,
+pengorganisasian konten, metode pengajaran, dan evaluasi, bekerja secara sinergis
+dalam mendukung pencapaian tersebut. Pendekatan ini diterapkan guna menjawab
+tantangan globalisasi, memastikan lulusan sesuai dengan standar internasional, serta
+meningkatkan daya saing mereka di tingkat dunia.
+Semester 1
+Mata Kuliah
+SKS
+INFO
+Bahasa Indonesia
+2
+Pancasila
+2
+Pendidikan Karakter
+3
+Statistika
+2
+Pengenalan Pemrograman
+3
+Logika Matematika
+3
+Kalkulus
+3
+
+01/12/2026, 19:11
+Kurikulum OBE & MBKM Telkom University
+https://bds-sby.telkomuniversity.ac.id/kurikulum/
+1/7
+
+=====PAGE=====
+Aljabar Linier untuk Sains Data
+2
+Semester 2
+Mata Kuliah
+SKS
+INFO
+Agama
+2
+Algoritma Pemrograman
+4
+Organisasi dan Arsitektur Komputer
+3
+Matematika Diskrit
+3
+Teori Peluang dan Implementasi
+3
+Perancangan dan Implementasi Basis Data
+3
+Semester 3
+Mata Kuliah
+SKS
+INFO
+Bahasa Inggris
+2
+Struktur Data
+4
+Analisis Kompleksitas Algoritma
+2
+Sistem Manajemen Basis Data
+3
+Pemodelan, Simulasi dan Optimasi
+3
+Infrastruktur dan Platform untuk Sains Data
+3
+Kecerdasan Buatan
+3
+Semester 4
+Mata Kuliah
+SKS
+INFO
+Wawasan Global TIK
+2
+Interaksi Manusia dan Komputer
+4
+Sistem Operasi
+3
+Analisa Data
+3
+
+01/12/2026, 19:11
+Kurikulum OBE & MBKM Telkom University
+https://bds-sby.telkomuniversity.ac.id/kurikulum/
+2/7
+
+=====PAGE=====
+Perancangan Aplikasi Sains Data
+3
+Metode Visualisasi Data
+3
+Pembelajaran Mesin
+3
+Semester 5
+Mata Kuliah
+SKS
+INFO
+Manajemen Proyek
+3
+Pemrograman Berorientasi Objek
+4
+Keamanan Data
+3
+Infrastruktur dan Teknologi Big Data
+3
+Analisis Deret Waktu
+3
+Rekayasa Sistem Informasi
+3
+Sains Data untuk Masyarakat
+1
+Semester 6
+Mata Kuliah
+SKS
+INFO
+Kewarganegaraan
+2
+Kewirausahaan
+2
+Sains Data pada Industri
+3
+Penambangan Teks
+3
+Teknologi Cloud Computing untuk Big Data and Data Analytics
+3
+Proyek Sains Data (Capstone)
+3
+Rekayasa dan Organisasi Sistem Big Data
+3
+Semester 7
+Mata Kuliah
+SKS
+INFO
+Penulisan Proposal
+2
+
+01/12/2026, 19:11
+Kurikulum OBE & MBKM Telkom University
+https://bds-sby.telkomuniversity.ac.id/kurikulum/
+3/7
+
+=====PAGE=====
+Kerja Praktik
+3
+Bahasa Inggris Komunikasi Tertulis
+3
+Tata Tulis Ilmiah dan Metode Penelitian
+3
+Mata Kuliah Pilihan 1 / MBKM 1
+3
+Mata Kuliah Pilihan 2 / MBKM 2
+3
+Semester 8
+Mata Kuliah
+SKS
+INFO
+Tugas Akhir
+4
+Mata Kuliah Pilihan 3 / MBKM 3
+3
+Mata Kuliah Pilihan 4 / MBKM 4
+3
+Mata Kuliah Pilihan
+Mata Kuliah Pilihan
+Mata Kuliah
+SKS
+INFO
+Pembelajaran Mesin Otomatis
+3
+Analitik Big Data untuk IOT
+3
+Data Warehouse
+3
+Tata Kelola Data
+3
+Intelijen Bisnis
+3
+Analisis Media Sosial
+3
+Identifikasi Masalah Pada Sains Data
+3
+Perancangan Solusi Pada Sains Data
+3
+Implementasi Solusi Pada Sains Data
+3
+Analisis Solusi Pada Sains Data
+3
+Pembelajaran Mesin Pada Graf
+3
+
+01/12/2026, 19:11
+Kurikulum OBE & MBKM Telkom University
+https://bds-sby.telkomuniversity.ac.id/kurikulum/
+4/7
+
+=====PAGE=====
+Visi Komputer
+3
+Analisis Data Spasial
+3
+Asimilasi Data
+3
+Merdeka Belajar Kampus Merdeka (MBKM)
+Telkom University, sebagai salah satu universitas swasta terbaik di Indonesia,
+mendukung sepenuhnya program Merdeka Belajar Kampus Merdeka serta Matching Fund
+Kedaireka. Program Merdeka Belajar Kampus Merdeka memberikan peluang bagi
+mahasiswa untuk mengelola pembelajaran mereka secara mandiri dengan pendekatan
+yang inovatif. Universitas ini menciptakan lingkungan yang mendukung keberhasilan
+pelaksanaan program tersebut dan menjadi pelopor dalam penerapannya. Mahasiswa
+diberikan kebebasan untuk mengeksplorasi minat, meningkatkan keterampilan yang
+sesuai dengan tujuan karier, memilih mata kuliah, menyusun jadwal, hingga merancang
+kurikulum mereka sendiri. Selain itu, Telkom University juga aktif dalam program
+Matching Fund Kedaireka, yaitu skema pendanaan dari Kementerian Pendidikan,
+Kebudayaan, Riset, dan Teknologi yang dirancang untuk mengatasi berbagai tantangan
+masyarakat. Melalui program ini, mahasiswa didorong untuk terlibat dalam
+pengembangan ekonomi berbasis riset dan inovasi yang melibatkan kerja sama antara
+pemerintah, akademisi, dan industri.
+Tautan Penting
+
+Learning Management System
+
+Kampus Merdeka
+
+Pengembangan Akademik
+
+Kalender Akademik
+Mulai perjalanan akademismu bersama kami
+
+01/12/2026, 19:11
+Kurikulum OBE & MBKM Telkom University
+https://bds-sby.telkomuniversity.ac.id/kurikulum/
+5/7
+
+=====PAGE=====
+Situs resmi Program Studi Sains Data, Institut Teknologi Telkom Surabaya. Website ini
+diperuntukkan sebagai media komunikasi internal & eksternal bagi mahasiswa, dosen,
+dan karyawan.
+Jl. Ketintang No.156, Gayungan, Surabaya, Jawa Timur 60231
+
+publicrelationssby@telkomuniversity.ac.id
+@ds.telkomsurabaya
+@telkomuniversity_surabaya
+Akademik
+Kurikulum
+Prospek Karir
+WRAP
+Kemahasiswaan
+Prodi Kampus Surabaya
+S1 Teknik Telekomunikasi
+S1 Teknik Elektro
+S1 Teknik Komputer
+S1 Teknik Industri
+S1 Sistem Informasi
+S1 Teknik Logistik
+Daftar Sekarang
+
+01/12/2026, 19:11
+Kurikulum OBE & MBKM Telkom University
+https://bds-sby.telkomuniversity.ac.id/kurikulum/
+6/7
+
+=====PAGE=====
+S1 Teknik Informatika
+S1 Sains Data
+S1 Rekayasa Perangkat Lunak
+S1 Bisnis Digital
+Tautan Penting
+Yayasan Pendidikan Telkom
+Tel-U Bandung
+Tel-U Jakarta
+Tel-U Surabaya
+Tel-U Purwokerto
+© Telkom University Kampus Surabaya | Universitas Swasta Terbaik
+
+01/12/2026, 19:11
+Kurikulum OBE & MBKM Telkom University
+https://bds-sby.telkomuniversity.ac.id/kurikulum/
+7/7

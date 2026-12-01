@@ -1,0 +1,695 @@
+KODE
+MK
+SKS
+SMT
+Kurikulum 2020
+UV141107
+PENDIDIKAN PANCASILA
+3
+1
+Ekuivalensi
+UV141111
+BAHASA INGGRIS DASAR
+2
+1
+DS200102
+MATEMATIKA SAINS DATA
+3
+1
+DS200101
+ALGORITMA & PEMROGRAMAN DASAR
+3
+1
+SKS
+SMT
+DS200103
+PENGAMBILAN INFORMASI
+3
+1
+>>
+SD221137
+Data Wrangling
+3
+2
+DS200104
+PENGANTAR SAINS DATA
+3
+1
+DS200105
+PENGANTAR STATISTIK
+3
+2
+UV141108
+PENDIDIKAN KEWARGANEGARAAN
+3
+2
+UV141112
+BAHASA INGGRIS LANJUTAN
+2
+2
+UV141101
+AGAMA ISLAM
+3
+2
+SD201106
+MATEMATIKA SAINS DATA II
+3
+2
+SD201107
+STATISTIKA LANJUT
+3
+2
+>>
+SD2212XX
+Mata Kuliah Pilihan V
+2
+6
+SD201108
+ALGORITMA & PEMROGRAMAN LANJUT
+3
+2
+SD201109
+KONSEP BASIS DATA
+3
+2
+Kurikulum 2021
+UV21011
+BELA NEGARA
+3
+3
+SD201111
+MATEMATIKA DISKRIT
+3
+3
+SD201112
+ALJABAR LINIER
+3
+3
+SD 201113
+STATISTIKA KOMPUTASI
+3
+3
+SD 201114
+STATISTIKA REGRESI
+3
+3
+SD 201115
+BASIS DATA LANJUT
+3
+3
+SD 201116
+SISTEM OPERASI
+3
+3
+>>
+SD2213XX
+Mata Kuliah Soft Skills I
+2
+5
+UV21013
+Kepemimpinan
+2
+4
+UV21009
+Bahasa Indonesia
+2
+4
+SD211117
+KALKULUS PEUBAH BANYAK
+3
+4
+>>
+SD2212XX
+Mata Kuliah Pilihan V
+2
+5
+SD211118
+ANALISIS NUMERIK
+3
+4
+SD 211119
+STATISTIKA MULTIVARIAT
+3
+4
+SD 211120
+BIG DATA
+3
+4
+SD 211122
+JARINGAN KOMPUTER
+3
+4
+>>
+SD2213XX
+Mata Kuliah Soft Skills II
+2
+5
+SD 201103
+PENGANTAR IoT
+3
+>>
+SD2212XX
+Mata Kuliah Pilihan IV
+3
+6
+SD211110
+ELEMEN KECERDASAN BUATAN
+2
+SD211134
+ETIKA PROFESI
+2
+4
+Total
+87
+Semester 6
+Semester 5
+SD211133
+Praktik Kerja Lapangan
+2
+5 atau 6
+Konversi Studi Independen AI 4 Jobs
+Mata Kuliah Pilihan IV
+3
+5
+Mata Kuliah Pilihan I
+3
+6
+SD211127
+KKN
+2
+5
+Mata Kuliah Pilihan II
+3
+6
+SD211125
+Data Mining 1
+3
+4
+UV21012
+Kewirausahaan
+3
+6
+SD211124
+Machine Learning I
+3
+4
+Mata Kuliah Soft Skills I
+2
+6
+MBKM221313
+Mata Kuliah Soft Skills I: Manajemen Diri
+2
+6
+Free Form
+1
+6
+SD221208
+Mata Kuliah Pilihan I: NLP
+3
+5
+SD211123
+Analisis Data Eksploratif
+3
+3
+SD221239
+Mata Kuliah Pilihan II: Computer Vision
+3
+5
+SD211132
+Dasar Perencanaan Proyek Sains Data
+3
+5/6/7
+SD221235
+Mata Kuliah Pilihan VI: Deployment Aplikasi
+2
+5
+Reguler
+Total
+23
+SD221242
+Mata Kuliah Pilian VI Framework Pengembangan Perangkat Lunak
+2
+6
+Semester 7
+Reguler
+SD211126
+Komputasi Awan 
+3
+4
+SD211128
+Data Mining II
+3
+5/6/7
+SD211129
+Machine Learning II
+3
+5/6/7
+Total
+23
+SD211131
+Penelitian Sains Data
+3
+5/6/7
+SD211130
+Deep Learning
+3
+5/6/7
+SD211135
+Seminar Proposal
+2
+7
+7
+Total
+14
+0,43
+Semester 8
+3
+SD211136
+Skripsi
+4
+8
+Total SKS  
+Keseluruhan
+151
+151-144 = 7
+7 SKS ini adalah sisa lebih dari Kelompok Mata Kuliah MKU yang telah di-enroll sebelumnya
+SKS
+SMT
+Machine Learning I
+3
+Cloud Computing
+3
+Kuliah Kerja Nyata
+2
+Data Mining I
+3
+Mata Kuliah Pilihan I: Natural Language Processing
+3
+5
+Mata Kuliah Pilihan II: Deployment Aplikasi
+3
+5
+Mata Kuliah Pilihan III: Internet of Things dan Aplikasinya
+3
+5
+Reguler
+-
+-
+20
+SKS
+SMT
+Data Mining I
+3
+Analisis Data Eksploratif
+3
+Praktik Kerja Lapangan
+2
+Kuliah Kerja Nyata
+2
+Mata Kuliah Pilihan I: Analisis Segmentasi Pelanggan 
+3
+6
+Mata Kuliah Pilihan II: People Analytic
+3
+6
+Mata Kuliah Pilihan III: Framework Pengembangan Perangkat Lunak
+2
+6
+Mata Kuliah Pilihan II: Data Storytelling
+2
+6
+Reguler
+Machine Learning I
+3
+23
+Irma dan Nova
+Magang 
+Mandiri
+Simulasi Ekuivalensi dan BKP MBKM (Angkatan 2020)
+MBKM 
+Studi 
+Independen 
+(Konversi 
+20 SKS)
+MBKM Magang Mandiri (Konversi 20 SKS)
+Teknologi 
+AI-Hacker 
+Bisa AI
+Ibnu Zahy
+Free Form untuk 
+Rekognisi Aktivitas 
+Magang agar mencapai 
+total konversi 20 SKS
+SIMULASI
+SIMULASI
+ KODE
+MK
+SKS
+SMT
+Kurikulum 2021
+UV21007
+Pancasila
+2
+1
+Ekuivalensi
+UV21010
+Bahasa Inggris
+3
+1
+DS200102
+MATEMATIKA SAINS DATA
+3
+1
+DS200105
+PENGANTAR STATISTIK
+3
+1
+SKS
+SMT
+DS200101
+ALGORITMA & PEMROGRAMAN DASAR
+3
+1
+DS200104
+PENGANTAR SAINS DATA
+3
+1
+SD 201103
+PENGANTAR IoT
+3
+1
+>>
+SD2212XX Mata Kuliah Pilihan IV
+3
+6
+UV21008
+Kewarganegaraan
+2
+2
+UV21001
+Agama Islam
+2
+2
+SD211106
+MATEMATIKA SAINS DATA II
+3
+2
+SD211107
+TEORI PELUANG
+3
+2
+>>
+SD2212XX Mata Kuliah Pilihan V
+2
+6
+SD 211108
+ALGORITMA DAN PEMROGRAMAN LANJUT
+3
+2
+SD 211109
+KONSEP BASIS DATA
+3
+2
+SD211110
+ELEMEN KECERDASAN BUATAN
+2
+2
+UV21011
+BELA NEGARA
+3
+3
+SD 211111
+MATEMATIKA DISKRIT
+3
+3
+SD 211112
+ALJABAR LINIER
+3
+3
+SD 211113
+STATISTIKA KOMPUTASI
+3
+3
+SD 211114
+STATISTIKA REGRESI
+3
+3
+SD 211115
+BASIS DATA LANJUT
+3
+3
+SD 211116
+SISTEM OPERASI
+3
+3
+>>
+SD2213XX Mata Kuliah Soft Skills I
+2
+5
+UV21012
+Kewirausahaan
+3
+4 <-- 7
+Total
+62
+Semester 4
+UV21013
+Kepemimpinan
+2
+4
+UV21009
+Bahasa Indonesia
+2
+4
+SD211119
+Statistika Multivariat
+3
+4
+SD211120
+Big Data
+3
+4
+SD211124
+Machine Learning I
+3
+4
+SD211125
+Data Mining I
+3
+4
+SD211126
+Komputasi Awan 
+3
+4
+SD221137
+Data Wrangling
+3
+4 <--2
+Total
+22
+Semester 5
+SD211127
+Kuliah Kerja Nyata
+2
+SD211123
+Analisis Data Eksploratif
+3
+5 <-- 3
+Mata Kuliah Pilihan I
+3
+5
+Mata Kuliah Pilihan II
+3
+5
+Mata Kuliah Pilihan III
+3
+5
+Mata Kuliah Pilihan V
+2
+5
+Mata Kuliah Pilihan VI
+2
+5
+Mata Kuliah Soft Skills II
+2
+5
+Reguler
+SD2111XX
+Mata Kuliah Wajib Tambahan
+3
+Total
+23
+Semester 6
+SD211133
+Praktik Kerja Lapangan
+2
+Mata Kuliah Pilihan IV
+3
+5
+Mata Kuliah Pilihan I
+3
+6
+Mata Kuliah Pilihan II
+3
+6
+Mata Kuliah Pilihan III
+3
+6
+Mata Kuliah Pilihan VI
+2
+6
+Mata Kuliah Soft Skills I
+2
+6
+SD211134
+Etika Profesi
+2
+7
+Reguler
+SD2111XX
+Mata Kuliah Wajib Tambahan
+3
+Total
+23
+Semester 7
+SD211135
+Seminar Proposal
+2
+7
+SD2111XX
+Mata Kuliah Wajib Tambahan
+3
+7
+SD2111XX
+Mata Kuliah Wajib Tambahan
+3
+7
+SD2111XX
+Mata Kuliah Wajib Tambahan
+3
+7
+Total
+11
+Semester  8
+SD211136
+Skripsi
+4
+8
+Total
+8
+Total SKS Keseluruhan
+149
+Mata Kuliah Wajib Tambahan
+SD211128
+Data Mining II
+3
+5/6/7
+SD211129
+Machine Learning II
+3
+5/6/7
+SD211132
+Dasar Perencanaan Proyek Sains Data
+3
+5/6/7
+SD211131
+Penelitian Sains Data
+3
+5/6/7
+SD211130
+Deep Learning
+3
+5/6/7
+MBKM Studi 
+Independen 
+(Konversi 20 
+SKS)
+MBKM Magang 
+Mandiri 
+(Konversi 20 
+SKS)
+Simulasi Ekuivalensi dan BKP MBKM (Angkatan 2021)
+SIMULASI
+SIMULASI
+Tambahan Mata Kuliah 
+Pilihan VI 2 sks
+agar mencapai total 
+konversi 20 SKS
+Tambahan Mata Kuliah 
+Pilihan VI 2 sks
+agar mencapai total 
+konversi 20 SKS
+ KODE
+MK
+SKS
+SMT
+Kurikulum 2021
+UV21007
+Pancasila
+2
+1
+UV21010
+Bahasa Inggris
+3
+1
+DS200102
+MATEMATIKA SAINS DATA
+3
+1
+DS200105
+PENGANTAR STATISTIK
+3
+1
+DS200101
+ALGORITMA & PEMROGRAMAN DASAR
+3
+1
+Ekuivalensi
+DS200104
+PENGANTAR SAINS DATA
+3
+1
+SD 201103
+PENGANTAR IoT
+3
+1
+>>
+SD2212XX
+Mata Kuliah Pilihan IV
+3
+6
+Semester 2
+UV21008
+Kewarganegaraan
+2
+2
+UV2100X
+Agama
+2
+2
+SD211106
+Matematika Sains Data II
+3
+2
+SD211108
+Algoritma dan Pemrograman Lanjut
+3
+2
+SD211109
+Konsep Basis Data
+3
+2
+SD221137
+Data Wrangling
+3
+2
+SD211113
+Statistika Komputasi
+3
+2
+SD211110
+Elemen Kecerdasan Buatan
+2
+2 <-- 1
+21
+Simulasi Ekuivalensi (Angkatan 2022)

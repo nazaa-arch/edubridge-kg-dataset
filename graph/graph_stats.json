@@ -1,0 +1,90 @@
+{
+ "node": {
+  "program_studi": 12,
+  "mata_kuliah": 533,
+  "job_role": 294,
+  "skill": 115
+ },
+ "edge": {
+  "program_studi|memiliki_mk|mata_kuliah": 533,
+  "mata_kuliah|teaches_skill|skill": 674,
+  "job_role|requires_skill|skill": 3101,
+  "mata_kuliah|rev_memiliki_mk|program_studi": 533,
+  "skill|rev_teaches_skill|mata_kuliah": 674,
+  "skill|rev_requires_skill|job_role": 3101,
+  "skill|co_occurs_with|skill": 2070,
+  "mata_kuliah|prerequisite_of|mata_kuliah": 36,
+  "mata_kuliah|rev_prerequisite_of|mata_kuliah": 36
+ },
+ "fitur_dim": {
+  "program_studi": "embedding ID dilatih (64-d)",
+  "mata_kuliah": 388,
+  "job_role": 394,
+  "skill": 390
+ },
+ "jumlah_tipe_relasi": 9,
+ "sparsity": {
+  "MK x Skill": 0.989,
+  "Job x Skill": 0.9083
+ },
+ "tanpa_busur": {
+  "mata_kuliah_tanpa_skill": 78,
+  "job_tanpa_skill": 4,
+  "skill_tanpa_course_maupun_job": 1,
+  "skill_hanya_di_job_bukan_course": 37,
+  "skill_hanya_di_course_bukan_job": 16
+ },
+ "derajat_skill_total": {
+  "min": 0,
+  "median": 17.0,
+  "maks": 191,
+  "top5": [
+   [
+    "Statistika",
+    191
+   ],
+   [
+    "Analitik Data",
+    158
+   ],
+   [
+    "SQL",
+    151
+   ],
+   [
+    "Kecerdasan Buatan",
+    148
+   ],
+   [
+    "Python",
+    144
+   ]
+  ]
+ },
+ "co_occurs": {
+  "jumlah_pasangan": 1035,
+  "MIN_COUNT": 5,
+  "PMI_MIN": 0.0,
+  "simetris": true
+ },
+ "mk_per_prodi": {
+  "U01": 58,
+  "U02": 42,
+  "U03": 46,
+  "U04": 33,
+  "U05": 57,
+  "U06": 46,
+  "U07": 30,
+  "U08": 34,
+  "U09": 43,
+  "U10": 58,
+  "U11": 47,
+  "U12": 39
+ },
+ "nan_di_fitur": {
+  "mata_kuliah": false,
+  "job_role": false,
+  "skill": false
+ },
+ "model_teks": "paraphrase-multilingual-MiniLM-L12-v2"
+}

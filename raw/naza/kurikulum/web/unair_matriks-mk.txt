@@ -1,0 +1,193 @@
+Langsung ke konten
+SMaRT
+Universitas Airlangga
+Beranda
+Fakultas
+Login
+Program studi
+/
+Teknologi Maju dan Multidisiplin
+Sarjana
+S1 Teknologi Sains Data
+
+Teknologi Maju dan Multidisiplin · Universitas Airlangga
+
+Akreditasi nasional
+Baik Sekali
+Koordinator program studi
+Dr. Dwi Rantini, S.Si.
+Jenjang kualifikasi
+Jenjang 6 - Sarjana (S1)
+Tanggal berdiri
+13 September 2019
+Profil prodi
+Profil lulusan dan CPL
+Matriks CPL
+Matriks mata kuliah
+Kurikulum
+Pengukuran
+
+Matriks mata kuliah
+
+Matriks mata kuliah dan CPL
+
+Kontribusi (bobot %) setiap mata kuliah terhadap Capaian Pembelajaran Lulusan (CPL) Program Studi S1 Teknologi Sains Data.
+
+78
+Mata kuliah
+8
+CPL terpetakan
+297
+Total mapping
+Kurikulum 2025
+Tahun kurikulum
+Bobot kontribusi mata kuliah terhadap CPL, Kurikulum 2025
+No	Mata kuliah	CPL-0	CPL-1	CPL-2	CPL-3	CPL-4	CPL-5	CPL-6	CPL-7
+1	FTM25601001 - Pengantar Sains Data	–	4%	6%	–	–	1%	4%	2%
+2	FTM25601002 - Domain Pengetahuan Sains Data	–	4%	6%	–	–	1%	4%	2%
+3	FTM25601003 - Statistika Dasar	–	3%	3%	–	–	1%	–	–
+4	FTM25601004 - Algoritma dan Pemrograman	–	3%	3%	–	–	1%	–	–
+5	FTM25601005 - Kalkulus I	–	4%	4%	–	–	1%	–	–
+6	FTM25601006 - Pengantar Teknologi Maju	–	–	–	–	–	1%	1%	2%
+7	FTM25601007 - Fisika Dasar	–	–	–	–	–	1%	1%	2%
+8	FTM25601008 - Bahasa Inggris I	–	–	–	–	–	1%	2%	2%
+9	FTM25601009 - Probabilitas	–	6%	6%	–	1%	1%	2%	2%
+10	FTM25601010 - Pemodelan Statistika	–	7%	7%	3%	1%	1%	2%	2%
+11	FTM25601011 - Matematika Diskrit	–	–	–	2%	2%	2%	1%	1%
+12	FTM25601012 - Struktur Data	–	6%	6%	2%	2%	2%	1%	1%
+13	FTM25601013 - Eksplorasi dan Visualisasi Data	–	6%	6%	2%	2%	2%	2%	2%
+14	FTM25601014 - Data Acquisition, Management, and Governance	–	6%	6%	2%	2%	2%	2%	2%
+15	FTM25601015 - Kalkulus II	–	4%	4%	–	–	1%	–	–
+16	FTM25601016 - Statistika Matematika	–	–	–	2%	2%	–	–	–
+17	FTM25601017 - Pemodelan Stokastik	–	–	–	3%	2%	–	–	–
+18	FTM25601019 - Basis Data	–	6%	6%	3%	2%	2%	–	–
+19	FTM25601020 - Data Mining	–	–	–	3%	2%	2%	–	–
+20	FTM25601021 - Komputasi Statistika	–	–	–	3%	2%	2%	–	–
+21	FTM25601022 - Official Statistics	–	–	–	2%	2%	2%	2%	4%
+22	FTM25601023 - Regresi Terapan	–	–	–	3%	2%	–	–	–
+23	FTM25601024 - Analisis Data Spasial	–	–	–	3%	2%	2%	4%	4%
+24	FTM25601025 - Pemodelan Data Eksperimen	–	–	–	2%	2%	2%	4%	4%
+25	FTM25601026 - Bahasa Inggris II	–	–	–	–	2%	2%	4%	4%
+26	FTM25601027 - Analisis Multivariat	–	–	–	–	2%	2%	–	–
+27	FTM25601028 - Metode Optimasi	–	–	–	2%	2%	2%	2%	2%
+28	FTM25601029 - Machine Learning	–	7%	7%	2%	2%	2%	2%	2%
+29	FTM25601030 - Data Warehouse	–	–	–	2%	2%	2%	2%	2%
+30	FTM25601031 - Software Development and Maintenance	–	–	–	2%	2%	2%	–	–
+31	FTM25601032 - Data Privacy and Security	–	–	–	2%	2%	2%	2%	2%
+32	FTM25601033 - Matriks dan Peubah Kompleks	–	–	–	–	2%	2%	–	–
+33	FTM25601034 - Analisis Ketahanan Hidup	–	–	–	2%	2%	2%	–	–
+34	FTM25601035 - Regresi Nonparametrik	–	–	–	2%	2%	2%	–	–
+35	FTM25601036 - Ekonometrika	–	–	–	2%	2%	2%	4%	4%
+36	FTM25601037 - Manajemen Jaringan	–	–	–	2%	2%	2%	–	–
+37	FTM25601038 - Pengolahan Citra	–	–	–	3%	2%	2%	–	–
+38	FTM25601039 - Big Data Analytics	–	6%	6%	3%	2%	2%	–	–
+39	FTM25601040 - Analitika Bisnis	–	–	–	2%	2%	2%	4%	4%
+40	FTM25601041 - Sains Data Consulting	–	–	–	2%	2%	2%	4%	4%
+41	FTM25601042 - Metodologi Penelitian	–	–	–	–	2%	2%	2%	2%
+42	FTM25601043 - Praktik Kerja Lapangan	–	6%	6%	–	1%	2%	2%	2%
+43	FTM25601044 - Kewirausahaan	–	–	–	2%	2%	2%	2%	2%
+44	FTM25601045 - Agama Islam II	–	–	–	–	1%	2%	2%	2%
+45	FTM25601046 - Agama Katolik II	–	–	–	–	1%	2%	2%	2%
+46	FTM25601047 - Agama Protestan II	–	–	–	–	1%	2%	2%	2%
+47	FTM25601048 - Agama Hindu II	–	–	–	–	1%	2%	2%	2%
+48	FTM25601049 - Agama Budha II	–	–	–	–	1%	2%	2%	2%
+49	FTM25601050 - Agama Konghucu II	–	–	–	–	1%	2%	2%	2%
+50	FTM25601051 - Metode Numerik	–	6%	6%	–	2%	2%	–	–
+51	FTM25601052 - Pemodelan Runtun Waktu	–	–	–	3%	2%	2%	–	–
+52	FTM25601053 - Analisis Data Kategorik	–	–	–	3%	2%	2%	–	–
+53	FTM25601054 - Analisis Data Medis	–	–	–	3%	2%	2%	–	–
+54	FTM25601055 - Integrasi Aplikasi Korporasi	–	–	–	2%	2%	2%	–	–
+55	FTM25601056 - Natural Language Processing	–	–	–	3%	2%	2%	–	–
+56	FTM25601057 - Komunikasi Komputasional	–	–	–	3%	2%	2%	2%	2%
+57	FTM25601058 - Etika Profesi Sains Data	–	–	–	3%	2%	2%	2%	2%
+58	FTM25601059 - Proyek Sains Data	–	6%	6%	3%	2%	2%	4%	4%
+59	FTM25601060 - KKN	–	–	–	–	2%	2%	2%	2%
+60	FTM25601061 - Proposal Skripsi	–	–	–	2%	2%	1%	2%	2%
+61	FTM25601062 - Kapita Selekta Sains Data	–	6%	6%	3%	2%	1%	2%	2%
+62	FTM25601063 - Pengolahan Sinyal	–	–	–	3%	2%	1%	–	–
+63	FTM25601064 - Pengendalian Mutu Statistik	–	–	–	2%	2%	1%	4%	4%
+64	FTM25601065 - Studi Lapangan dan Integrasi Kompetensi	–	–	–	–	1%	1%	4%	4%
+65	FTM25601066 - Magang Industri dan Penerapan Keilmuan	–	–	–	–	1%	1%	4%	4%
+66	FTM25601067 - Pengalaman Industri dan Rekognisi Pembelajaran	–	–	–	–	1%	1%	4%	4%
+67	FTM25601068 - Praktik Dunia Usaha dan Dunia Industri	–	–	–	–	1%	1%	4%	4%
+68	FTM25601069 - Skripsi	–	–	–	2%	2%	1%	2%	2%
+69	UAK25000001 - Agama Islam 1	15%	–	–	–	–	–	–	–
+70	UAK25000007 - Pancasila	15%	–	–	–	–	–	–	–
+71	UAK25000008 - Kewarganegaraan	15%	–	–	–	–	–	–	–
+72	UAK25000009 - Bahasa Indonesia	15%	–	–	–	–	–	–	–
+73	UAK25000010 - Data dan Pustaka	10%	–	–	–	–	–	–	–
+74	UAK25000011 - Logika dan Pemikiran Kritis	10%	–	–	–	–	–	–	–
+75	UAK25000012 - Pengembangan Diri Kewirausahaan	10%	–	–	–	–	–	–	–
+76	UAK25000013 - Inovasi dan Kolaborasi Bisnis	10%	–	–	–	–	–	–	–
+77	UAR25000003 - Biologi Dasar	–	2%	–	–	–	–	–	–
+78	UAR25000004 - Kimia Dasar	–	2%	–	–	–	–	–	–
+–	Total bobot (target 100%)	100%	100%	100%	100%	105%	110%	110%	110%
+Data akademik: SMaRT Universitas Airlangga
+SMaRT
+Universitas Airlangga
+Program studi
+Situs UNAIR
+Fakultas dan unit akademik
+Ekonomi dan Bisnis
+14
+, 14 program studi
+Farmasi
+5
+, 5 program studi
+Hukum
+4
+, 4 program studi
+Ilmu Budaya
+7
+, 7 program studi
+Ilmu Kesehatan, Kedokteran dan Ilmu Alam
+6
+, 6 program studi
+Ilmu Sosial dan Ilmu Politik
+14
+, 14 program studi
+Kedokteran
+49
+, 49 program studi
+Kedokteran Gigi
+13
+, 13 program studi
+Kedokteran Hewan
+7
+, 7 program studi
+Keperawatan
+5
+, 5 program studi
+Kesehatan Masyarakat
+8
+, 8 program studi
+Perikanan dan Kelautan
+4
+, 4 program studi
+Psikologi
+6
+, 6 program studi
+Sains dan Teknologi
+13
+, 13 program studi
+Sekolah Pascasarjana
+9
+, 9 program studi
+Teknologi Maju dan Multidisiplin
+5
+, 5 program studi
+Vokasi
+22
+, 22 program studi
+Program studi
+Semua program studi (191)
+Diploma 3 (D3)
+Sarjana Terapan (D4)
+Sarjana (S1)
+Magister (S2)
+Doktor (S3)
+Profesi
+Spesialis
+Subspesialis (Sub Spesialis)
+
+Universitas Airlangga · Kurikulum berbasis capaian pembelajaran

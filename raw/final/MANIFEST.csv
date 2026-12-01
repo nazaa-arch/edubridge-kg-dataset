@@ -1,0 +1,19 @@
+file,contributor,origin,used,note
+jobs/lowongan_mentah_gabungan.csv,sandi+naza,22 berkas naza/jobs + sandi/lowongan_data_ai_indonesia_gabungan.csv,True,1472 baris Naza + 398 baris Sandi; kolom raw_contributor/origin_file menandai asal
+kurikulum/kurikulum_unesa.csv,sandi,sandi/kurikulum/kurikulum_unesa.csv,True,dipakai apa adanya
+kurikulum/kurikulum_its.csv,sandi,sandi/kurikulum/kurikulum_its.csv,True,dipakai apa adanya
+kurikulum/kurikulum_unair.csv,sandi,sandi/kurikulum/kurikulum_unair.csv,True,dipakai apa adanya
+kurikulum/kurikulum_ipb.csv,sandi,sandi/kurikulum/kurikulum_ipb.csv,True,dipakai apa adanya
+kurikulum/kurikulum_upnvjatim.csv,sandi,sandi/kurikulum/kurikulum_upnvjatim.csv,True,dipakai apa adanya
+(tidak disalin) sandi/kurikulum/kurikulum_itera.csv,sandi,sandi/kurikulum/kurikulum_itera.csv,False,"tetap tersimpan di sandi/; header dan delimiter rusak (titik koma), data ITERA diambil dari API publik (Naza) yang strukturnya bersih"
+kurikulum/itera_courses_api.json,naza,naza/kurikulum/itera_courses_api.json,True,API publik sd.itera.ac.id/api/courses
+kurikulum/itera_course_detail.json,naza,naza/kurikulum/itera_course_detail.json,True,API publik ITERA (2 MK punya halaman detail)
+kurikulum/its_silabus_text.csv,naza,naza/kurikulum/its_silabus_text.csv,True,teks silabus PDF ITS per MK
+kurikulum/upn_rps_text.json,naza,naza/kurikulum/upn_rps_text.json,True,RPS publik UPN Jatim (20 MK)
+kurikulum/kurikulum_uns.csv,naza,naza/kurikulum/kurikulum_uns.csv,True,sd.fatisda.uns.ac.id
+kurikulum/uns_deskripsi.json,naza,naza/kurikulum/uns_deskripsi.json,True,deskripsi MK UNS
+kurikulum/kurikulum_ut.csv,naza,naza/kurikulum/kurikulum_ut.csv,True,Katalog UT 2024/2025 (PDF)
+kurikulum/kurikulum_uin_salatiga.csv,naza,naza/kurikulum/kurikulum_uin_salatiga.csv,True,"Dokumen Kurikulum UIN Salatiga 2023 (PDF, diunduh manual)"
+kurikulum/kurikulum_ub.csv,naza,naza/kurikulum/kurikulum_ub.csv,True,"statistika.ub.ac.id (PDF halaman, diunduh manual)"
+kurikulum/kurikulum_telkom_surabaya.csv,naza,naza/kurikulum/kurikulum_telkom_surabaya.csv,True,"bds-sby.telkomuniversity.ac.id (PDF halaman, diunduh manual)"
+kurikulum/kurikulum_telkom_bandung.csv,naza,naza/kurikulum/kurikulum_telkom_bandung.csv,True,"bds.telkomuniversity.ac.id (HTML halaman, disimpan manual)"

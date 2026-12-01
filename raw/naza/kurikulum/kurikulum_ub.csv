@@ -1,0 +1,69 @@
+semester,name,name_en,sks,category
+1,Kewarganegaraan,,2,Wajib
+1,Agama,,2,Wajib
+1,Pancasila,,2,Wajib
+1,Bahasa Indonesia,,2,Wajib
+1,Bahasa Inggris,,2,Wajib
+1,Matematika Diskrit,,3,Wajib
+1,Pemrograman Dasar,,3,Wajib
+1,Metode Statistika I,,3,Wajib
+1,Dasar-dasar Sistem Komputer,,3,Wajib
+2,Aljabar Linier,,3,Wajib
+2,Metode Statistika II,,3,Wajib
+2,Pengantar Teori Peluang,,3,Wajib
+2,Metode Sains Data I,,3,Wajib
+2,Manajemen Bisnis,,3,Wajib
+2,Basis Data,,3,Wajib
+2,Teknik Visualisasi Data,,3,Wajib
+3,Metode Sains Data II,,3,Wajib
+3,Kalkulus,,3,Wajib
+3,Pengantar Pembelajaran Mesin,,3,Wajib
+3,SIM,,3,Wajib
+3,Pemrosesan dan Akuisisi Data,,3,Wajib
+3,Pemrograman Lanjut,,3,Wajib
+3,Proses Stokastik,,3,Wajib
+4,Kewirausahaan,,2,Wajib
+4,Analisis Prediksi dan Prognosis,,3,Wajib
+4,Manajemen Kualitas Perangkat Lunak,,3,Wajib
+4,Teknik Optimasi,,3,Wajib
+4,Data Warehousing,,3,Wajib
+4,Teknik Sampling dan Survei,,3,Wajib
+4,Komunikasi Data,,3,Wajib
+4,Pembelajaran Mesin,,3,Wajib
+4,Teori Pengkodean dan Informasi,,3,Wajib
+5,Pengabdian Kepada Masyarakat,KKNT,4,Wajib
+5,Data Mining,,3,Wajib
+5,Kecerdasan Buatan,Artificial Intelligence,3,Wajib
+5,Sistem Operasi,Operating System,3,Wajib
+5,Pemrosesan Sinyal,Signal Procesing,3,Wajib
+5,Analisis Big Data,,3,Wajib
+5,E-commerce,,3,Wajib
+7,PKL,,4,Wajib
+8,Skripsi,,6,Wajib
+5,Komunikasi dan Inisiasi,,2,Pilihan
+5,Software Engineering,,2,Pilihan
+5,Manajemen Proyek,,2,Pilihan
+5,Risk Management,,2,Pilihan
+6,Struktur Data,,3,Pilihan
+6,Business Intelligent,,3,Pilihan
+6,Time Series,,3,Pilihan
+6,Analisis Regresi,,3,Pilihan
+6,Analisis Numerik,,3,Pilihan
+6,Analisis Data Kategorik,,3,Pilihan
+6,Analisis Multivariat,,3,Pilihan
+6,Deep Learning,,3,Pilihan
+6,Medical Image Analysis,,3,Pilihan
+6,Text Mining,,3,Pilihan
+6,Model Logika Fuzzy,,3,Pilihan
+6,Natural Language Procesing,,3,Pilihan
+6,Model Jaringan Syaraf Tiruan,,3,Pilihan
+6,Cloud Computing,,3,Pilihan
+6,Smart City,,3,Pilihan
+6,Internet of Thing (kasus pertanian),,3,Pilihan
+7,E-commerce,,2,Pilihan
+7,Software Testing,,2,Pilihan
+7,GLM,,3,Pilihan
+7,Pemodelan Statistik (Structural Equation Modeling),,3,Pilihan
+7,Statistical Learning,,3,Pilihan
+7,Bayesian Modelling,,3,Pilihan
+7,Any Function Modelling,,3,Pilihan

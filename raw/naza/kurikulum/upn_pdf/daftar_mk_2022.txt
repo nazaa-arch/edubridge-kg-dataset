@@ -1,0 +1,1104 @@
+Kurikulum Berbasis Kebijakan MBKM Program Studi Sains Data 
+Fakultas Ilmu Komputer - Universitas Pembangunan Nasional "Veteran" Jawa Timur 
+ 
+Semester 
+ 
+Kode MK 
+Mata Kuliah 
+SKS 
+ 
+Prasyarat 
+ 
+Rekognisi BKP MBKM 
+Versi Bahasa Indonesia 
+Versi Bahasa Inggris 
+Teori 
+Praktik 
+ 
+ 
+ 
+I 
+UV21007 
+Pancasila 
+Pancasila 
+2 
+ 
+ 
+- 
+UV21010 
+Bahasa Inggris 
+General English 
+3 
+ 
+ 
+- 
+SD211101 
+Matematika Sains Data I 
+Mathematics for Data Science I 
+3 
+ 
+ 
+- 
+SD211102 
+Pengantar Statistika 
+Introduction to Statistics 
+3 
+ 
+ 
+- 
+SD211103 
+Algoritma dan Pemrograman Dasar 
+Introduction to Programming and Algorithms 
+2 
+1 
+ 
+- 
+SD211105 
+Pengantar Sains Data 
+Introduction to Data Science 
+2 
+1 
+ 
+- 
+SD211110 
+Elemen Kecerdasan Buatan 
+Elements of Artificial Intelligence 
+2 
+ 
+ 
+- 
+ 
+Total 
+17 
+2 
+ 
+- 
+ 
+Total SKS I 
+19 
+ 
+- 
+Semester 
+Kode MK 
+Mata Kuliah 
+SKS 
+Prasyarat 
+Rekognisi BKP MBKM 
+Versi Bahasa Indonesia 
+Versi Bahasa Inggris 
+Teori 
+Praktik 
+ 
+ 
+ 
+II 
+UV21008 
+Kewarganegaraan 
+Civic Education 
+2 
+ 
+ 
+- 
+UV2100X 
+Agama 
+Religion 
+2 
+ 
+ 
+- 
+SD211106 
+Matematika Sains Data II 
+Mathematics for Data Science II 
+3 
+ 
+Matematika Sains Data I 
+- 
+SD211108 
+Algoritma dan Pemrograman Lanjut 
+Advanced Programming and Algorithms 
+2 
+1 
+Algoritma dan Pemrograman Dasar 
+- 
+SD211109 
+Konsep Basis Data 
+Introduction to Database Concepts 
+2 
+1 
+Algoritma dan Pemrograman Dasar 
+- 
+SD221137 
+Data Wrangling 
+Data Wrangling 
+2 
+1 
+Algoritma dan Pemrograman Dasar, Pengantar Statistika 
+- 
+SD211113 
+Statistika Komputasi 
+Computational Statistics 
+2 
+1 
+Algoritma dan Pemrograman Dasar, Pengantar Statistika 
+- 
+ 
+Total 
+15 
+4 
+ 
+- 
+ 
+Total SKS I 
+19 
+ 
+- 
+Semester 
+Kode MK 
+Mata Kuliah 
+SKS 
+Prasyarat 
+Rekognisi BKP MBKM 
+Versi Bahasa Indonesia 
+Versi Bahasa Inggris 
+Teori 
+Praktik 
+ 
+ 
+ 
+III 
+UV21011 
+Bela Negara 
+State Defense 
+2 
+1 
+ 
+- 
+SD211111 
+Matematika Diskrit 
+Discrete Mathematics 
+3 
+ 
+Matematika Sains Data I, Algoritma dan Pemrograman Dasar 
+- 
+SD211112 
+Aljabar Linier 
+Linear Algebra 
+3 
+ 
+Matematika Sains Data I 
+- 
+SD211123 
+Analisis Data Eksploratif 
+Exploratory Data Analysis 
+2 
+1 
+Data Wrangling 
+- 
+SD211114 
+Statistika Regresi 
+Regression Statistics 
+2 
+1 
+Pengantar Statistika 
+- 
+SD211115 
+Basis Data Lanjut 
+Advanced Database 
+2 
+1 
+Konsep Basis Data 
+- 
+SD211118 
+Analisis Numerik 
+Numerical Analytics 
+3 
+ 
+ 
+- 
+ 
+Total 
+17 
+4 
+ 
+- 
+ 
+Total SKS I 
+21 
+ 
+- 
+Semester 
+Kode MK 
+Mata Kuliah 
+SKS 
+Prasyarat 
+Rekognisi BKP MBKM 
+Versi Bahasa Indonesia 
+Versi Bahasa Inggris 
+Teori 
+Praktik 
+ 
+ 
+ 
+IV 
+UV21013 
+Kepemimpinan 
+Leadership 
+2 
+ 
+ 
+- 
+UV21009 
+Bahasa Indonesia 
+Indonesian Language 
+2 
+ 
+ 
+- 
+SD211119 
+Statistika Multivariat 
+Multivariate Statistics 
+2 
+1 
+Aljabar Linear 
+- 
+SD211120 
+Big Data 
+Big Data 
+2 
+1 
+Basis Data Lanjut 
+- 
+SD211124 
+Machine Learning I 
+Machine Learning I 
+2 
+1 
+Pengantar Statistika, Pengantar Sains Data 
+- 
+SD211125 
+Data Mining I 
+Data Mining I 
+2 
+1 
+Pengantar Statistika, Pengantar Sains Data 
+- 
+SD211126 
+Komputasi Awan 
+Cloud Computing 
+2 
+1 
+ 
+- 
+ 
+Total 
+14 
+5 
+ 
+- 
+ 
+Total SKS I 
+19 
+ 
+- 
+Semester 
+Kode MK 
+Mata Kuliah 
+SKS 
+Prasyarat/Keterangan 
+Rekognisi BKP MBKM 
+Versi Bahasa Indonesia 
+Versi Bahasa Inggris 
+Teori 
+Praktik 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+V 
+ 
+ 
+SD211133 
+ 
+ 
+Praktik Kerja Lapangan [Kondisional] 
+Internship [Conditional] 
+2 
+ 
+1.) Jika menambah/mengkonversi MK Praktik Kerja Lapangan DAN 
+Kuliah Kerja Nyata di SMT V, maka juga menambah/mengkonversi 
+MK Soft Skills I di SMT V 
+ 
+2.) Jika menambah/mengkonversi MK Praktik Kerja Lapangan 
+ATAU Kuliah Kerja Nyata di SMT V, maka juga 
+menambah/mengkonversi MK Soft Skills I dan II di SMT V 
+ 
+3.) Jika TIDAK menambah/mengkonversi MK Praktik Kerja 
+Lapangan DAN Kuliah Kerja Nyata di SMT V, maka harus 
+menambah/mengkonversi MK Soft Skills I dan II di SMT V 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+BKP MBKM 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+SD211127 
+ 
+ 
+ 
+ 
+Kuliah Kerja Nyata [Kondisional] 
+ 
+ 
+ 
+ 
+Community Service Program [Conditional] 
+ 
+ 
+ 
+ 
+2 
+ 
+SD2212XX 
+Mata Kuliah Pilihan I 
+Elective Courses I 
+2 
+1 
+ 
+SD2212XX 
+Mata Kuliah Pilihan II 
+Elective Courses II 
+2 
+1 
+ 
+SD2212XX 
+Mata Kuliah Pilihan III 
+Elective Courses III 
+2 
+1 
+ 
+SD2212XX 
+Mata Kuliah Pilihan IV 
+Elective Courses IV 
+2 
+1 
+ 
+SD2212XX 
+Mata Kuliah Pilihan V 
+Elective Courses V 
+2 
+ 
+ 
+ 
+ 
+ 
+ 
+SD2212XX 
+ 
+ 
+Mata Kuliah Pilihan VI [Kondisional] 
+ 
+ 
+Elective Courses VI [Conditional] 
+ 
+ 
+2 
+ 
+ 
+MK Pilihan VI dapat ditambah/dikonversi jika MK Praktik Kerja 
+Lapangan DAN Kuliah Kerja Nyata TIDAK ditambah/dikonversi di 
+semester V 
+SD2213XX 
+SD2213XX 
+SD2111XX 
+Mata Kuliah Soft Skills I [Kondisional] 
+Soft Skills Courses I [Conditional] 
+2 
+ 
+Menyesuaikan Pemilihan MK Praktik Kerja Lapangan dan/atau 
+Kuliah Kerja Nyata di SMT V 
+Mata Kuliah Soft Skills II [Kondisional] 
+Soft Skills Courses II [Conditional] 
+2 
+ 
+Mata Kuliah Wajib Tambahan 
+Additional Compulsory Courses 
+2 
+1 
+Sesuai Prasyarat Mata Kuliah Wajib 
+- 
+ 
+Total 
+18 
+5 
+ 
+ 
+ 
+Total SKS I 
+23 
+ 
+ 
+Semester 
+Kode MK 
+Mata Kuliah 
+SKS 
+Prasyarat 
+Rekognisi BKP MBKM 
+Versi Bahasa Indonesia 
+Versi Bahasa Inggris 
+Teori 
+Praktik 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+VI 
+ 
+SD211133 
+ 
+Praktik Kerja Lapangan [Kondisional] 
+Internship [Conditional] 
+2 
+ 
+1.) Jika menambah/mengkonversi MK Praktik Kerja Lapangan DAN 
+Kuliah Kerja Nyata di SMT VI, maka juga menambah/mengkonversi 
+MK Soft Skills I di SMT VI 
+ 
+2.) Jika menambah/mengkonversi MK Praktik Kerja Lapangan 
+ATAU Kuliah Kerja Nyata di SMT VI, maka juga 
+menambah/mengkonversi MK Soft Skills I dan II di SMT VI 
+ 
+3.) Jika TIDAK menambah/mengkonversi MK Praktik Kerja 
+Lapangan DAN Kuliah Kerja Nyata di SMT VI, maka harus 
+menambah/mengkonversi MK Soft Skills I dan II di SMT VI 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+BKP MBKM 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+SD211127 
+ 
+ 
+ 
+ 
+ 
+Kuliah Kerja Nyata [Kondisional] 
+ 
+ 
+ 
+ 
+ 
+Community Service Program [Conditional] 
+ 
+ 
+ 
+ 
+ 
+2 
+ 
+SD2212XX 
+Mata Kuliah Pilihan I 
+Elective Courses I 
+2 
+1 
+ 
+SD2212XX 
+Mata Kuliah Pilihan II 
+Elective Courses II 
+2 
+1 
+ 
+SD2212XX 
+Mata Kuliah Pilihan III 
+Elective Courses III 
+2 
+1 
+ 
+SD2212XX 
+Mata Kuliah Pilihan IV 
+Elective Courses IV 
+2 
+1 
+ 
+SD2212XX 
+Mata Kuliah Pilihan V 
+Elective Courses V 
+2 
+ 
+ 
+ 
+ 
+ 
+SD2212XX 
+ 
+Mata Kuliah Pilihan VI [Kondisional] 
+ 
+Elective Courses VI [Conditional] 
+ 
+2 
+ 
+MK Pilihan VI dapat ditambah/dikonversi jika MK Praktik Kerja 
+Lapangan DAN Kuliah Kerja Nyata telah ditambah/dikonversi di 
+semester V (sebelumnya) agar mencapai 144 sks 
+SD2213XX 
+SD2213XX 
+SD2111XX 
+Mata Kuliah Soft Skills I [Kondisional] 
+Soft Skills Courses I [Conditional] 
+2 
+ 
+Menyesuaikan Pemilihan MK Praktik Kerja Lapangan dan/atau 
+Kuliah Kerja Nyata di SMT VI 
+Mata Kuliah Soft Skills II [Kondisional] 
+Soft Skills Courses II [Conditional] 
+2 
+ 
+Mata Kuliah Wajib Tambahan 
+Additional Compulsory Courses 
+2 
+1 
+Sesuai Prasyarat Mata Kuliah Wajib 
+- 
+ 
+Total 
+18 
+5 
+ 
+ 
+ 
+Total SKS I 
+23 
+ 
+ 
+Semester 
+Kode MK 
+Mata Kuliah 
+SKS 
+Prasyarat 
+Rekognisi BKP MBKM 
+Versi Bahasa Indonesia 
+Versi Bahasa Inggris 
+Teori 
+Praktik 
+ 
+SD211134 
+Etika Profesi 
+Professional Ethics 
+2 
+ 
+ 
+Permadi Prodi Hukum 
+  
+ 
+ 
+ 
+VII 
+SD211135 
+Seminar Proposal 
+Proposal Seminar 
+2 
+ 
+Telah menempuh minimal 120 SKS 
+- 
+ 
+UV21012 
+ 
+Kewirausahaan 
+ 
+Entrepreneurship 
+ 
+3 
+ 
+ 
+ 
+- 
+SD2111XX 
+Mata Kuliah Wajib Tambahan 
+Additional Compulsory Courses 
+2 
+1 
+Sesuai Prasyarat Mata Kuliah Wajib 
+ 
+- 
+SD2111XX 
+Mata Kuliah Wajib Tambahan 
+Additional Compulsory Courses 
+2 
+1 
+Sesuai Prasyarat Mata Kuliah Wajib 
+SD2111XX 
+Mata Kuliah Wajib Tambahan 
+Additional Compulsory Courses 
+2 
+1 
+Sesuai Prasyarat Mata Kuliah Wajib 
+ 
+Total 
+13 
+3 
+ 
+ 
+Total SKS I 
+16 
+ 
+ 
+Semester 
+Kode MK 
+Mata Kuliah 
+SKS 
+Prasyarat 
+Rekognisi BKP MBKM 
+Versi Bahasa Indonesia 
+Versi Bahasa Inggris 
+Teori 
+Praktik 
+ 
+VIII 
+SD211136 
+Skripsi 
+Undergraduate Thesis 
+4 
+ 
+Telah Menempuh minimal 135 SKS dan Seminar Proposal 
+ 
+- 
+Total 
+4 
+0 
+ 
+Total SKS I 
+4 
+ 
+Semester 
+Kode MK 
+Mata Kuliah Wajib Tambahan 
+SKS 
+Prasyarat 
+Versi Bahasa Indonesia 
+Versi Bahasa Inggris 
+Teori 
+Praktik 
+ 
+ 
+V/VI/VII 
+SD211128 
+Data Mining II 
+Data Mining II 
+2 
+1 
+Data Mining I 
+SD211129 
+Machine Learning II 
+Machine Learning II 
+2 
+1 
+Machine Learning I 
+SD211132 
+Dasar Perencanaan Proyek Sains Data 
+Data Science Project Planning Basic 
+2 
+1 
+ 
+SD211131 
+Penelitian Sains Data 
+Data Science Research 
+2 
+1 
+ 
+SD211130 
+Deep Learning 
+Deep Learning 
+2 
+1 
+Elements of Artificial Intelligence, Machine Learning I 
+144 
+Semester 
+Kode MK 
+MATA KULIAH PILIHAN 
+SKS 
+ 
+Kode Lama 
+Versi Bahasa Indonesia 
+Versi Bahasa Inggris 
+Teori 
+Praktik 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+V/VI 
+SD221201 
+Statistika Nonparametrik 
+Nonparametric Statistics 
+2 
+1 
+SD211237 
+SD221202 
+Manajemen dan Kebijakan Big Data 
+Big Data Management and Policy 
+2 
+1 
+SD211238 
+SD221203 
+Perangkat Lunak Open Source Big Data 
+Big Data Open Source Software 
+2 
+1 
+SD211239 
+SD221204 
+Kapita Selekta 
+Capita Selecta 
+2 
+1 
+SD211240 
+SD221205 
+Proyek Basis Data 
+Database Project 
+2 
+1 
+SD211242 
+SD221206 
+Analitik Media Sosial (SDS) 
+Social Media Analytics (SDS) 
+2 
+1 
+SD211243 
+SD221207 
+People Analytics (SDS) 
+People Analytics (SDS) 
+2 
+1 
+SD211244 
+SD221208 
+Natural Language Processing (SDS) * 
+Natural Language Processing (SDS) * 
+2 
+1 
+SD211245 
+SD221209 
+Kecerdasan Bisnis (FDS) * 
+Business Intelligence (FDS) * 
+2 
+1 
+SD211246 
+SD221210 
+Analisis Segmentasi Pelanggan (FDS) 
+Customer Segmentation Analysis (FDS) 
+2 
+1 
+SD211247 
+SD221211 
+Pemodelan Data Bisnis (FDS) 
+Business Data Modelling (FDS) 
+2 
+1 
+SD211248 
+SD221212 
+Machine Learning Bioinformatika (MDS) 
+Machine Learning in Bioinformatics (MDS) 
+2 
+1 
+SD211249 
+SD221213 
+Sistem Cerdas Medis (MDS) * 
+Medical Intelligent Systems (MDS) * 
+2 
+1 
+SD211250 
+SD221214 
+Sains Data Perawatan Kesehatan (MDS) 
+Healtcare Data Science (MDS) 
+2 
+1 
+SD211251 
+SD221218 
+Analitik Data Kota Cerdas Berkelanjutan (SDS) 
+Data Analytics for Sustainable Smart Cities (SDS) 
+2 
+1 
+SD211255 
+SD221219 
+Statistika Iklim dan Kebencanaan (SDS) 
+Climate and Disaster Statistics (SDS) 
+2 
+1 
+SD211256 
+SD221220 
+Data Mining Investigasi Kriminalitas (SDS) 
+Data Mining for Crime Investigation (SDS) 
+2 
+1 
+SD211257 
+ 
+SD221221 
+Statistika Sains Data dan Analisis Kebijakan (SDS) 
+Statistics for Data Science and Policy Analysis (SDS) 
+2 
+1 
+SD211258 
+SD221222 
+Integrasi Aplikasi Korporasi (FDS) 
+Enterprise Application Integration (FDS) 
+2 
+1 
+SD211259 
+SD221223 
+Analisis Deret Waktu (FDS)* 
+Time Series Analysis (FDS) 
+2 
+1 
+SD211260 
+SD221224 
+Blockchain dan Cryptocurrency (FDS) 
+Blockchain and Cryptocurrency (FDS) 
+2 
+1 
+SD211261 
+SD221225 
+Sains Data Ekonometrika Keuangan (FDS) 
+Data Science for Financial Econometrics (FDS) 
+2 
+1 
+SD211262 
+SD221227 
+Deep Learning Pengolahan Citra Medis (MDS) 
+Deep Learning for Medical Image Processing (MDS) 
+2 
+1 
+SD211264 
+SD221228 
+Analisis Geospasial Kesehatan Masyarakat (MDS) 
+Geospatial Analysis of Public Health (MDS) 
+2 
+1 
+SD211265 
+SD221229 
+Pengenalan Suara Medis (MDS) 
+Medical Voice Recognition (MDS) 
+2 
+1 
+SD211266 
+SD221234 
+Keamanan Data dan Aplikasi 
+Data and Application Security 
+2 
+ 
+ 
+SD221235 
+Deployment Aplikasi 
+Application Deployment 
+2 
+ 
+SD221236 
+Data Storytelling 
+Data Storytelling 
+2 
+ 
+SD221237 
+Intuisi dan Wawasan Data 
+Data Intuition and Insight 
+2 
+ 
+SD221238 
+Pengenalan Pola 
+Pattern Recognition 
+2 
+1 
+SD221239 
+Visi Komputer 
+Computer Vision 
+2 
+1 
+SD221240 
+Pengolahan Citra Digital 
+Image Processing 
+2 
+1 
+SD221241 
+Internet of Things dan Aplikasinya 
+Internet of Things and Its Application 
+2 
+1 
+SD221242 
+Framework Pengembangan Perangkat Lunak 
+Software Development Framework 
+2 
+ 
+MATA KULIAH SOFT SKILLS DAN FREE FORM 
+MBKM221301 Kepemimpinan 
+Leadership 
+2 
+ 
+MBKM221302 Tanggungjawab 
+Responsibility 
+2 
+ 
+MBKM221303 Keingintahuan 
+Curiosity 
+2 
+ 
+MBKM221304 Inisiatif 
+Initiative 
+2 
+ 
+MBKM221305 Ketekunan 
+Persistence 
+2 
+ 
+MBKM221306 Kerjasama 
+Teamwork 
+2 
+ 
+MBKM221307 Adaptasi 
+Adaptability 
+2 
+ 
+MBKM221308 Kedisiplinan 
+Discipline 
+2 
+ 
+MBKM221309 Komunikasi 
+Communication 
+2 
+ 
+MBKM221310 Berfikir Kritis 
+Critical Thinking 
+2 
+ 
+MBKM221311 Kreatifitas 
+Creativity 
+2 
+ 
+MBKM221312 Literasi: Data, Digital, Manusia 
+Literacy: Data, Digital, Human 
+2 
+ 
+MBKM221313 Manajemen Diri 
+Self-Management 
+2 
+ 
+MBKM221314 Pemecahan Masalah 
+Problem Solving 
+2 
+ 
+MBKM223XX [Nama Mata Kuliah Soft Skills dan Free Form] 
+[Soft Skills and Free Form Course Names] 
+[SKS Teori] [SKS Praktik] 
+MATA KULIAH MBKM (UNIVERSITAS) 
+XXXXXXX 
+Aplikasi Teknologi Informasi 
+Information Technology Application 
+3 
+ 
+XXXXXXX 
+Komunikasi dan Kerjasama 
+Communication and Cooperation 
+3 
+ 
+XXXXXXX 
+Diseminasi MBKM 
+MBKM Dissemination 
+3 
+ 
+XXXXXXX 
+Integritas dan Pendidikan Karakter 
+Integration and Character Education 
+3 
+ 
+XXXXXXX 
+Pengembangan Inovasi Digital 
+Digital Innovation Development 
+3 
+ 
+XXXXXXX 
+Teknologi Rekayasa 
+Engineering Technology 
+3 
+ 

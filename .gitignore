@@ -1,0 +1,7 @@
+# berkas pihak ketiga & besar: disimpan di Google Drive tim, bukan di GitHub
+raw/**/*.pdf
+raw/**/*.zip
+raw/naza/kurikulum/web/*.html
+raw/naza/kurikulum/wave1/*.html
+__pycache__/
+*.pyc

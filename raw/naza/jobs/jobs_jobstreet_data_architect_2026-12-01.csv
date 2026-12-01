@@ -1,0 +1,2377 @@
+id,site,job_url,title,company,location,date_posted,search_keyword,description,scraped_at
+js-95177840,jobstreet,https://id.jobstreet.com/id/job/95177840,Data Analyst Senior - Jakarta,Infomedia Nusantara,"Kebayoran Lama, Jakarta Raya, Indonesia",1 jam yang lalu,Data Architect,"Job Description
+
+Mengambil, menganalisis, dan menginterpretasikan data yang kompleks dari Google BigQuery untuk menghasilkan insight bisnis yang dapat ditindaklanjuti.
+Merancang, mengembangkan, dan memelihara dashboard interaktif serta laporan otomatis menggunakan tools BI (seperti Metabase, Redash, atau Looker) untuk mendukung pengambilan keputusan berbasis data.
+Melakukan analisis data ad-hoc dan eksplorasi data menggunakan Python di lingkungan Google Colab.
+Bekerja sama secara erat dengan tim produk, operasional, dan stakeholder untuk mengidentifikasi tren, KPI, serta peluang bisnis.
+Memastikan akurasi dan konsistensi data dalam laporan dengan memvalidasi logika query dan mencocokkan data dari berbagai sumber.
+Proaktif mempelajari dan beradaptasi dengan domain bisnis serta struktur data baru agar dapat memberikan insight dengan cepat.
+Memanfaatkan tools dan kemampuan AI (seperti LLM untuk query data atau insight otomatis) guna meningkatkan alur kerja analisis dan produktivitas.
+Job Requirement
+
+Memiliki pengalaman minimal 3 tahun sebagai Data Analyst, Business Intelligence Analyst
+Menguasai Google Cloud Platform (GCP), khususnya query SQL
+Memiliki pengalaman langsung dalam membuat visualisasi data dan mengelola dashboard menggunakan Metabase dan Redash.
+Berpengalaman menggunakan Python (Pandas, NumPy, Matplotlib/Seaborn, terutama di lingkungan Jupyter Notebook atau Google Colab.
+Memiliki kemampuan belajar yang cepat untuk memahami konsep bisnis baru, model data, dan tools analitik dengan cepat.
+Memiliki kemampuan analitis dan problem-solving yang kuat
+Memiliki kemampuan komunikasi yang baik, termasuk mampu menerjemahkan data teknis menjadi rekomendasi bisnis yang jelas dan mudah dipahami oleh non-teknis.
+Memiliki pengalaman terhadap kemampuan AI menjadi nilai tambah.
+Skill Requirement
+
+
+Data Analytic",2026-12-01T18:03:32
+js-96087863,jobstreet,https://id.jobstreet.com/id/job/96087863,Data Analyst,PT. Prakasa Makmur Kencana,"Tangerang Selatan, Banten, Indonesia",7 hari yang lalu,Data Architect,"Key Responsibilities
+
+Collect, integrate, and consolidate data from all company divisions to ensure accurate, consistent, and centralized data availability.
+
+Develop and maintain interactive dashboards that provide key insights into sales performance, revenue, profitability, inventory, operational productivity, and departmental KPI achievement.
+
+Conduct regular data analysis to identify business trends, sales patterns, growth opportunities, and potential issues that may impact company performance.
+
+Automate data processing and reporting using formulas in Google Sheets and Microsoft Excel to improve work efficiency.
+
+Prepare regular analytical reports (daily, weekly, and monthly) to evaluate business performance and support management decision-making.
+
+Monitor the performance of products, customers, sales channels, and distribution to identify opportunities for revenue growth, operational efficiency, and inventory optimization.
+
+Provide data-driven insights and recommendations to management and relevant departments to support business planning, strategy evaluation, and overall company performance improvement.
+
+Qualifications
+
+Minimum Diploma (D3) or Bachelor's degree (S1) in Statistics, Mathematics, Information Systems, Information Technology, Data Analytics, Industrial Engineering, or a related field.
+
+Minimum 1–2 years of experience as a Data Analyst, Reporting Analyst, Business Intelligence Analyst, or in a related role. Candidates with strong technical skills and a relevant portfolio may also be considered.
+
+Proficient in Microsoft Excel and Google Sheets, including advanced formulas and the ability to process and consolidate large datasets.
+
+Experienced in integrating and consolidating data from multiple departments or sources to produce structured and easy-to-understand reports.
+
+Strong analytical skills with the ability to present data clearly and effectively.",2026-12-01T18:03:32
+js-96021919,jobstreet,https://id.jobstreet.com/id/job/96021919,Middle Data Analyst,Pengiklan Anonim,"Jakarta Pusat, Jakarta Raya, Indonesia",11 hari yang lalu,Data Architect,"Mengumpulkan, mengintegrasikan, dan memvalidasi data dari berbagai sistem perbankan untuk memastikan akurasi, kelengkapan, dan konsistensi data.
+
+Melakukan pengolahan, pembersihan, dan analisis data menggunakan tools analisis seperti SQL, Python, Excel, atau tools lainnya.
+
+Menganalisis tren transaksi, perilaku nasabah, performa produk perbankan, serta aktivitas bisnis untuk menghasilkan insight yang mendukung strategi perusahaan.
+
+Membuat dashboard, laporan berkala, dan visualisasi data menggunakan Power BI, Tableau, atau tools Business Intelligence lainnya.
+
+Melakukan analisis terhadap performa bisnis, termasuk pertumbuhan nasabah, penghimpunan dana (Funding), penyaluran kredit (Lending), transaksi, dan profitabilitas.",2026-12-01T18:03:32
+js-96122133,jobstreet,https://id.jobstreet.com/id/job/96122133,Data Analyst,PT. Bangkit Lakuliner Indonesia,"Jakarta Selatan, Jakarta Raya, Indonesia",5 hari yang lalu,Data Architect,"SE’INDONESIA is a local fast-food brand that has popularized the smoked meat dish from East Nusa Tenggara (sei) at affordable prices. Recognized as one of the fastest-growing F&B pioneers, the brand has become a source of national pride after being included in Forbes Asia’s 100 to Watch 2025 list. We are looking for a Talent Acquisition candidate to join the Se'Indonesia team with the following details.
+
+Key Responsibilities
+
+Analyze business performance across sales, operations, inventory, products, and profitability.
+
+Develop and maintain dashboards, reports, and performance monitoring tools.
+
+Identify business trends, anomalies, and opportunities for operational improvement.
+
+Conduct root-cause analysis to understand performance gaps and recommend solutions.
+
+Monitor and evaluate key performance indicators (KPIs) across business functions.
+
+Collaborate with cross-functional teams to understand business challenges and translate them into analytical insights.
+
+Ensure data accuracy, consistency, and reliability through regular validation.
+
+Automate recurring reports and improve analytical workflows.
+
+Present analytical findings and actionable recommendations to management.
+
+Support business planning, forecasting, and strategic initiatives through data-driven analysis.
+
+
+
+
+Requirements
+
+Bachelor’s degree in Statistics, Mathematics, Computer Science, Information Systems, Economics, or a related field.
+
+Minimum 4 years of experience in Data Analytics, Business Intelligence, or a similar role.
+
+Strong proficiency in SQL and Microsoft Excel.
+
+Experience with BI and visualization tools such as Power BI, Tableau, or Metabase.
+
+Knowledge of Python for data processing and analysis is an advantage.
+
+Strong analytical thinking, problem-solving skills, and attention to detail.
+
+Good understanding of business metrics, performance analysis, and financial fundamentals.
+
+Ability to translate complex data into clear, actionable business insights.
+
+Strong communication and presentation skills.
+
+Comfortable working independently and collaborating with cross-functional teams.
+
+Experience in F&B, retail, FMCG, or multi-outlet businesses is highly preferred.",2026-12-01T18:03:32
+js-96226214,jobstreet,https://id.jobstreet.com/id/job/96226214,AI & Data Optimization,PT Main Games Indonesia (Jakarta),"Jakarta Selatan, Jakarta Raya, Indonesia",2 jam yang lalu,Data Architect,"Responsibility:
+
+Data Gathering & Labeling: Improve AI by collecting and labeling gameplay data, identifying key moments, and ensuring accurate highlight detection.
+
+Product Testing: Test Eklipse.gg across games, platforms, and devices to identify bugs and improve AI-driven highlights.
+
+AI Performance Evaluation: Analyze AI-generated highlights for accuracy and relevance, and provide feedback for improvement.
+
+Prompt Engineering: Optimize AI prompts for creating high-quality content tailored to platforms like TikTok and YouTube.
+
+Collaboration: Work with other teams (Data, Marketing, AI) on data tasks, testing, and platform optimization.
+
+Automation: Streamline processes by automating data handling, testing, and maintenance tasks.
+
+
+
+
+Qualifications: 
+
+Bachelor's Degree in Computer Science, Informatics, Math, Statistics and related field.
+
+Proficiency in English is a must, as this role requires collaboration with a global team.
+
+Fresh Graduates or 1 year experience are welcome.
+
+Passionate about gaming, streaming, and online content creation.
+
+Strong analytical and problem-solving skills. 
+
+Detail-oriented and highly organized.
+
+Basic understanding of data analysis and manipulation.
+
+Basic programming/scripting skills (Python or similar preferred) for automation tasks are a plus.
+
+Familiarity with AI concepts and machine learning is highly advantageous.
+
+Excellent communication and teamwork skills.
+
+Ability to work independently and as part of a collaborative team.",2026-12-01T18:03:32
+js-96205316,jobstreet,https://id.jobstreet.com/id/job/96205316,Risk Analyst Manager (Data Science),PT. Indonesia Fintopia Technology,"Jakarta Selatan, Jakarta Raya, Indonesia",1 hari yang lalu,Data Architect,"Responsibilities:
+
+Responsible for evaluating the credit worthiness of new credit applicants and monitoring the ongoing financial performance of existing credit customers.
+
+Overseeing & executing the end to end process of model training, including data preparation, feature analysis, parameter tuning, and model evaluation, to ensure the accurate and effective credit score.
+
+Generate & implement new features by thorough analysis, aimed at enhancing model AUC.
+
+Responsible as PIC of modelling part for responding to regulator or partner in relates with audit or part of partnership cooperation.
+
+Study business operations and the local market to make determinations about its ongoing competitive outlook.
+
+Ensure compliance to all policies and standards and ensure full audit readiness at all times.
+
+
+Requirements:
+
+Minimum 2 years of experience in credit risk analysis. More experienced candidates may be considered for lead positions.
+
+Bachelor Degree and above in Finance, Computer Science, Statistics, Economics, or other relevant fields.
+
+Excellent analytical thinking and solid experience in data management.
+
+Comfortable with ambiguity and yet able to steer analytics projects toward clear business goals, testable hypotheses and action-oriented outcomes.
+
+Working experience in Retail/Institutional Banking, Consumer/SME Finance, Supply Chain Finance, e-Commerce, Consulting or Credit Ratings Agency will be an advantage
+
+Proficiency in SQL or/and Python is a must
+
+English oral communication is a must.
+
+Mandarin ability is a plus.",2026-12-01T18:03:32
+js-96204743,jobstreet,https://id.jobstreet.com/id/job/96204743,Data & IT Operations Manager,Pengiklan Anonim,"Jakarta Pusat, Jakarta Raya, Indonesia",1 hari yang lalu,Data Architect,"Job Summary:
+
+We are looking for an experienced Data Analyst Manager to lead data management, operational reporting, business intelligence, and IT operations support. This role is responsible for ensuring data accuracy, developing effective dashboards and reporting systems, monitoring operational performance, and managing cross-functional teams to support business efficiency and data-driven decision-making.
+
+Key Responsibilities:
+
+1. Data Management & Reporting
+
+Oversee data collection, validation, consolidation, and analysis to ensure accurate and timely reporting.
+
+Manage daily and monthly operational reports, including machine-level and container-level performance reports.
+
+Monitor operational performance, identify trends and deviations, and provide actionable insights to management.
+
+Maintain data integrity, reporting standards, and dashboard data sources.
+
+2. Dashboard & Project Management
+
+Lead dashboard development initiatives by gathering user requirements and coordinating with the IT Department.
+
+Oversee dashboard design, data integration, functionality testing (UAT), implementation, and user training.
+
+Monitor project progress and ensure continuous system improvements based on user feedback.
+
+3. Team & Operations Management
+
+Lead, manage, and develop team members to ensure effective performance and achievement of departmental objectives.
+
+Establish work priorities, assign responsibilities, and monitor team performance.
+
+Ensure operational activities are carried out efficiently and in accordance with established SOPs.
+
+Coordinate with relevant departments to support operational planning, performance monitoring, and continuous improvement.
+
+4. IT Support & Infrastructure Management
+
+Oversee internal and external IT support services, including IT equipment installation, configuration, maintenance, and troubleshooting.
+
+Manage Google Workspace (GWS), domain administration, endpoint security, and antivirus compliance.
+
+Supervise external IT projects, including requirement gathering, site surveys, quotations, BOQ preparation, vendor coordination, project execution, and after-sales support.
+
+Ensure IT service quality, documentation, asset management, and timely resolution of technical issues.
+
+Requirements:
+
+Bachelor's degree in Information Technology, Computer Science, Data Science, Information Systems, or a related field.
+
+Minimum 7 years of relevant experience in Data Analytics, Data Management, Business Intelligence, or IT Operations, with at least 3 years in a managerial or supervisory role.
+
+Proficient in Microsoft Excel, SQL, and data visualization tools such as Power BI or Tableau.
+
+Experienced in dashboard development, data integration, reporting automation, and project management.
+
+Strong understanding of data management, IT infrastructure, network operations, and IT support processes.
+
+Strong leadership, analytical thinking, problem-solving, and stakeholder management skills.
+
+Able to manage multiple priorities and lead cross-functional teams effectively.",2026-12-01T18:03:32
+js-96068200,jobstreet,https://id.jobstreet.com/id/job/96068200,Data Scientist,PT Global Digital Niaga,"Kemayoran, Jakarta Raya, Indonesia",11 hari yang lalu,Data Architect,"About the Role
+
+Blibli is accelerating its transformation into a data-driven digital ecosystem where analytics, machine learning, and technology play a critical role in driving business growth. As part of this journey, the Data Science team empowers decision-making through advanced analytics, predictive modeling, and AI-powered solutions across key business domains.
+
+The Data Scientist is responsible for identifying business opportunities, translating complex problems into analytical solutions, and developing machine learning models that create measurable business impact. This role works closely with Product, Commercial, Supply Chain, and Technology teams to deliver data-driven insights and scalable solutions across areas such as revenue optimization, personalization, pricing, and operational efficiency. The ideal candidate combines strong technical expertise with business acumen, enabling them to not only build models but also understand the reasoning behind business decisions and drive tangible outcomes.
+
+What You’ll Do
+
+Develop and maintain machine learning models to solve business problems across Revenue Intelligence, Supply Chain, and Personalization.
+Analyze large datasets and generate actionable insights to support business growth.
+Build predictive models for pricing optimization, recommendation systems, advertising optimization, and revenue uplift initiatives.
+Collaborate with business stakeholders to translate requirements into data-driven solutions.
+Work closely with Data Engineers and ML Engineers to support model deployment and automation.
+Qualifications
+
+Bachelor's Degree in Computer Science (preferred), Statistics, Mathematics, Data Science, or related quantitative fields.
+Minimum 2-3 years of experience in Data Science or Machine Learning.
+Strong proficiency in Python and SQL.
+Experience building machine learning models end-to-end.
+Familiar with cloud platforms (AWS, GCP, or Azure).
+Strong analytical thinking and problem-solving skills.
+Preferred background from e-commerce, marketplace, technology, or digital companies.
+
+Why You’ll Love Working Here
+
+We believe growth happens where people feel supported, trusted, and encouraged to improve continuously. At Blibli, you’ll work in a collaborative environment with teams that value care, integrity, and learning. This role offers hands-on exposure to HR operations while allowing you to apply your healthcare knowledge in a meaningful way — helping Bliblioneers stay healthy as we continue growth — transforming together.",2026-12-01T18:03:32
+js-96087589,jobstreet,https://id.jobstreet.com/id/job/96087589,Business Intelligence,PT. Prakasa Makmur Kencana,"Tangerang Selatan, Banten, Indonesia",7 hari yang lalu,Data Architect,"Key Responsibilities
+
+Build automated dashboards for all departments and develop a centralized reporting system to ensure management has access to accurate, consistent, and easily accessible business information.
+
+Collect and integrate data from various sources, including marketplaces, POS systems, accounting software, Shopify, Warehouse Management Systems (WMS), and Google Sheets. Develop data processing workflows using Google Sheets, Google Apps Script, and other supporting tools to improve reporting efficiency.
+
+Prepare and automate monthly reports covering business performance summaries, Key Performance Indicators (KPIs), and management reporting requirements.
+
+Develop and implement Standard Operating Procedures (SOPs) for reporting workflows and data management.
+
+Continuously evaluate and improve reporting systems, data integration processes, and operational workflows.
+
+Qualifications
+
+Minimum Diploma (D3) or Bachelor's degree (S1) in Information Systems, Information Technology, Statistics, or a related field.
+
+Previous experience in Business Intelligence, Data Analytics, or Reporting is an advantage.
+
+Proficient in Microsoft Excel and Google Sheets, including advanced formulas and automation.
+
+Familiar with data integration, Google Apps Script, and dashboard tools such as Looker Studio or Power BI.
+
+Detail-oriented, analytical, and capable of troubleshooting technical issues.",2026-12-01T18:03:32
+js-96229549,jobstreet,https://id.jobstreet.com/id/job/96229549,IT Business Analyst,PT Adi Data Informatika,"Jakarta Raya, Indonesia",13 menit yang lalu,Data Architect,"IT Business Analyst
+
+Middle : 3 Years
+
+Senior : 5 Years
+
+Mengumpulkan, menganalisis, dan mendokumentasikan kebutuhan bisnis serta kebutuhan sistem dari user atau stakeholder.
+
+Melakukan requirement gathering, business process analysis, dan gap analysis untuk mendukung pengembangan sistem IT.
+
+Menyusun dokumen kebutuhan sistem seperti Business Requirement Document (BRD), Functional Specification Document (FSD), dan User Story.
+
+Menjembatani komunikasi antara stakeholder bisnis, tim developer, QA, dan tim IT terkait.
+
+Membuat flowchart, diagram proses bisnis, serta dokumentasi sistem untuk mendukung proses development.
+
+Memastikan solusi IT yang dikembangkan sesuai dengan kebutuhan bisnis dan spesifikasi yang telah disepakati.
+
+Mendukung proses User Acceptance Testing (UAT), melakukan validasi hasil development, serta memastikan kualitas dan kesesuaian sistem.
+
+Melakukan monitoring implementasi sistem serta memberikan dukungan dalam proses troubleshooting dan improvement.",2026-12-01T18:03:32
+js-96172918,jobstreet,https://id.jobstreet.com/id/job/96172918,AI Engineer,PT Autopedia Sukses Lestari Tbk.,"Jakarta Selatan, Jakarta Raya, Indonesia",4 hari yang lalu,Data Architect,"Job Description
+
+Develop, implement, and maintain AI/ML models and solutions to support business processes and operational efficiency.
+
+Build AI-powered applications using Generative AI, Large Language Models (LLM), NLP, and machine learning technologies.
+
+Develop AI integration with internal systems, APIs, databases, and business applications.
+
+Conduct data processing, model testing, evaluation, deployment, and performance optimization.
+
+Implement prompt engineering, RAG (Retrieval-Augmented Generation), and AI agents for business use cases.
+
+Collaborate with cross-functional teams to identify business needs and develop AI-driven solutions.
+
+Requirements
+
+Bachelor's degree in Computer Science, Informatics, Information Technology, Data Science, AI, or a related field.
+
+Minimum 1 year of experience as an AI Engineer, Machine Learning Engineer, Data Scientist, or related role.
+
+Proficient in Python and familiar with AI/ML frameworks such as TensorFlow, PyTorch, or Scikit-learn.
+
+Familiar with Generative AI, LLM, prompt engineering, RAG, and AI agent development.
+
+Experience working with APIs, databases (SQL/NoSQL), and data processing.
+
+Strong analytical thinking, problem-solving skills, and ability to collaborate with cross-functional teams.",2026-12-01T18:03:32
+js-96226161,jobstreet,https://id.jobstreet.com/id/job/96226161,Database Administrator,PT Solutionlabs Group Indonesia,"Jakarta Barat, Jakarta Raya, Indonesia",2 jam yang lalu,Data Architect,"Job Description
+
+Kami sedang mencari Database Administrator yang bertanggung jawab dalam pengelolaan, pemeliharaan, pemantauan, serta optimasi database di lingkungan client, baik pada infrastruktur on-premises maupun cloud (VM dan RDS). Posisi ini berperan dalam memastikan ketersediaan, keamanan, performa, keandalan, serta integritas database melalui implementasi, backup dan restore, monitoring, maintenance, penanganan insiden, serta optimasi performa database.
+
+
+Key Responsibilities
+
+- Implementasi & Konfigurasi Database
+
+Melakukan setup, konfigurasi, dan pemeliharaan database di lingkungan client, baik pada VM maupun RDS.
+
+Mengimplementasikan High Availability (HA), replication, mirroring untuk Disaster Recovery (DRC), secondary database, serta read replica pada SQL Server dan PostgreSQL.
+
+Melakukan deployment database sesuai dengan kebutuhan aplikasi client.
+
+- Backup & Restore
+
+Melakukan backup dan restore database secara rutin, termasuk snapshot RDS dan backup berbasis VM sesuai retention policy.
+
+Melakukan validasi hasil backup dan restore untuk memastikan integritas dan keandalan data.
+
+- Monitoring & Maintenance
+
+Melakukan monitoring performa dan kesehatan database menggunakan tools seperti Prometheus, Grafana, pg_stat_statements, dan tools lainnya.
+
+Melakukan maintenance database secara rutin, seperti vacuum, reindex, archiving, dan parameter tuning untuk menjaga performa sistem.
+
+Melaporkan hasil monitoring dan maintenance kepada Database Owner.
+
+- Security & Compliance
+
+Mengimplementasikan data masking, kontrol akses, dan audit trail database sesuai dengan standar keamanan client.
+
+Memastikan kepatuhan terhadap standar keamanan data dan regulasi yang berlaku.
+
+- Query Optimization & Performance
+
+Melakukan analisis slow query dan optimasi database, termasuk reindex, vacuum, dan archiving, tanpa mengubah stored procedure.
+
+Memberikan rekomendasi teknis kepada Database Owner terkait optimasi query dan penggunaan resource database.
+
+- Incident Handling
+
+Menangani permasalahan teknis harian pada database client, baik di lingkungan VM maupun RDS.
+
+Menyusun workaround atau solusi sementara terhadap permasalahan production untuk memastikan layanan tetap berjalan.
+
+Mendokumentasikan langkah troubleshooting dan hasil perbaikan.
+
+- Dokumentasi & Kolaborasi
+
+Menyusun dokumentasi teknis harian terkait konfigurasi database, backup, HA, replication, tuning, dan hasil monitoring.
+
+Berkolaborasi dengan tim Infra R1 & R2, tim Infra R3, tim Helpdesk & Incident, serta tim terkait lainnya untuk memastikan kelancaran operasional database client dan kesiapan DRC.
+
+
+Requirements
+
+Pendidikan minimal S1 Teknik Informatika, Sistem Informasi, Teknik Komputer, atau bidang relevan.
+
+Memiliki pengalaman minimal 3 tahun sebagai Database Administrator.
+
+Memahami teknologi database SQL Server dan PostgreSQL, baik di lingkungan VM maupun RDS.
+
+Memahami konsep High Availability (HA), replication, mirroring untuk DRC, secondary database, dan read replica.
+
+Memahami pengelolaan database di lingkungan client, baik on-premises maupun cloud.
+
+Memahami database lifecycle management, meliputi backup, restore, failover, tuning, dan maintenance.
+
+Familiar dengan tools monitoring database seperti Prometheus, Grafana, pg_stat_statements, dan tools sejenis.
+
+Memiliki pengalaman dalam backup & restore, HA, replication, mirroring, secondary DB, read replica, audit trail, query tuning, serta penyelesaian workaround untuk production issue.
+
+Memiliki sertifikasi tambahan di bidang Database Administration (SQL Server, PostgreSQL) atau Cloud Database (AWS RDS, Azure SQL) menjadi nilai tambah.
+
+Memiliki kemampuan komunikasi yang baik untuk menyampaikan laporan teknis kepada Database Owner.
+
+Memiliki ketelitian dalam konfigurasi dan dokumentasi teknis.
+
+Mampu beradaptasi dalam hybrid environment (cloud dan on-premises).
+
+Detail-oriented dan disiplin dalam menjalankan prosedur teknis.
+
+Mampu berkolaborasi dan berkomunikasi dengan baik dalam koordinasi lintas tim.
+
+Fleksibel dan adaptif terhadap perubahan teknologi.",2026-12-01T18:03:32
+js-96195852,jobstreet,https://id.jobstreet.com/id/job/96195852,Lead System Analyst,PT TableLink Digital Inovasi,"Jakarta Utara, Jakarta Raya, Indonesia",1 hari yang lalu,Data Architect,"Lead System Analyst
+
+PT. Tablelink Digital Inovasi is looking for an experienced Lead System Analyst to lead our System Analyst team in translating business requirements into effective, scalable, and reliable software solutions.
+
+In this role, you will oversee system analysis activities, drive requirement documentation standards, design end-to-end business processes, and ensure alignment between business needs and technical implementation. You will work closely with Product, UI/UX, Engineering, QA/QC, and Operations teams throughout the Software Development Life Cycle (SDLC).
+
+Requirements:
+
+Bachelor's degree in Computer Science, Information Systems, IT, or a related field.
+
+Minimum 5 years of experience as a System Analyst or in a related software development role.
+
+Minimum 2 years of leadership or supervisory experience.
+
+Strong understanding of SDLC, Agile/Scrum, software architecture, databases, REST APIs, and system integrations.
+
+Proficient in SQL (PostgreSQL/MySQL) and system documentation, including BRD, FSD, SRS, ERD, UML, and BPMN.
+
+Strong analytical, problem-solving, stakeholder management, communication, and leadership skills.
+
+Familiarity with Postman, Swagger, Jira, Confluence, or similar tools.
+
+Preferred Qualifications:
+
+Experience in POS, ERP, CRM, Reservation Systems, SaaS, or enterprise-level applications.
+
+Background in Hospitality, Food & Beverage, or Retail industries.
+
+Previous experience as a Software Developer or Software Engineer.
+
+Familiarity with Golang, PHP/Laravel, JavaScript, microservices, and event-driven architecture.
+
+Understanding of payment gateway integrations, inventory management, financial transactions, and multi-tenant systems.",2026-12-01T18:03:32
+js-96081814,jobstreet,https://id.jobstreet.com/id/job/96081814,AI Engineer,PT Inovasi Daya Solusi,"Jakarta Selatan, Jakarta Raya, Indonesia",7 hari yang lalu,Data Architect,"KEY RESPONSIBILITIES
+
+Data Analysis: Analyze datasets to identify patterns, trends, and actionable insights.
+
+AI/ML Development: Design, develop, and optimize machine learning models and AI-powered solutions.
+
+LLM Solutions: Build and implement applications using LLMs, RAG, NLQ/Text-to-SQL, or equivalent technologies.
+
+Model Deployment: Deploy and integrate AI models into production environments, including self-hosted LLM solutions.
+
+Technical Documentation: Maintain documentation of AI development processes, experiments, and implementations.
+
+Cross-Functional Collaboration: Collaborate with Engineering and Product teams to deliver AI solutions aligned with business needs.
+
+
+
+
+JOB SPECIFICATION
+
+Professional Experience: Minimum 2 years of relevant experience in AI Engineering, Machine Learning, or related fields.
+
+Programming Skills: Proficient in Python and relevant AI/ML libraries and frameworks.
+
+AI/ML Knowledge: Strong understanding of machine learning concepts, model development, and evaluation.
+
+Generative AI: Hands-on experience with LLMs, RAG, NLQ/Text-to-SQL, or similar AI technologies.
+
+LLM Deployment: Familiar with local or self-hosted LLM deployment using Ollama or equivalent tools.
+
+Software Development: Experience with REST APIs, Git, and software development best practices.
+
+Soft Skills: Strong analytical, problem-solving, communication, and collaboration skills.",2026-12-01T18:03:32
+js-96201776,jobstreet,https://id.jobstreet.com/id/job/96201776,Data Operations,Staffinc,"Jakarta Barat, Jakarta Raya, Indonesia",1 hari yang lalu,Data Architect,"Job Description
+
+Perform room grouping/mapping for high-value properties, ensuring room types are correctly mapped and grouped under the right room structure.
+
+Audit newly live global chain properties to ensure content completeness and accuracy (descriptions, facilities/amenities, policies, and geo-location).
+
+Audit and integrate newly added rooms into existing property structures, including room media and correct grouping.
+
+Correct or escalate content discrepancies (wrong mapping, missing/incorrect pho-thos, inaccurate policy or facility info) to the relevant team.
+
+Meet daily productivity and accuracy targets within the agreed turnaround time (SLA).
+
+Maintain task trackers and prepare regular progress reports (volume completed, backlog, error findings).
+
+Follow content guidelines/SOP and give feedback on edge cases.
+
+Job Requirements
+
+Bachelor and/or diploma degree in any field (preferred fields: computer science, linguistics, data science, communications, or related).
+
+Good English skills (reading and comprehension), since a significant portion of the data will be in English.
+
+Strong attention to detail and ability to follow complex, written instructions precisely.
+
+Basic computer skills: web browsing, file management, and spreadsheets (Google Sheets or Excel).
+
+Ability to work independently, stay focused on repetitive tasks, and maintain consistent quality.
+
+Reliable internet connection and quiet workspace (for remote roles).
+
+Prior experience in data labeling, data entry, QA, or content moderation is preferred.
+
+Familiarity with machine learning concepts and why high-quality labels matter is a plus.
+
+Able to work under targets/SLA with good communication skills.",2026-12-01T18:03:32
+js-96089213,jobstreet,https://id.jobstreet.com/id/job/96089213,Data Scientist,PT. Prima Vista Solusi,"Kebayoran Lama, Jakarta Raya, Indonesia",7 hari yang lalu,Data Architect,"Job Description
+
+Responsible for conducting data research and analyst
+Mining data from primary and secondary sources, then reorganizing data in a format that can be easily read by either human or machine
+Analyze data to drive optimization and improvement of product development, marketing techniques and business strategies
+Ensure and assess the effectiveness and accuracy of data sources and data gathering techniques
+Develop custom data models, process and tools to monitor and analyze model performance and data accuracy
+Coordinate with different functional teams to implement models and monitor outcomes
+Minimum Qualifications
+
+Bachelor’s Degree in Mathematics/Statistic/Computer Science/another quantitative field from reputable university with GPA > 3.00
+Minimum 1-2 years of experience in data scientist/data analyst/related field
+Experience working with and creating data architectures
+Knowledge of advanced statistical techniques and concepts (regression, properties of distributions, statistical test and proper usage, etc.)
+Strong problem-solving skills and analytical thinking
+A drive to learn and master new technologies and techniques
+Adaptable with dynamic work environment",2026-12-01T18:03:32
+js-96205895,jobstreet,https://id.jobstreet.com/id/job/96205895,Data Governance Department Head,"PT Tower Bersama Infrastructure, Tbk","Jakarta Raya, Indonesia",23 jam yang lalu,Data Architect,"LoginHomeVacancyProgram Login
+
+Loading...",2026-12-01T18:03:32
+js-96024002,jobstreet,https://id.jobstreet.com/id/job/96024002,Data Science Analyst,PT ABISHAR TECHNOLOGIES INDONESIA,"Jakarta Raya, Indonesia",11 hari yang lalu,Data Architect,"Work Location : SouthJakarta
+Work Type : Onsite (WFO)
+Contract : 12 months
+
+Requirements
+
+Bachelor's Degree in Computer Science, Information Technology or related field
+
+Has experience as Data Science Analyst min. 2 years of experience
+
+Strong SQL skills for data extraction and transformation.
+
+Experience with data analysis and data profiling.
+
+Experience working with large datasets.
+
+Strong knowledge of Statistics, Machine Learning, Predictive Analytics, Data Mining
+
+Experience using Python, Pandas, NumPy, Scikit-Learn
+
+Strong hands-on experience in developing Power BI dashboards is mandatory, including dashboard development, data modeling, DAX, and report optimization.
+
+Familiarity with Power Apps and Power Automate is preferred to support business process automation, low-code application development, and workflow automation
+
+Experience working with one or more: Microsoft Fabric, Azure Data Platform, SQL Server, Data Warehouse, Data Lake
+
+Experience in Data Validation, Data Cleansing, Data Reconciliation, Data Quality Monitoring, Data Governance awareness
+
+Can join immediately (at least 2 weeks notice)
+
+
+Key Responsibilities
+
+Data Analytics & Business Insight
+
+·       Analyze operational and business data to identify trends, anomalies, opportunities, and business insights.
+
+·       Translate business requirements into analytical solutions and recommendations.
+
+·       Develop ad-hoc analysis and periodic reporting for business stakeholders.
+
+·       Perform root cause analysis on operational and business issues.
+
+Data Quality & Governance Support
+
+·       Assess and identify data quality issues across enterprise datasets.
+
+·       Develop data validation and data quality monitoring mechanisms.
+
+·       Support implementation of data quality rules, scorecards, and monitoring dashboards.
+
+·       Collaborate with Data Stewards and Data Owners to improve data quality.
+
+Data Visualization & Reporting
+
+·       Develop dashboards and analytical reports using Power BI and related tools.
+
+·       Automate recurring reports and analytical processes.
+
+·       Present findings and recommendations to business and management teams.
+
+Data Science & Machine Learning
+
+·       Build, evaluate, and improve predictive and statistical models.
+
+·       Develop machine learning and AI use cases to support business optimization.
+
+·       Conduct data exploration, feature engineering, and model validation.
+
+·       Support proof-of-concept and pilot projects related to AI and Advanced Analytics.
+
+·       Monitor and improve model performance over time.
+
+ITM One Data (IOD) Enablement
+
+·       Utilize data available within ITM One Data (IOD) for analytics and AI initiatives.
+
+·       Understand enterprise data architecture, integration patterns, and data lineage.
+
+·       Support adoption of data-driven practices across business units.
+
+·       Document analytical methodologies, business logic, and data definitions.",2026-12-01T18:03:32
+js-96173736,jobstreet,https://id.jobstreet.com/id/job/96173736,Fresh Graduate Business Analyst,PT Amber Solusi Internasional,"Jakarta Raya, Indonesia",4 hari yang lalu,Data Architect,"Join us and take charge as a Business / System Analyst!
+
+Dive into requirements, design, testing, and more. Apply now for this exciting opportunity!
+
+
+
+
+In this role you will:
+
+Actively involved in business requirement analysis/user stories
+
+Meet with business users throughout the organization to understand their business objectives, technical challenges and data needs, and prepare functional design document
+
+Leading review sessions with business users to review functional design
+
+Develop and maintain system level artifacts, such as flow diagrams, process diagram, and current and proposed state diagrams
+
+Intensive discussion with development team to ensure the development as per functional design
+
+Doing application testing and SIT
+
+Leading User Acceptance Testing
+
+Leading End User Training
+
+Write and maintain related project documentation
+
+Manage postproduction support activities
+
+
+Profile:
+
+Detail person and strong logic
+
+Willingness to take ownership of highly challenging tasks and problems
+
+Thorough and analytical problem-solving skills
+
+Effective communication and interpersonal skills
+
+Have sense of leadership
+
+
+
+
+Requirements:
+
+Bachelor's degree in Information Systems, Computer Science, or related major with GPA > 3.00
+
+Fresh Graduates are welcome to apply
+
+Having internship experience as Business Analyst, System Analyst, or Functional Consultant is a plus
+
+Having knowledge in software development methodology
+
+Dynamic and result oriented team player
+
+Have decent English",2026-12-01T18:03:32
+js-96202576,jobstreet,https://id.jobstreet.com/id/job/96202576,Software Engineer - Full Stack & AI,Saum & Viebahn,"Jakarta Selatan, Jakarta Raya, Indonesia",1 hari yang lalu,Data Architect,"About Us
+
+Saum & Viebahn is a German company with over 125 years of history, specializing in high-quality interior textiles. We are expanding into Indonesia, and you will be one of our first three team members in Jakarta. At the beginning remote and then in our future office in south Jakarta.
+
+We are modernizing our software infrastructure and building an AI-first architecture combining business data, operational ontologies, mathematical optimization, and intelligent automation.
+
+You will work closely with executive management in Germany, including a member with a background in theoretical physics, machine learning, and software development.
+
+What You'll Do
+
+Develop and maintain applications using Python, Django, React, and PostgreSQL.
+
+Build business solutions, including ERP integrations, electronic invoicing, and workflow automation.
+
+Fix bugs, maintain production systems, and develop automated tests.
+
+Design data pipelines and help build our operational ontology.
+
+Explore mathematical optimization, probabilistic modelling, Monte Carlo simulations, and AI agents.
+
+Understand business workflows and translate them into practical software solutions.
+
+We encourage AI-assisted programming, combined with appropriate code understanding, review, and testing, especially for business-critical functionality.
+
+Our Technology Stack
+
+Backend: Python, Django, PostgreSQL, Redis
+
+Frontend: React, TypeScript, Tailwind CSS
+
+Infrastructure: Linux, Docker, NGINX, Git
+
+AI & Data: Ontologies, graph theory, data pipelines, LLMs, optimization
+
+You do not need to know every technology. We value the ability and motivation to learn independently.
+
+Who We're Looking For
+
+Bachelor's degree or higher in Computer Science, Mathematics, Physics, or a related field.
+
+Strong mathematical foundations, analytical thinking, and problem-solving skills.
+
+Solid programming fundamentals and an understanding of algorithms and data structures.
+
+Intellectual curiosity, initiative, and independent learning ability.
+
+Interest in understanding business operations.
+
+Appreciation for software quality, reliability, and testing.
+
+Excellent written and spoken English.
+
+Additional Strengths We Value
+
+Experience with our technology stack.
+
+Mathematical optimization, probability, Bayesian methods, or Monte Carlo simulation.
+
+Data engineering, graph theory, or ontology design.
+
+Machine learning, LLMs, or AI agents.
+
+An eye for UX and interface design.
+
+Robotics.
+
+Motivation, analytical ability, and willingness to learn matter more to us than years of experience. Recent graduates are welcome.
+
+What We Offer
+
+A founding-team opportunity in Jakarta.
+
+Direct collaboration with technically experienced management in Germany.
+
+Challenging projects combining software engineering, mathematics, and AI.
+
+Real responsibility and opportunities for professional growth.
+
+Competitive salary based on experience, qualifications, and demonstrated abilities.",2026-12-01T18:03:32
+js-96225583,jobstreet,https://id.jobstreet.com/id/job/96225583,Data Centre Infrastructure/Network Engineer (Fresh Grads Welcomed),CLOUDENGINE DIGITAL SDN. BHD.,"Batam, Kepulauan Riau, Indonesia",2 jam yang lalu,Data Architect,"Key Responsibilities
+1. Technical Implementation & Deployment
+
+Participate in the deployment, configuration, and troubleshooting of network infrastructure projects across Indonesia.
+
+Assist with switch, router, firewall, and structured cabling installations.
+
+Support network migration, equipment commissioning, connectivity testing, and project acceptance activities.
+
+Perform on-site technical support and troubleshooting when required.
+
+2. Server & Infrastructure Support
+
+Perform routine server maintenance, health checks, and incident handling.
+
+Support hardware replacement, break-fix activities, and infrastructure upgrades.
+
+Assist with data center operations, rack-and-stack activities, cabling, and equipment installation.
+
+3. Project Coordination
+
+Support project planning, scheduling, documentation, and progress tracking.
+
+Coordinate with customers, vendors, subcontractors, and internal teams to ensure project milestones are achieved.
+
+Prepare project reports, technical documentation, and handover materials.
+
+4. Vendor & Partner Coordination
+
+Work with local service providers and contractors during project execution.
+
+Monitor work quality and ensure project requirements and timelines are met.
+
+Support site surveys and project implementation activities.
+
+5. Team Development
+
+Contribute to the development of internal technical processes and best practices.
+
+Support knowledge sharing and technical documentation to strengthen local delivery capabilities.
+
+
+
+
+Requirements
+Language Skills
+
+Fluent in Bahasa Indonesia and able to communicate effectively in English.
+
+Mandarin language skills are an advantage but not required.
+
+Technical Skills
+
+Basic to intermediate knowledge of networking technologies, including switches, routers, and network troubleshooting.
+
+Familiarity with server hardware, IT infrastructure, or data center environments.
+
+Experience with structured cabling, network deployment, server maintenance, or infrastructure support is an advantage.
+
+Experience
+
+Years of experience in IT infrastructure, network support, data center operations, field engineering, system deployment, or related technical roles.
+
+Fresh graduates with strong networking knowledge and a willingness to travel are encouraged to apply.
+
+Travel Requirements
+
+Based in Batam.
+
+Willing to travel domestically and occasionally internationally for project implementation and customer support activities.",2026-12-01T18:03:32
+js-96168304,jobstreet,https://id.jobstreet.com/id/job/96168304,Master Data Coordinator (SAP S4Hana),"PT SMART,Tbk","Jakarta Pusat, Jakarta Raya, Indonesia",4 hari yang lalu,Data Architect,"Job Description Summary
+
+Responsible for coordinating with MDM, Business Data Stewards and Business Data Owner to ensure master
+
+data and transactional data in SAP in line with business requirement
+
+
+
+
+Job Description Summary
+
+Align cross function and end to end data requirements, standards, ownership, and responsibilities.
+
+Coordinate data review, cleansing, and validation to ensure data quality and migration readiness (master data and transaction)
+
+Coordinate data migration preparation, reconciliation, business validation, and sign off with respective data owners.
+
+Identify data gaps, resolve cross functional dependencies, and facilitate timely resolution and escalation of data related issues.
+
+Monitor data readiness progress, highlight risks, and ensure timely completion of deliverables towards go live and stabilization.
+
+
+
+
+Key Requirements
+
+Have SAP S4/HANA experienced in Master Data at least as user
+
+Preferable have experience in SAP S4/HANA implementation
+
+Good understanding of master data and transactional data, including Material, Customer, Vendor/Business Partner, or Finance Master Data.
+
+Familiar with data migration processes, including data preparation, cleansing, mapping, validation, and reconciliation.
+
+Understanding of data governance principles, data quality, data ownership, and data standards.
+
+Strong analytical and problem-solving skills with attention to detail.
+
+Good communication, coordination, and stakeholder management skills.
+
+Proactive, organized, and able to work effectively with cross-functional teams.
+
+Good command of Microsoft Excel for data analysis and reconciliation.
+
+Good English communication skills, both written and verbal, is an advantage.
+
+Contract based
+
+
+
+
+""Our company has never levied any fees for the recruitment process nor has it required to order tickets and accommodation through a certain travel agent or certain person""",2026-12-01T18:03:32
+js-96224640,jobstreet,https://id.jobstreet.com/id/job/96224640,IT & OPERATION DIVISION HEAD,Pengiklan Anonim,"Jakarta Raya, Indonesia",3 jam yang lalu,Data Architect,"Dibutuhkan IT & Operation Division Head yang memiliki pengalaman kuat dalam pengembangan aplikasi (Application Development), manajemen proyek teknologi, infrastruktur IT, dan transformasi digital. Memiliki latar belakang teknis yang kuat sebagai Programmer, System Analyst, Software Development atau IT Development Leader, sehingga mampu memimpin pengembangan sistem secara end-to-end sekaligus memastikan stabilitas dan keamanan infrastruktur teknologi perusahaan. Memiliki pengalaman membangun dan mengembangkan aplikasi bisnis, memimpin proyek teknologi berskala besar, serta mampu menerjemahkan kebutuhan bisnis menjadi solusi teknologi yang efektif, inovatif, dan berkelanjutan.
+
+Kualifikasi :
+
+Pendidikan minimal S1 Teknologi Informasi, Sistem Informasi, Teknik Informatika, Ilmu Komputer, atau bidang terkait.
+
+Memiliki pengalaman minimal 10 tahun di bidang Teknologi Informasi.
+
+Memiliki pengalaman minimal 5 tahun pada posisi Director
+
+Memiliki pengalaman pada industri Pembiayaan, Perbankan, Fintech atau Jasa Keuangan (menjadi nilai plus)
+
+Memiliki sertifikasi PMP, Scrum Master, ITIL, COBIT, TOGAF, AWS, Azure atau sertifikat professional lainnya (menjadi nilai plus)
+
+Berpengalaman memimpin pengembangan Core System Loan Origination System (LOS), Collection System, Mobile Apps, CRM atau Digital Platform (menjadi nilai plus)
+
+Memiliki pengalaman sebagai Programmer, Software Engineer, System Analyst, atau Application Developer pada perjalanan karier sebelumnya.
+
+Memiliki pengalaman yang kuat dalam memimpin pengembangan aplikasi dan implementasi proyek teknologi berskala besar.
+
+Berpengalaman dalam pengembangan aplikasi berbasis Web, Mobile, API Services, dan Enterprise Application.
+
+Memahami dan menguasai Software Development Life Cycle (SDLC), Agile, Scrum, DevOps, dan Project Management Framework.
+
+Memiliki pengalaman memimpin tim Software Development, Business Analyst, System Analyst, Quality Assurance, dan Project Manager.
+
+Memiliki pemahaman yang kuat mengenai System Architecture, Database Design, API Integration, Microservices, dan Enterprise Application Development.
+
+Memiliki pemahaman yang baik mengenai Infrastruktur IT, Network, Server, Cloud Computing, Cyber Security, Backup & Disaster Recovery.
+
+Memiliki kemampuan analisis bisnis dan mampu menerjemahkan kebutuhan bisnis menjadi solusi teknologi yang efektif.
+
+Memiliki kemampuan komunikasi, presentasi, negosiasi, dan stakeholder management yang sangat baik.
+
+Memiliki jiwa kepemimpinan yang kuat, visioner, strategis, dan berorientasi pada hasil.
+
+
+
+
+Tanggung Jawab Utama :
+
+Application Development & Digital Transformation
+
+Memimpin strategi pengembangan aplikasi dan sistem informasi perusahaan.
+
+Mengelola seluruh siklus pengembangan aplikasi mulai dari requirement gathering, system design, development, testing, deployment, hingga maintenance.
+
+Memastikan seluruh pengembangan aplikasi memenuhi standar kualitas, keamanan, performa, dan kebutuhan bisnis.
+
+Mengembangkan roadmap digitalisasi dan transformasi teknologi perusahaan.
+
+Mengidentifikasi peluang pengembangan sistem untuk meningkatkan produktivitas dan efisiensi operasional.
+
+IT Project Management
+
+Memimpin proyek-proyek strategis teknologi informasi secara end-to-end.
+
+Memastikan seluruh proyek berjalan sesuai target waktu, biaya, kualitas, dan ruang lingkup yang telah ditetapkan.
+
+Melakukan pengawasan terhadap vendor dan tim internal dalam pelaksanaan proyek pengembangan sistem.
+
+Mengelola prioritas pengembangan berdasarkan kebutuhan bisnis perusahaan.
+
+Infrastructure & IT Operations
+
+Mengelola dan memastikan ketersediaan, keamanan, serta performa infrastruktur IT perusahaan.
+
+Mengawasi pengelolaan server, network, database, cloud environment, backup system, disaster recovery, dan cyber security.
+
+Memastikan operasional sistem berjalan secara optimal dengan tingkat availability yang tinggi.
+
+Menyusun strategi pengembangan infrastruktur yang scalable dan mendukung pertumbuhan bisnis perusahaan.
+
+Leadership & Governance
+
+Memimpin dan mengembangkan tim Software Development, Business Analyst, System Analyst, Project Management, Infrastructure, Database Administrator, Information Security, dan IT Support.
+
+Menjadi strategic partner bagi Direksi dan Manajemen dalam pengambilan keputusan terkait teknologi.
+
+Menyusun roadmap IT, IT Budget, KPI, serta tata kelola teknologi informasi perusahaan.
+
+Memastikan penerapan IT Governance, Information Security, dan compliance sesuai regulasi yang berlaku.",2026-12-01T18:03:32
+js-96201559,jobstreet,https://id.jobstreet.com/id/job/96201559,Architectural Staff,PT Indonesia Research Institute Japan Jakarta,"Jakarta Raya, Indonesia",1 hari yang lalu,Data Architect,"Job Description
+
+Membuat dan mengembangkan desain arsitektur, gambar kerja, dan model 3D sesuai kebutuhan proyek.
+
+Memeriksa kesesuaian desain terhadap fungsi ruang, sirkulasi, kebutuhan pengguna, standar teknis, dan peraturan bangunan.
+
+Melakukan koordinasi teknis dan pengawasan lapangan untuk memastikan pelaksanaan konstruksi sesuai gambar kerja dan spesifikasi teknis.
+
+Membuat laporan hasil pemeriksaan dan perkembangan pekerjaan proyek.
+
+
+
+
+Kualifikasi
+
+Memiliki pengalaman kerja minimal 3 tahun di bidang arsitektur, konsultan perencana, kontraktor, atau developer.
+
+Menguasai software arsitektur seperti AutoCAD dan SketchUp.
+
+Memahami prinsip dasar arsitektur, tata ruang, sirkulasi, peraturan bangunan, DED, dan metode konstruksi.
+
+Memiliki kemampuan komunikasi yang baik, teliti, dan bertanggung jawab untuk koordinasi teknis di lapangan.",2026-12-01T18:03:32
+js-96077408,jobstreet,https://id.jobstreet.com/id/job/96077408,"Specialist, AI Automation",ASIA PULP AND PAPER,"Karawang Timur, Jawa Barat, Indonesia",7 hari yang lalu,Data Architect,"Requirement     :
+
+Proven experience as a Software Developer, Software Engineer or similar role minimum 5 years in web, desktop and mobile application development
+
+BSc/BA in Computer Science, Engineering or a related field
+
+Extensive knowledge of coding languages : Microsoft.Net, C#, C++, Phyton, Java/JavaScript, etc with framework and database especially Microsoft SQL, Oracle
+
+Knowledge of Integration: API, third-party systems integration, SAP/ERP, MES is preferable.
+
+Experiences in AI, Big Data Analytics, BI Tools and Reporting, Machine Learning, IoT /Automation Robotic will be highly added value
+
+Experience working on a variety of software development projects in manufacturing
+
+Familiarity with Agile and Object Oriented development methodologies
+
+Excellent analytical and problem-solving skills
+
+Willing to be placed in East Karawang, West Java",2026-12-01T18:03:32
+js-96042767,jobstreet,https://id.jobstreet.com/id/job/96042767,Intern [GIP] - Research & Data Analytics,PT Solusi Transportasi Indonesia,"Jakarta Raya, Indonesia",8 hari yang lalu,Data Architect,"Company Description
+
+
+About Grab and Our Workplace
+
+Grab is Southeast Asia's leading superapp. From getting your favourite meals delivered to helping you manage your finances and getting around town hassle-free, we've got your back with everything. In Grab, purpose gives us joy and habits build excellence, while harnessing the power of Technology and AI to deliver the mission of driving Southeast Asia forward by economically empowering everyone, with heart, hunger, honour, and humility.
+
+Job Description
+
+
+Grab Internship Program Overview:
+
+The Grab Internship Program offers students and recent graduates the opportunity to work alongside teams driving Southeast Asia's leading everyday superapp. As an intern, you will not just observe—you will actively contribute to real business challenges, partner with cross-functional teams, and gain hands-on experience in how large-scale, tech-enabled operations run. Throughout the program, you will receive mentorship, project ownership, and exposure to Grab's culture of problem-solving and social impact.
+
+Be a part of an exciting internship from Jan - June 2027. Work placement may vary across Indonesia, ie, Jakarta, Medan, Surabaya, Bali, Semarang, Yogyakarta or where Grab operates.
+
+Get to Know the Role
+
+In this role, you will bridge market reality and data-driven product strategy. You will conduct primary and secondary market research, analyze large-scale datasets, and evaluate program performance across our core verticals (Mobility, Deliveries, and Financial Services). Your insights will directly influence upcoming feature developments, pilot launches, and business operations.
+
+The Critical Tasks You Will Perform
+
+Market & Product Research: Design and run qualitative and quantitative research studies (surveys, user interviews, competitive benchmarking) to identify user needs and market opportunities.
+Data Exploration & Analysis: Extract, clean, and analyze datasets to monitor key performance metrics, spot operational trends, and diagnose business anomalies.
+Actionable Insights & Recommendations: Translate raw findings into clear, structured reports, decks, and recommendations for product managers and business leads.
+Experimentation & Program Support: Support the pilot rollout of new product features or operational programs by tracking feedback and evaluating post-launch adoption.
+Dashboard & Reporting Hygiene: Assist in maintaining team tracking dashboards and data spreadsheets to keep business metrics transparent and accessible.
+Qualifications
+
+
+What Essential Skills You Will Need
+
+Minimum GPA of 3.25/4.00
+Final-year student or fresh graduate with a Bachelor's degree in Economics, Statistics, Mathematics, Industrial Engineering, Business/Management, Computer Science, or a related quantitative field.
+Demonstrated ability to structure ambiguous business questions, interpret numbers, and draw logical conclusions from data.
+Strong hands-on capabilities in Microsoft Excel or Google Sheets (e.g., Pivot Tables, complex lookup formulas, data aggregation).
+Hands-on experience or coursework with SQL, Python, or R for data analysis.
+Familiarity with data visualization platforms (e.g., Tableau, Power BI, Looker Studio, Metabase).
+Strong written and verbal communication skills in both English and Bahasa Indonesia, with the ability to summarize findings clearly in slides/documents.
+Proactive mindset, eager to learn on the ground, comfortable collaborating across cross-functional teams, and committed to a full-time onsite internship
+Additional Information
+
+
+Life at Grab
+
+We care about your well-being at Grab, here are some of the global benefits we offer:
+
+We have your back with Term Life Insurance and comprehensive Medical Insurance.
+With GrabFlex, create a benefits package that suits your needs and aspirations.
+Celebrate moments that matter in life with loved ones through Parental and Birthday leave, and give back to your communities through Love-all-Serve-all (LASA) volunteering leave
+We have a confidential Grabber Assistance Programme to guide and uplift you and your loved ones through life's challenges.
+Balancing personal commitments and life's demands are made easier with our FlexWork arrangements such as differentiated hours
+
+What We Stand For at Grab
+
+We are committed to building an inclusive and equitable workplace that provides equal opportunity for Grabbers to grow and perform at their best. We consider all candidates fairly and equally regardless of nationality, ethnicity, race, religion, age, gender, family commitments, physical and mental impairments or disabilities, and other attributes that make them unique.",2026-12-01T18:03:32
+js-96224962,jobstreet,https://id.jobstreet.com/id/job/96224962,Senior Data Management and Test Environment,PT Appfuxion Consulting,"Jakarta Raya, Indonesia",4 jam yang lalu,Data Architect,"We’re Hiring | Data Management and Test Environment
+
+Appfuxion Consulting Indonesia is looking for a Data Management and Test Environment professional to support test data management for System Integration Testing (SIT) and User Acceptance Testing (UAT) in a banking environment.
+
+Requirements
+
+1. Test Data Preparation & Management
+Min. 4years of understanding of test data extraction, generation, provisioning, and refresh for SIT and UAT. Proficiency in SQL and database management.
+
+2. Data Privacy & Protection
+Understanding of Indonesia’s Personal Data Protection Law (UU PDP) and the ability to apply data masking, anonymization, and synthetic data generation to protect sensitive customer information during testing.
+
+3. Data Security & Governance
+Understanding of data access controls, data classification, encryption, audit trails, and procedures for storing and deleting test data in line with security policies and banking regulations.",2026-12-01T18:03:32
+js-96135936,jobstreet,https://id.jobstreet.com/id/job/96135936,Reporting & Analytics Sr Manager,PT MAP AKTIF ADIPERKASA,"Jakarta Raya, Indonesia",5 hari yang lalu,Data Architect,"Manage reporting process for 4 business units with over 200 brands across Indonesia and ensure the timely submission.
+
+Lead a team of 6 data analysts in creating comprehensive reporting and ensuring the delivery of high-quality insights and actionable recommendations.
+
+Implement data validation and quality control processes to improve the accuracy of reports and minimize error rates in sales and margin forecast.
+
+Analyze data and communicate the results to provide projections used by management in making decisions on business profit and plan.
+
+Improve quantitative analysis for 4 business units by factoring in all elements that affected it and maintain data variance below 1%.
+
+Manage automation process of data, reports, and tools needed by external parties and management on business performance.
+
+Requirements:
+
+Bachelor's Degree in Accounting, Finance, Economics, Statistics, Business Analytics, or a related field.
+
+Minimum 7 years of experience in Financial Planning & Analysis (FP&A), Commercial Finance, Business Analytics, Reporting, or Audit.
+
+Prior experience with a Big Four accounting firm (PwC, Deloitte, EY, or KPMG) is highly preferred.
+
+Minimum 3 years of managerial experience, with proven success in leading and developing high-performing analytical teams.
+
+Strong expertise in financial reporting, budgeting, forecasting, variance analysis, and business performance management.
+
+Advanced proficiency in Microsoft Excel, Power BI, and data visualization/reporting tools.
+
+Strong analytical and problem-solving skills with the ability to translate complex data into actionable business insights.
+
+Experience managing large-scale datasets across multiple business units and brands.",2026-12-01T18:03:32
+js-96195138,jobstreet,https://id.jobstreet.com/id/job/96195138,Business Process & Systems Analyst (ERP),CV Unitech Indonesia,"Malang, Jawa Timur, Indonesia",1 hari yang lalu,Data Architect,"Job Description
+
+Melakukan diagnosis bisnis dan analisis akar masalah (Root Cause Analysis / RCA) untuk mengatasi hambatan operasional (bottleneck)
+
+Mendukung analisis kebutuhan bisnis, termasuk analisis data
+
+Mengevaluasi, memetakan, dan merancang ulang alur proses bisnis secara end-to-end (As-Is ke To-Be)
+
+Menerjemahkan alur kerja yang telah diperbaiki menjadi kebutuhan sistem, aturan bisnis (business rules), dan alur data yang jelas bagi tim developer
+
+Menyusun dokumentasi fungsional (BPMN/Flowchart, BRD/PRD, User Stories) serta memimpin proses UAT hingga tahap go-live
+
+Berkolaborasi erat dengan tim lintas fungsi (Inventory, Purchasing, Sales, Finance, dan Tech)
+
+Kualifikasi
+
+Pengalaman minimal 5 tahun sebagai Business Process Analyst, ERP Functional Consultant, Systems Analyst, atau posisi serupa
+
+Memiliki latar belakang industri Retail, E-commerce, FMCG, Distribusi, Manufaktur, Logistik, atau Konsultan ERP
+
+Mampu melakukan root cause analysis dan perbaikan proses bisnis (process improvement) sebelum merancang solusi sistem
+
+Memahami alur kerja ERP secara end-to-end (terutama Inventory/WMS, Order Management, dan Finance/Accounting)
+
+Berpengalaman bekerja langsung dengan tim developer internal dalam pengembangan ERP custom/in-house atau sistem enterprise
+
+Menyusun Product Requirements Document (PRD), kebutuhan fungsional dan nonfungsional, serta acceptance criteria.
+
+Mampu membuat wireframe/mockup sederhana serta menggunakan tools project management dan kolaborasi dokumen
+
+Memiliki kemampuan analisis, problem solving, komunikasi, dan presentasi yang baik
+
+Bersedia bekerja full WFO di Head Office UniTAG, Malang",2026-12-01T18:03:32
+js-96173431,jobstreet,https://id.jobstreet.com/id/job/96173431,IT Department Head - Digital Banking,Pengiklan Anonim,"Jakarta Pusat, Jakarta Raya, Indonesia",4 hari yang lalu,Data Architect,"Requirments:
+
+Bachelor's degree in Information Technology, Computer Science, or a related field.
+
+Minimum 10 years of experience in IT Project Management or Software Development.
+
+Experience managing Digital Banking or Corporate Banking projects.
+
+Proven experience leading software development teams.
+
+Good understanding of SDLC and Agile methodologies.
+
+Familiarity with Kotlin, Java, JavaScript, Android Development, and Kony Visualizer.
+
+Strong leadership, stakeholder management, communication, and problem-solving skills.
+
+Key responsibilities:
+
+Manage end-to-end IT project delivery for Digital Banking and Corporate Banking applications.
+
+Lead and coordinate software development teams to achieve project objectives.
+
+Oversee multiple projects across banking clients, ensuring timely and quality delivery.
+
+Manage client and stakeholder relationships, project timelines, milestones, and deliverables.
+
+Identify, assess, and mitigate project risks.
+
+Resolve project-related issues and maintain clear communication across project teams and stakeholders.
+
+Monitor project progress and support the effective application of SDLC and Agile methodologies.",2026-12-01T18:03:32
+js-95998369,jobstreet,https://id.jobstreet.com/id/job/95998369,BI Analyst,PT. Kreasi Edulab Indonesia,"Bandung, Jawa Barat, Indonesia",12 hari yang lalu,Data Architect,"Requirements
+
+Bachelor's degree from a public university with a minimum GPA of 3.50.
+
+Minimum 1 year of professional experience in Data Analysis, Business Intelligence, or a related field.
+
+Proficient in Microsoft Excel and/or Google Sheets, as well as SQL.
+
+Familiar with data visualization tools such as Looker Studio, Power BI, or Tableau.
+
+Strong understanding of statistics, data processing, and quantitative analysis.
+
+Strong analytical thinking, critical thinking, and problem-solving skills.
+
+Ability to interpret and explore data, identify patterns, determine root causes, and develop data-driven recommendations.
+
+Good communication, report writing, and presentation skills.
+
+Demonstrates strong initiative, curiosity, and adaptability, with the ability to work independently and collaboratively.
+
+Job Description
+
+Collect, process, validate, and integrate data from multiple sources to support business analysis.
+
+Conduct data analysis to evaluate business performance, identify trends, uncover issues, and explore business development opportunities.
+
+Monitor and evaluate KPI achievements, identifying gaps between targets and actual results.
+
+Develop and maintain dashboards and Business Intelligence-based performance monitoring systems.
+
+Prepare periodic analytical reports covering key findings, data interpretation, potential risks, and strategic recommendations.
+
+Collaborate with various departments, including Finance, Marketing, HR, Academic, and Strategic Business Units (SBUs), to address data analysis requirements.
+
+Support the development of the Data Warehouse, data models, and standardization of company performance indicators.
+
+Conduct ad hoc analyses based on management requirements and evolving business needs.
+
+Key Expectations
+
+Expected to transform raw data into meaningful insights and actionable recommendations that enable management to evaluate business performance, identify issues, and make informed business decisions.",2026-12-01T18:03:32
+js-96194400,jobstreet,https://id.jobstreet.com/id/job/96194400,IT Infrastructure & Operations Manager,PT Gandasari Group Investama,"Jakarta Selatan, Jakarta Raya, Indonesia",1 hari yang lalu,Data Architect,"Tanggung Jawab Utama
+
+Menyusun roadmap dan standar arsitektur infrastruktur untuk kantor pusat dan seluruh lokasi.
+
+Menjalankan keamanan siber: identitas dan akses, firewall, proteksi endpoint serta penanganan kerentanan.
+
+Menyusun, mendokumentasikan, dan menguji backup, restore, disaster recovery, serta kelangsungan layanan.
+
+Mengelola vendor infrastruktur, pemantauan, kapasitas, lisensi, dan penanganan insiden besar.
+
+Memimpin dan mengembangkan Network & System Engineer serta IT Service Delivery Supervisor.
+
+Keterampilan, Kualifikasi, dan Pengalaman yang Dibutuhkan
+
+Minimal 8 tahun pengalam kerja di bidang IT.
+
+Memiliki pengalaman memimpin sendiri minimal 1 proyek migrasi/standardisasi infrastruktur sampai tuntas.
+
+Memiliki memimpin tim dengan bawahan langsung minimal 3 tahun.
+
+Memiliki gelar sarjana (S1) dalam Teknik Informatika / Ilmu Komputer / Teknik Elektro / Sistem Informasi atau bidang terkait.
+
+Memahami manajemen perubahan & pengelolaan akses serta mampu menyiapkan bukti pengendalian yang siap diaudit.
+
+Mampu berkomunikasi bahasa Indonesia dengan baik dan bahasa Inggris cukup baik untuk berkomunikasi dengan vendor dan memahami dokumentasi teknis.",2026-12-01T18:03:32
+js-96149786,jobstreet,https://id.jobstreet.com/id/job/96149786,AUTONOMOUS DRIVING- DATA ANNOTATOR,PT Koneksi Seluruh Indonesia,"DI Yogyakarta, Indonesia",4 hari yang lalu,Data Architect,"About the role
+
+Join a data annotation project supporting image labeling and autonomous driving technologies. You will review and label visual data accurately, interpret object movements, and follow established project procedures to help create reliable datasets.
+
+Key responsibilities
+
+Review and annotate images, videos, and visual data according to project guidelines.
+
+Identify and label objects, movements, traffic signs, and road markings accurately.
+
+Apply strong visual observation skills and attention to detail throughout the annotation process.
+
+Use web-based applications and computer tools to complete assigned tasks.
+
+Participate in required training and follow project procedures and quality standards.
+
+What we're looking for
+
+Minimum education of high school or vocational school graduate (SMA/SMK) or equivalent.
+
+Valid SIM A driving licence.
+
+Basic understanding of traffic signs and road markings.
+
+Ability to understand images, videos, and object movements.
+
+Minimum English proficiency at B2 level.
+
+Computer literacy and familiarity with web-based applications.
+
+Willingness to participate in training and follow project procedures.
+
+Experience in data annotation, image labeling, or autonomous driving is an advantage.
+
+Placement: Sleman City Hall-Yogyakarta",2026-12-01T18:03:32
+js-96169936,jobstreet,https://id.jobstreet.com/id/job/96169936,Software Developer,Brown Bag Films Studio,"Denpasar Barat, Bali, Indonesia",4 hari yang lalu,Data Architect,"About the role
+
+This role involves developing AI-assisted tools, machine-learning integrations, or generative AI workflows. You will design, develop, test, debug, deploy, and maintain software applications and production tools. You will participate in software development projects from initial requirements through implementation and support, and contribute to the research and development of new features, technologies, and tools that improve production workflows. You will also contribute to the evaluation and development of AI-assisted tools where appropriate.
+
+Key responsibilities
+
+Develop AI-assisted tools, machine-learning integrations, or generative AI workflows
+
+Design, develop, test, debug, deploy, and maintain software applications and production tools
+
+Participate in software development projects from initial requirements through implementation and support
+
+Participate in the research and development of new features, technologies, and tools that improve production workflows
+
+Contribute to the evaluation and development of AI-assisted tools where appropriate
+
+About you
+
+Bachelor's degree in computer science, Software Engineering, or a related field, or equivalent professional experience
+
+Two or more years of relevant software development experience
+
+Strong software development experience using Python and JavaScript
+
+Experience with Angular or another modern front-end framework
+
+Full-stack software development experience
+
+Experience designing and developing web-based or standalone applications
+
+Experience developing and integrating REST APIs and third-party services
+
+Experience working on Linux and Microsoft Windows operating systems
+
+Experience using Git or another source-control system and participating in code reviews",2026-12-01T18:03:32
+js-96141195,jobstreet,https://id.jobstreet.com/id/job/96141195,Database Administrator & Data Engineer Manager,PT CRIF Lembaga Informasi Keuangan,"Setiabudi, Jakarta Raya, Indonesia",5 hari yang lalu,Data Architect,"Key Responsibilities
+
+Database Administration
+
+Manage, maintain, and optimize production database environments to ensure availability, reliability, security, and performance.
+
+Administer, configure, troubleshoot, and upgrade Oracle databases, particularly Oracle Real Application Cluster (RAC).
+
+Design, develop, and optimize database structures, SQL queries, and processes to support system performance and scalability.
+
+Conduct proactive database monitoring, incident management, and performance tuning to minimize downtime and ensure operational continuity.
+
+Ensure database security, data integrity, and compliance with applicable OJK regulations and internal data governance policies.
+
+Maintain technical documentation covering database architecture, configurations, procedures, and operational activities.
+
+Collaborate with IT and relevant stakeholders on capacity planning, infrastructure improvements, and system enhancements.
+
+Data & AI Innovation
+
+Develop and implement internal productivity tools and technology-driven solutions to support business and operational needs.
+
+Identify opportunities to automate repetitive manual processes through data, AI, and emerging technologies.
+
+Collaborate with business stakeholders to translate business requirements into practical, data-driven solutions.
+
+Maintain, document, and standardize developed tools and solutions to ensure scalability, usability, and sustainable implementation.
+
+Ensure all developed solutions comply with internal data security standards and applicable regulatory requirements.
+
+Requirements
+
+Bachelor's degree in Information Technology, Computer Science, Information Systems, or a related field.
+
+4–6 years of professional experience in Oracle database administration and configuration.
+
+Experience working with mission-critical database systems and environments.
+
+Strong knowledge of database performance tuning, troubleshooting, monitoring, security, and maintenance.
+
+Experience with Oracle RAC is highly preferred.
+
+Familiarity with automation, AI technologies, and developing productivity tools is an advantage.
+
+Strong problem-solving skills, proactive attitude, and ability to work collaboratively across teams.
+
+Ability to work with international colleagues and vendors across different levels.
+
+Adaptable, flexible, and able to work effectively under pressure.
+
+Good command of English, both written and spoken, including the ability to prepare technical documentation.
+
+Oracle Certified Professional (OCP) certification is an advantage.",2026-12-01T18:03:32
+js-95946771,jobstreet,https://id.jobstreet.com/id/job/95946771,Head of Information & Technology,PT Adi Pragata Logistik,"Tangerang, Banten, Indonesia",14 hari yang lalu,Data Architect,"TUJUAN JABATAN
+
+Memimpin dan mengelola fungsi Information & Technology di holding company untuk mendukung transformasi digital, infrastruktur IT, keamanan siber, dan inovasi teknologi di seluruh grup perusahaan.
+
+
+
+
+TANGGUNG JAWAB UTAMA
+
+Memimpin dan mengembangkan strategi IT dan digital transformation di level holding
+
+Mengelola IT infrastructure, network, dan security untuk seluruh holding dan subsidiaries
+
+Merencanakan, mengimplementasikan, dan mengintegrasikan ERP system antar subsidiaries
+
+Menetapkan dan mengawasi IT governance, policies, dan standards grup
+
+Mengelola cybersecurity dan data protection strategy
+
+Memastikan IT compliance dengan regulasi, ISO, dan best practices
+
+Mengelola IT budget, procurement, dan vendor management
+
+Melakukan IT audit dan risk management
+
+Mengembangkan IT talent dan memastikan kompetensi tim
+
+Melapor ke CEO mengenai IT performance, risks, dan strategic initiatives
+
+Koordinasi dengan IT di masing-masing subsidiary untuk alignment",2026-12-01T18:03:32
+js-96193809,jobstreet,https://id.jobstreet.com/id/job/96193809,Project Manager Data Center,PT TECH PERMATA AGUNG,"Jakarta Selatan, Jakarta Raya, Indonesia",1 hari yang lalu,Data Architect,"Tanggung Jawab Pekerjaan
+
+1. Bertanggung jawab penuh atas seluruh proses proyek ELV (Extra Low Voltage) data center, mulai dari kedatangan perangkat, pemeriksaan saat unboxing, pemasangan tray/kabel, instalasi perangkat, uji coba sistem, hingga serah terima proyek;
+
+2. Mengelola pembangunan sistem ELV seperti structured cabling (fiber optik & kabel tembaga), DCIM/environment monitoring, CCTV, access control, Building Automation (BAS), leak detection, fire alarm & integrasinya;
+
+3. Menyusun jadwal pelaksanaan pekerjaan ELV dan mengoordinasikan urutan pekerjaan dengan divisi elektrikal, mekanikal, dan sipil agar tidak terjadi bentrok di lapangan;
+
+4. Mahir menggunakan AutoCAD untuk menggambar dan merevisi gambar kerja ELV (layout tray, titik perangkat, denah ruang server, diagram sistem, detail gambar), mampu membaca gambar desain konsultan, gambar shop drawing, serta gambar perangkat dari vendor, dan memimpin proses design review;
+
+5. Menyiapkan tahapan sebelum perangkat tiba: verifikasi daftar perangkat, pemeriksaan saat kedatangan, pengelolaan gudang, dan konfirmasi kesiapan kondisi pemasangan;
+
+6. Mengorganisir penyambungan fiber optik (splicing), uji terminasi (uji Fluke), penerimaan link, serta uji coba terpadu seluruh sistem;
+
+7. Melakukan inspeksi kualitas di lapangan, penerimaan pekerjaan tersembunyi, serta pengumpulan dan penyusunan dokumentasi uji dan berita acara serah terima;
+
+8. Berkoordinasi dengan owner, main contractor, konsultan pengawas, dan subkontraktor; mengendalikan biaya proyek serta perubahan/variasi pekerjaan; melaporkan perkembangan dan risiko proyek secara berkala;
+
+9. Menerapkan manajemen K3 (Keselamatan dan Kesehatan Kerja), menyelenggarakan safety induction dan inspeksi bahaya, memastikan proyek diserahkan tanpa kecelakaan kerja.
+
+Kualifikasi
+
+1. Pendidikan minimal S1 (sarjana) Teknik Elektro, Teknik Telekomunikasi, Teknik Informatika, Otomasi, atau bidang terkait;
+
+3. Pengalaman minimal 3 tahun di bidang proyek ELV/gedung cerdas, lebih diutamakan yang pernah terlibat dalam proyek data center (atau ruang server) dari tahap kedatangan perangkat hingga serah terima;
+
+4. Mahir AutoCAD, mampu menggambar dan merevisi gambar ELV secara mandiri serta membaca gambar dari berbagai disiplin;
+
+5. Memahami standar internasional dan lokal terkait, seperti TIA-942, TIA-568 (structured cabling), Uptime Institute Tier, serta standar SNI yang relevan;
+
+6. Memahami standar dan prosedur uji link fiber optik dan kabel tembaga, serta arsitektur dan proses commissioning sistem DCIM, CCTV, dan access control;
+
+7. Memiliki sertifikat BNSP bidang K3/telekomunikasi, sertifikat PMP, atau sertifikat vendor (Panduit, CommScope, Schneider, dsb.) menjadi nilai tambah;
+
+8. Komunikatif, mampu bekerja sama dalam tim lintas disiplin, tahan tekanan, dan bersedia ditempatkan di lokasi proyek di luar Jabodetabek;
+
+9. Wajib menguasai Bahasa Indonesia, dan mampu berbahasa Inggris secara lancar, baik lisan maupun tulisan.
+
+Nilai Tambah (Preferred)
+
+Berpengalaman membangun data center berskala besar (di atas 1.000 rack) untuk sektor internet, cloud provider, atau perbankan;
+
+Memahami integrasi ELV untuk hot/cold aisle containment, micro module, atau data center berpendingin cairan (liquid cooling);
+
+Berpengalaman bekerja sama dengan tim atau vendor internasional.
+
+Yang Kami Tawarkan
+
+Gaji kompetitif sesuai pengalaman;
+
+BPJS Kesehatan dan BPJS Ketenagakerjaan;
+
+THR serta tunjangan penempatan proyek di luar Jabodetabek;
+
+Kesempatan terlibat dalam proyek data center berskala besar dan jalur karier yang jelas.",2026-12-01T18:03:32
+js-95835518,jobstreet,https://id.jobstreet.com/id/job/95835518,Data Analyst,Pengiklan Anonim,"Jakarta Utara, Jakarta Raya, Indonesia",20 hari yang lalu,Data Architect,"Requirements
+
+Bachelor's Degree (S1) in Informatics Engineering, Information Systems, Industrial Engineering, Data Science, or a related field.
+
+3–5 years of experience as a Business Data Analyst, Data Quality Analyst, Business Process Analyst, or in a similar role.
+
+Strong SQL skills and a good understanding of databases and relational data models.
+
+Good understanding of data quality, data integrity, consistency, completeness, accuracy, validation, and reconciliation.
+
+Understanding of ETL/ELT concepts and data processing workflows.
+
+Familiarity with structured data formats such as JSON, CSV, XML, and other data formats.
+
+Experience or familiarity with SAP Customer Data Platform (SAP CDP), CRM, and related systems.
+
+Understanding of Data Modeling and Data Mapping.
+
+Knowledge of Functional SAP SD/MM modules and ERP systems.
+
+Familiarity with Marketing Automation platforms.
+
+Experience or knowledge of Google BigQuery, Google Analytics 4 (GA4), and Google Tag Manager.
+
+Familiarity with Python or JavaScript is an advantage.
+
+Strong root cause analysis and problem-solving skills.
+
+Good negotiation, communication, and presentation skills when dealing with users and internal teams.
+
+Confident, collaborative, and capable of managing multiple tasks within tight deadlines.
+
+Strong logical thinking, critical thinking, and data-driven analytical skills.
+
+Responsibilities
+
+Analyze data flows and data structures to support project and system requirements.
+
+Perform data analysis and ensure data quality and integrity across relevant systems.
+
+Monitor and evaluate data consistency, completeness, accuracy, validation, and reconciliation processes.
+
+Configure and support CRM systems, particularly SAP Customer Data Platform (SAP CDP), including integration with ERP and surrounding applications.
+
+Work with related data platforms and applications such as BigQuery and Google Analytics 4 (GA4).
+
+Prepare technical documentation to be shared with development and operations teams.
+
+Support testing and system implementation activities.
+
+Provide support during go-live processes to ensure smooth system operations.
+
+Perform debugging and root cause analysis to identify and resolve data-related issues.
+
+Conduct user training and provide guidance on relevant systems and data processes.
+
+Assist users in identifying and fulfilling their data and system-related requirements.
+
+Collaborate with development, operations, and business teams to ensure data requirements are properly addressed.",2026-12-01T18:03:32
+js-96119428,jobstreet,https://id.jobstreet.com/id/job/96119428,IT Infrastructure (Network & Internet),Altius Hospitals Puri Indah,"Jakarta Barat, Jakarta Raya, Indonesia",6 hari yang lalu,Data Architect,"Lead the planning, design, and implementation of the hospital’s IT infrastructure from initial setup to full operational readiness
+
+Installing, maintaining, and supporting hardware and software components, including servers, operating systems, and network devices (routers, firewalls, switches).
+
+Configuring LAN, WAN, and virtualized systems, including cloud-based services (e.g., AWS, Azure).
+
+Ensuring security compliance, managing backups, and proactively monitoring systems for performance issues or maintenance.
+
+Contributing to the development and implementation of new technology projects and infrastructure upgrades.
+
+Handle troubleshooting activities and resolve user issues
+
+
+
+
+Job Qualifications
+
+Bachelor’s degree in IT, Computer Science, or related field.
+
+Min 3 years of experience in similar field (IT support, network operations).
+
+Strong understanding of TCP/IP, network protocols, server hardware, virtualization (VMware), and Windows/Linux systems.
+
+Good attention to detail, analytical thinking and problem-solving skills.
+
+
+
+
+An IT Infrastructure designs, implements, manages, supports physical and virtual technology systems, including networks, servers, and cloud services. They ensure system reliability, security, and performance, while troubleshooting, upgrading infrastructure, and managing vendor relationships to meet business needs.",2026-12-01T18:03:32
+js-96169851,jobstreet,https://id.jobstreet.com/id/job/96169851,Data Engineer,PT. Berca Hardayaperkasa,"Jakarta Pusat, Jakarta Raya, Indonesia",4 hari yang lalu,Data Architect,"Key responsibilities
+
+Strong proficiency in SQL, including writing complex queries, query optimization, data manipulation, and performance tuning.
+
+Good understanding of data pipeline concepts, including data ingestion, transformation, orchestration, and automation (ETL/ELT).
+
+Strong understanding of Data Lakehouse concepts, including data storage, data processing, and integration of structured and unstructured data.
+
+Good understanding of Medallion Architecture (Bronze, Silver, and Gold layers) for organizing, processing, and managing data efficiently.
+
+Strong proficiency in Python for data processing, scripting, automation, and developing data engineering solutions.
+
+Hands-on experience with Apache Airflow for workflow orchestration, scheduling, monitoring, and managing data pipelines.
+
+Hands-on experience with Snowflake, including data warehousing, data modeling, SQL development, and data transformation.
+
+Good understanding of CI/CD practices and tools for automating deployment, managing code versioning, and maintaining data pipeline reliability
+
+
+
+
+About you
+
+Minimum Bachelor's Degree (S1) in Computer Science, Information Technology, Information Systems, or related field.
+
+Minimum 2–3 years of professional experience as a Data Engineer / ETL Developer or in a similar role.
+
+Hands-on experience in developing and maintaining ETL/ELT processes.
+
+Strong experience working with Data Warehouse concepts and implementation.
+
+Hands-on experience with Snowflake.
+
+Experience working with Data Lake architecture or environments.
+
+Proficient in Python, particularly for data processing, transformation, or automation.
+
+Strong proficiency in SQL, including complex queries and data manipulation.
+
+Good understanding of data modeling, preferably including Star Schema, Snowflake Schema, Fact Table, and Dimension Table.
+
+Familiar with data integration from various sources such as databases, APIs, flat files, or cloud storage.",2026-12-01T18:03:32
+js-95587115,jobstreet,https://id.jobstreet.com/id/job/95587115,"Tencent Cloud – Solution Architect, Big Data & AI (Indonesia)",PT Tencent Technology Indonesia,"Jakarta Raya, Indonesia",30+ hari yang lalu,Data Architect,"Business Unit
+Cloud & Smart Industries Group (CSIG) is responsible for promoting the company's cloud and industry Internet strategy. CSIG explores the interactions between users and industries to create innovative solutions for smart industries via technological advancements such as cloud, AI, and network security. While driving the digitalization of retail, medical, education, transportation and other industries, CSIG helps companies serve users in smarter ways, building a new ecosystem of intelligent industries that connect users and businesses. What the Role Entails
+
+Insight & Solution Design: Deeply understand customers’ needs and pain points in data and AI scenarios, including data platforms, real-time computing, data governance and AI/ML workloads. Design end-to-end Data+AI solutions for industries such as Telecommunications, Financial Services (including Fintech), Retail, E-commerce and Gaming.
+Customer Acquisition & Value Proposition: Lead technical exchanges and Proof of Concept (PoC) projects for key clients. Communicate the core advantages of Tencent Cloud’s Data+AI products to drive cloud adoption, migration and architecture upgrades.
+Solution Building: Turn successful customer cases into repeatable Data+AI solutions that the team can reuse in the local market.
+Ecosystem & Partner Collaboration: Work with local system integrators (SIs), independent software vendors (ISVs) and consulting firms to co-create joint solutions and expand market reach.
+Cross-functional Collaboration: Act as the bridge between customers and the Big Data product team. Work with industry, product, R&D, delivery and post-sales teams to resolve client technical requests efficiently.
+Product Feedback & Localization: Identify key customer requirements for Data+AI products, such as data compliance and multi-cloud strategy. Feed them into the product roadmap to drive localization and continuous improvement.
+
+Who We Look For
+
+Bachelor’s degree or above in Computer Science, Telecommunications or a related field.
+5+ years of experience in Data Infrastructure or AI Infrastructure, including customer-facing presales or solution architecture experience.
+Background at a cloud provider, a data/AI platform vendor, or an enterprise building its own data/AI platform is preferred.
+Data Infrastructure: Solid understanding of big data technologies such as Spark, Flink, Elasticsearch, Doris, ClickHouse and Trino. Familiar with data lake and lakehouse architecture (Iceberg, Hudi) and serverless data concepts. Understands how these components behave in different data scenarios.
+AI Infrastructure: Good understanding of AI/ML technologies such as Ray, PyTorch/TensorFlow and MLflow.
+Familiar with current Data+AI topics, including lakehouse + AI/ML integration, vector databases, RAG data foundations, data agents and ontology-based data modeling.
+Experience in building machine learning platforms or multimodal data pipelines is a strong plus.
+Data Security & Compliance: Understanding of Indonesia’s data regulations, including the Personal Data Protection (PDP) Law, OJK financial services regulations, and data localization/residency requirements. Experience applying them in Fintech or financial services scenarios is highly preferred.
+Market Intelligence: Familiar with mainstream cloud Data+AI products such as AWS (EMR, Redshift, SageMaker), Google Cloud (BigQuery, Vertex AI), Snowflake and Databricks. Able to perform competitive analysis and develop differentiation strategies.
+Soft Skills S xrong logical thinking and communication skills. Proactive, open-minded and a good team player, able to work effectively in a cross-cultural, high-pressure environment.
+Language: Fluent in Bahasa Indonesia and English, both written and spoken.
+Must be able to independently deliver technical presentations, write proposals and support client negotiations.
+
+Equal Employment Opportunity at Tencent
+
+
+As an equal opportunity employer, we firmly believe that diverse voices fuel our innovation and allow us to better serve our users and the community. We foster an environment where every employee of Tencent feels supported and inspired to achieve individual and common goals.",2026-12-01T18:03:32
+js-96121003,jobstreet,https://id.jobstreet.com/id/job/96121003,Data Engineer,PT Hireup Solusi Talenta,"Jakarta Barat, Jakarta Raya, Indonesia",6 hari yang lalu,Data Architect,"Mengekstrak, mengubah, dan memuat (ETL) data dari berbagai sumber termasuk basis data, API, dan berkas log
+
+Menerapkan pemeriksaan kualitas data dan sistem pemantauan untuk memastikan keakuratan dan konsistensi data
+
+Mengembangkan dan memelihara model data dan data warehouse
+
+Berkolaborasi dengan Business Analyst untuk memahami kebutuhan data mereka dan menerjemahkannya menjadi technical specificatio
+
+Menganalisa dan melakukan perubahaan terhadap sistem data platform untuk perbaikan system error, pemeliharaan dan pengembangan
+
+Mengembangkan dan memelihara model data dan data warehouse
+
+Berkolaborasi dengan Business Analyst untuk memahami kebutuhan data mereka dan menerjemahkannya menjadi technical specification
+
+Menganalisa dan melakukan perubahaan terhadap sistem data platform untuk perbaikan system error, pemeliharaan dan pengembangan",2026-12-01T18:03:32
+js-96055546,jobstreet,https://id.jobstreet.com/id/job/96055546,AI Engineer,Pengiklan Anonim,"Tangerang Selatan, Banten, Indonesia",8 hari yang lalu,Data Architect,"Job Responsibilities
+
+Merancang, mengembangkan, melatih, dan mengimplementasikan model AI/Machine Learning.
+
+Melakukan riset, eksperimen, dan optimalisasi model AI.
+
+Mengolah data, melakukan preprocessing, dan feature engineering.
+
+Mengintegrasikan solusi AI ke dalam sistem dan proses bisnis perusahaan.
+
+Berkolaborasi dengan tim lintas divisi untuk mengidentifikasi peluang penerapan AI.
+
+Qualifications
+
+Pendidikan minimal S1 di bidang Computer Science, IT, Mathematics, Statistics, atau bidang relevan.
+
+Menguasai Python dan framework AI/ML seperti TensorFlow, PyTorch, atau Scikit-learn.
+
+Memahami konsep Machine Learning dan Deep Learning, termasuk CNN, RNN, LSTM, dan Transformer.
+
+Berpengalaman dalam data preprocessing, model training, dan evaluation.
+
+Familiar dengan API development dan deployment tools seperti Docker, FastAPI, atau Flask.
+
+Memiliki kemampuan problem-solving, analytical thinking, dan komunikasi yang baik.
+
+Pengalaman menggunakan cloud AI platforms (AWS, GCP, atau Azure) menjadi nilai tambah.
+
+Sertifikasi AI/ML dan portofolio proyek yang relevan menjadi nilai tambah.
+
+Fresh graduates dengan portofolio kuat dipersilakan melamar. Pengalaman 2–5 tahun dalam pengembangan AI/ML menjadi nilai tambah untuk kandidat level mid-senior.",2026-12-01T18:03:32
+js-96085203,jobstreet,https://id.jobstreet.com/id/job/96085203,Server Delivery Technician (DATA CENTER OPERATIONS),Rahi Systems Pte. Ltd.,"Karawang, Jawa Barat, Indonesia",7 hari yang lalu,Data Architect,"The Server Delivery Technician Team shall be responsible for providing technical and operational support for server delivery activities within the data center. The team’s primary focus shall include daily delivery progress management, vendor supervision, asset lifecycle control, deployment inspection, and operational assistance. The service provider shall work in close coordination with internal project managers, data center operations, and cross-functional stakeholders to ensure all deployment and maintenance activities are conducted safely, efficiently, and in full compliance with applicable standards and procedures.
+
+Responsibilities:
+
+Monitor and manage daily server delivery progress; identify, resolve, or escalate delivery risks in a timely manner.
+
+Supervise vendors during on-site operations within the data hall.
+
+Coordinate and manage vendor activities to ensure adherence to ByteDance operational and safety standards.
+
+Facilitate asset verification and receiving process, ensuring full alignment with delivery documentation and inventory systems.
+
+Inspect cabling deployment for compliance with design specifications and quality standards.
+
+Conduct server deployment inspections, including verification of physical mounting, labeling, compliance, housekeeping, manifold connections, CDU water/temperature/pressure levels, pressure testing, EPDM, and hose connections.
+
+Provide operating system installation support as instructed by internal technical teams for delivery or handover purposes.
+
+Conduct regular data hall walkthroughs and inspections to identify risks, irregularities, or compliance issues.
+
+Conduct inspection of racks, L-brackets, and rPDUs as required.
+
+Provide remote hands support, including basic troubleshooting, physical verification, and patching assistance.
+
+Ensure full QA/QC compliance and adherence to all site safety regulations.
+
+Prepare and submit daily work summary and progress reports.
+
+Support incident escalation and resolution processes.
+
+Perform post-work verification and complete handover.
+
+Maintain effective communication capabilities in both English and Thai languages.
+
+Requirements:
+
+Good communication skills in English and strong learning skills.
+
+Proficient with Microsoft Excel
+
+Education: Associate Degree and above.",2026-12-01T18:03:32
+js-96197514,jobstreet,https://id.jobstreet.com/id/job/96197514,Executive Information Technology,PT Abadi Sejahtera Finansindo (Head Office),"Sidoarjo, Jawa Timur, Indonesia",1 hari yang lalu,Data Architect,"Requirement:
+
+Pendidikan minimal S1 Teknologi Informasi, Sistem Informasi, Ilmu Komputer, atau bidang terkait.
+
+Pengalaman dalam pengelolaan IT, sistem perbankan, infrastruktur, keamanan informasi, atau pengelolaan vendor teknologi
+
+Memahami database, jaringan, pengendalian akses, pencadangan data, dan pemulihan sistem
+
+Memahami karakteristik keamanan data dan transaksi pada lembaga keuangan
+
+Memiliki kemampuan analisis, dokumentasi, koordinasi, dan penyelesaian masalah
+
+Sertifikasi keamanan informasi, IT service management, atau audit sistem informasi menjadi nilai tambah.
+
+
+
+
+Job Description:
+Memastikan seluruh sistem dan infrastruktur IT BPR berjalan secara aman, andal, dan berkesinambungan untuk mendukung operasional perbankan, menjaga integritas data, serta memenuhi kebutuhan pelaporan dan ketentuan regulator.
+
+1. IT Infrastructure & Banking Systems
+
+Mengelola infrastruktur IT, jaringan, server, database, aplikasi perbankan, dan perangkat kerja.
+
+Memastikan sistem mendukung seluruh proses perbankan, termasuk simpanan, kredit, pembayaran, dan pencatatan transaksi.
+
+Memantau kinerja, kapasitas, dan ketersediaan sistem serta memastikan transaksi tercatat secara akurat.
+
+Mengelola inventaris perangkat, software, lisensi, dan aset IT.
+
+2. Information Security & Access Control
+
+Mengelola hak akses pengguna sesuai jabatan dan kewenangan.
+
+Memastikan keamanan akun, sistem, perangkat, dan data perusahaan.
+
+Memantau aktivitas mencurigakan, akses tidak sah, dan perubahan data yang tidak wajar.
+
+Berkoordinasi dengan Risk & Anti-Fraud dalam penanganan indikasi penyalahgunaan sistem.
+
+Memastikan keamanan informasi dan pelindungan data sesuai ketentuan yang berlaku.
+
+3. Data Integrity & Reconciliation
+
+Memastikan konsistensi dan akurasi data nasabah, simpanan, kredit, transaksi, dan pencatatan akuntansi.
+
+Mendukung rekonsiliasi data antar sistem perbankan, akuntansi, dan laporan manajemen.
+
+Memastikan perubahan data memiliki otorisasi dan dokumentasi yang memadai.
+
+Mengidentifikasi serta menindaklanjuti kesalahan pemrosesan dan ketidaksesuaian data.
+
+4. IT Vendor Management
+
+Mengevaluasi dan mengelola vendor IT berdasarkan kebutuhan, keamanan, dan keandalan layanan.
+
+Memantau kinerja vendor dan pemenuhan Service Level Agreement (SLA).
+
+Memastikan kontrak dan penggunaan vendor memenuhi ketentuan keamanan informasi serta regulasi OJK yang relevan.
+
+Mengidentifikasi risiko ketergantungan vendor dan menyiapkan alternatif layanan.
+
+5. Business Continuity & Disaster Recovery
+
+Mengelola prosedur backup dan pemulihan data.
+
+Mendukung penyusunan dan implementasi Business Continuity Plan (BCP) dan Disaster Recovery Plan (DRP).
+
+Melakukan pengujian pemulihan sistem dan data secara berkala.
+
+Menangani dan mendokumentasikan gangguan sistem, jaringan, keamanan, maupun layanan vendor.
+
+6. Regulatory Reporting Support
+
+Memastikan ketersediaan dan kualitas data untuk kebutuhan pelaporan kepada OJK dan regulator terkait.
+
+Melakukan validasi data serta mendukung proses rekonsiliasi sebelum pelaporan.
+
+Menjaga dokumentasi sumber data, proses pengolahan, dan koreksi data.
+
+Berkoordinasi dengan unit terkait dalam memastikan akurasi dan ketepatan waktu pelaporan.
+
+
+
+
+Wewenang
+
+Mengelola operasional IT sesuai kebijakan, anggaran, dan kewenangan yang berlaku.
+
+Mengusulkan pengembangan sistem, pengadaan perangkat, dan peningkatan keamanan IT.
+
+Merekomendasikan pembatasan akses yang berisiko.
+
+Mengeskalasi gangguan sistem, risiko keamanan, dan potensi kehilangan data kepada Direksi.
+
+Meminta dukungan unit terkait dalam rekonsiliasi data dan penyelesaian masalah teknis.",2026-12-01T18:03:32
+js-96200876,jobstreet,https://id.jobstreet.com/id/job/96200876,Data Collectors - Robotics AI,RoboMetrics AI,"Yogyakarta, DI Yogyakarta, Indonesia",1 hari yang lalu,Data Architect,"Deskripsi Pekerjaan:
+
+RoboMetrics sedang mencari AI Data Collector untuk mendukung proyek pengumpulan data untuk pengembangan teknologi AI.
+
+Sebagai AI Data Collector, kamu akan melakukan pengumpulan data secara langsung di lokasi proyek yang telah ditentukan, seperti pabrik, toko retail, pusat logistik, perkantoran, dan lokasi lapangan lainnya di area Yogyakarta.
+
+Training akan diberikan sebelum mulai bekerja, sehingga pengalaman sebelumnya di bidang AI tidak wajib.
+
+Posisi ini sepenuhnya dilakukan secara ON-SITE. Tidak tersedia pilihan WFH atau remote working.
+
+Tanggung Jawab:
+
+Melakukan pengumpulan data AI secara langsung di lokasi proyek.
+
+Mengambil data menggunakan perangkat dan peralatan yang disediakan oleh proyek.
+
+Mengikuti SOP dan instruksi pengumpulan data.
+
+Memastikan data yang dikumpulkan lengkap, akurat, dan memenuhi standar kualitas.
+
+Melakukan berbagai aktivitas atau tugas sesuai kebutuhan proyek.
+
+Melakukan aktivitas yang bersifat berulang apabila diperlukan dalam proses pengumpulan data.
+
+Berkoordinasi dengan supervisor terkait aktivitas dan kebutuhan proyek.
+
+Beradaptasi dengan berbagai lingkungan dan lokasi proyek.
+
+Memenuhi target proyek dengan tetap menjaga kualitas data.
+
+Kualifikasi:
+
+Minimal SMK dari jurusan Teknik Informatika/IT, Ilmu Komputer, Teknik/Engineering, Geomatika, atau bidang terkait lainnya.
+
+Fresh graduate dipersilakan melamar.
+
+Pengalaman sebagai Data Collector, Data Annotator, proyek AI, atau bidang terkait menjadi nilai tambah.
+
+Teliti dan memiliki perhatian terhadap detail.
+
+Mampu menjaga akurasi data.
+
+Mampu mengikuti SOP dan instruksi secara detail.
+
+Nyaman dengan pekerjaan on-site dan berbasis lapangan.
+
+Bersedia berpindah ke berbagai lokasi proyek di area Yogyakarta.
+
+Bersedia dengan sistem rolling night shift dan kemungkinan bekerja pada akhir pekan (weekend) sesuai kebutuhan project.
+
+Bersedia bergabung secepatnya.
+
+Berkesempatan diangkat menjadi karyawan PKWT 3 bulan
+
+Kompensasi:
+
+Rp30.000 per 1 jam video yang lolos QC, untuk night shift Rp. 40.000 per 1 jam video
+
+Estimasi sekitar Rp.2.500.000 - Rp3.000.000/bulan berdasarkan jam kerja penuh.
+
+Sistem kerja Mitra / Berbasis Proyek.
+
+Training disediakan.
+
+Sistem Kerja
+
+100% on-site — tidak tersedia WFH atau remote working.
+
+Mayoritas jadwal kerja adalah Senin–Jumat, pukul 09.00–15.00 dan 15:00 - 21:00.
+
+Jadwal dapat menyesuaikan kebutuhan proyek.
+
+Lokasi proyek dapat berbeda-beda di area Yogyakarta.
+
+Pekerjaan dapat melibatkan berdiri, berjalan, berpindah area, dan melakukan aktivitas tertentu secara berulang.",2026-12-01T18:03:32
+js-96227432,jobstreet,https://id.jobstreet.com/id/job/96227432,SCAN ANALYST STAFF,PT Growth Asia,"Medan, Sumatera Utara, Indonesia",1 jam yang lalu,Data Architect,"Responsibilities :
+
+Creating and analyzing 3D scans to produce reports.
+
+Conducting on-site observations and recording scans.
+
+Coordinate with the engineering team to ensure the accuracy and suitability of the drawings.
+
+Manage archives of working drawings, standard operating procedures (SOPs), and lists of material requirements.
+
+Prepare work reports based on actual conditions.
+
+
+
+
+Qualification :
+
+Minimum Bachelor’s degree (S1) in Mechanical Engineering.
+
+Proficient in 3D software..
+
+Min. 1–2 years of experience as a Drafter.
+
+Proficient in English, both spoken and written.
+
+Good communication and coordination skills.
+
+Detail-oriented, well-organized, and able to work within project deadlines.",2026-12-01T18:03:32
+js-96226377,jobstreet,https://id.jobstreet.com/id/job/96226377,Project Architect,PT CIPUTRA NUSANTARA (CIPUTRA GROUP),"Jawa Barat, Indonesia",2 jam yang lalu,Data Architect,"We’re looking for a detail-oriented and proactive professional to join our team and oversee architectural works, coordinate with consultants and contractors, and ensure project execution meets design specifications and technical standards. If you’re passionate about architecture, have a strong eye for detail, and ready to grow your career in the property industry, we would love to hear it from you!
+
+
+
+
+Qualifications:
+
+A Bachelor's degree in Architecture with minimum GPA 3.00.
+
+High integrity with excellent communication and collaboration skills.
+
+Proficient in AutoCAD, SketchUp, Glodon, and related software.
+
+2-4 years of experience as a Project Architect in property developer.
+
+Good understanding of architectural drawings, building materials, and construction methods.
+
+Willing to work on-site (WFO) at CitraLand Cibubur.",2026-12-01T18:03:32
+js-96136201,jobstreet,https://id.jobstreet.com/id/job/96136201,IT Specialist (Full Stack / Infrastructure / Application),PT Suryacipta Swadaya,"Subang, Jawa Barat, Indonesia",5 hari yang lalu,Data Architect,"Placement
+
+IT Full Stack Developer: Karawang, West Java
+
+IT Infrastructure Supervisor: Subang, West Java
+
+IT Application Specialist: Subang, West Java
+
+
+
+
+Job Description
+
+Design, develop, test, and maintain modular frontend, backend, database structures, and API integrations while enforcing coding standards and version control.
+
+Translate estate business needs (land acquisition, construction, management) into system specifications and lead implementations (StarPRO, StarWORK, Smart City) from UAT to user training.
+
+Supervise area-wide network installation (fiber optic, backbone), vendor execution, and preventive maintenance in coordination with construction teams.
+
+Support Smart City infrastructure expansion and evaluate emerging technologies including IoT, GIS mapping, AI, CCTV, Command Center, and server/bandwidth capacity.
+
+Provide daily technical support for users, contractors, and tenants, resolving software bugs, application issues, and network incidents within agreed SLAs.
+
+Enforce IT security, role-based access controls, network segmentation (corporate, CCTV, OT/SCADA, tenants), and backup protocols while ensuring master data consistency.
+
+Maintain technical documentation (network topologies, GIS mapping, operational guides, asset inventories) and compile periodic reports on project progress and system performance.
+
+
+
+
+Requirements
+
+Bachelor's degree in IT, Informatics Engineering, Information Systems, Telecommunications, or a related field with at least 3 years of experience in Full Stack Development, Application Support/Analysis, or IT Infrastructure/Network Engineering (preferably within industrial estates, real estate, or construction).
+
+Proficient in JavaScript/TypeScript, Node.js, modern frontend frameworks (React.js), REST APIs, relational databases (PostgreSQL/MySQL), Git, Linux/Docker/CI/CD, and AI coding tools (Claude Code, OpenAI Codex).
+
+Experienced in business process mapping, system documentation, application implementation lifecycle, User Acceptance Testing (UAT), and production troubleshooting.
+
+Strong understanding of LAN/WAN, fiber optic infrastructure, routing, switching, network security, IP surveillance (CCTV), and foundational IoT or OT/SCADA networks.
+
+Familiar with GIS systems, CMMS/Work Order platforms, and construction project management/BAST (holding CCNA, fiber optic, or K3 certifications is a strong plus).
+
+Strong communication, leadership, and problem-solving skills with the ability to deliver user training, manage external vendors/contractors, and work outdoors in industrial estate environments.",2026-12-01T18:03:32
+js-95954821,jobstreet,https://id.jobstreet.com/id/job/95954821,Senior Data Scientist (Analytics) - Transaction Platform,PT Solusi Transportasi Indonesia,"Jakarta Raya, Indonesia",14 hari yang lalu,Data Architect,"Company Description
+
+
+About Grab and Our Workplace
+
+Grab is Southeast Asia's leading superapp. From getting your favourite meals delivered to helping you manage your finances and getting around town hassle-free, we've got your back with everything. In Grab, purpose gives us joy and habits build excellence, while harnessing the power of Technology and AI to deliver the mission of driving Southeast Asia forward by economically empowering everyone, with heart, hunger, honour, and humility.
+
+Job Description
+
+
+Get to Know the Team
+
+We drive innovation and operational excellence by turning data into actionable strategies that elevate the end-to-end experience for consumers, driver-partners, and merchant-partners. From optimizing transaction flows and platform efficiency to enhancing reliability, we strive to make Grab the first choice, every time.
+
+Get to Know the Role
+
+You will report to the Product Analytics Manager, BTP and you'll have the unique opportunity to collaborate across disciplines (Product, Business, Engineering, Design, Data Science) to transform data into dynamic solutions. Your insights will directly contribute to developing groundbreaking products and initiatives, setting new benchmarks for excellence. This isn't just any role; it's a chance to make a tangible impact on millions of lives every day. You will report to Analytics Manager and based in Jakarta office.
+
+The Critical Tasks You Will Perform
+
+You will understand our requirements and outcomes to ensure data-driven decision-making.
+You will conduct tailored analyses for specific products and operations, define critical business metrics, track them rigorously, and recommend continuous improvements.
+You will frame business scenarios and propose features that impact critical business processes and decisions.
+You will transform requirements into concise insights through reports, presentations, and dashboards, and consolidate data from multiple sources to create comprehensive views for decision-making.
+You will develop data pipelines and custom data science models to solve identified problems.
+You will launch A/B tests, analyze the results, and provide recommendations based on your findings.
+Qualifications
+
+
+What Essential Skills You Will Need
+
+You have at least 4 years of experience in data-related or quantitative fields such as Analytics, Science, Statistics, or Mathematics.
+You are fluent with SQL, Python, R or other scripting/programming languages.
+You are experienced in handling large datasets and maintaining complex Extract, Transform and Load (ETL) processes.
+You have solid statistical knowledge and hands-on experience running and analysing controlled experiments.
+You are proficient in creating dashboards using Tableau, PowerBI or other visualisation tools.
+Additional Information
+
+
+Life at Grab
+
+We care about your well-being at Grab, here are some of the global benefits we offer:
+
+We have your back with Term Life Insurance and comprehensive Medical Insurance.
+With GrabFlex, create a benefits package that suits your needs and aspirations.
+Celebrate moments that matter in life with loved ones through Parental and Birthday leave, and give back to your communities through Love-all-Serve-all (LASA) volunteering leave
+We have a confidential Grabber Assistance Programme to guide and uplift you and your loved ones through life's challenges.
+Balancing personal commitments and life's demands are made easier with our FlexWork arrangements such as differentiated hours
+
+What We Stand For At Grab
+
+We are committed to building an inclusive and equitable workplace that provides equal opportunity for Grabbers to grow and perform at their best. We consider all candidates fairly and equally regardless of nationality, ethnicity, race, religion, age, gender, family commitments, physical and mental impairments or disabilities, and other attributes that make them unique.",2026-12-01T18:03:32
+js-95771201,jobstreet,https://id.jobstreet.com/id/job/95771201,Full Stack Software Engineer (CAD Rooms Cloud PDM),Cavalry Collective Pte. Ltd,"Jakarta Raya, Indonesia",22 hari yang lalu,Data Architect,"About the Role
+
+We are looking for a talented Full Stack Software Engineer to join our engineering team. In this
+role, you will design, build, and maintain scalable web applications and services across the
+entire technology stack. You will collaborate closely with product managers, designers, and
+fellow engineers to deliver high-quality software that powers our platform and delights our users.
+
+
+Responsibilities
+
+Design, develop, and maintain full stack applications using TypeScript across frontend
+and backend services.
+
+Build and manage containerized applications and development environments with
+Docker.
+
+Design, implement, and optimize PostgreSQL database schemas, queries, and
+migrations.
+
+Collaborate with cross-functional teams to translate product requirements into robust,
+scalable technical solutions.
+
+Write clean, well-tested, and well-documented code following engineering best practices.
+
+Participate in code reviews and contribute to improving team development processes
+and tooling.
+
+Troubleshoot and resolve production issues, ensuring high availability and performance
+of services.
+
+Contribute to architectural decisions and help shape the technical direction of the
+platform.
+
+
+Required Qualifications
+
+3+ years of professional experience in full stack software development.
+
+Strong proficiency in TypeScript for both frontend (React, Next.js, or similar) and
+backend (Node.js) development.
+
+Hands-on experience with Docker for containerization, orchestration, and local
+development workflows.
+
+Solid experience designing and working with PostgreSQL, including schema design,
+query optimization, and migrations.
+
+Familiarity with RESTful APIs and/or GraphQL.
+
+Experience with version control systems (Git) and CI/CD pipelines.
+
+Strong problem-solving skills and a passion for writing high-quality, maintainable code.
+
+Excellent communication and collaboration skills in a team environment.
+
+
+Nice to Have
+
+Experience with advanced PostgreSQL features such as trigger functions, Row Level
+Security (RLS), stored procedures, and database access policies.
+
+Experience with Deno as an alternative or complement to Node.js for backend
+development.
+
+Experience with AWS services (EC2, S3, Lambda, RDS, ECS, or similar).
+
+Proficiency or working knowledge of Golang for building performant backend services or
+microservices.
+
+Proficiency or working knowledge of Rust, particularly for maintaining and developing
+our desktop application built with Tauri.
+
+Experience with 3D-related engineering, such as WebGL, Three.js, Unity, Unreal
+Engine, or real-time rendering pipelines.
+
+Familiarity with infrastructure-as-code tools (Terraform, CloudFormation) and
+Kubernetes.
+
+Experience with performance profiling, monitoring, and observability tools.",2026-12-01T18:03:32
+js-96150616,jobstreet,https://id.jobstreet.com/id/job/96150616,Data Engineer,PT Optus Solution,"Tanah Abang, Jakarta Raya, Indonesia",4 hari yang lalu,Data Architect,"Optus Solution provide consulting services that specializes in utilizing data mining solutions combined with an integrated risk management and marketing discipline to help clients optimize the portfolio profitability and business process. We want you to be part of our team, in which you will play a major role helping us to fundamentally aspect of our solutions.
+
+As a you needed for this position, you will have the opportunity to build effective and efficient process for our software solutions.
+
+You will be responsible:
+
+
+Working in a project team to solve data issues from quality, integration to transformation. Variety of projects with structured and unstructured data types on many technologies and/or platforms.
+
+Perform ETL (Extract, Transform, Load)
+Models data structure from product needs to database tables
+Perform query testing on large datasets, and define the best practices of data query style to meets business requirement
+Define best practices for data migration and convertion
+Requirements:
+
+D3/S1 graduate from reputable university in IT or IS majors
+Minimum GPA of 3.0
+Experience in SSIS, Talend, Data Stage or other data integration tools
+Knowledge in Data Warehouse & Big Data is a plus
+Fast learner and hard working
+Strong analytical skill
+Able to speak/write in English
+Preferred 2 year or more of relevant working experience.
+We offer:
+
+Attractive salary including THR
+Work in dynamic environment
+Health Insurance (after passing 3-month employment)
+Work in a startup with rapid innovation and experimentation
+Out-of-town, transportation and mobile phone allowance
+Quarterly company gathering
+Annual company outing within Indonesia and ASEAN region
+
+We will give you chance to grow, and if you demonstrate high performance during 1-year contract based, you will be promoted to permanent employee and entitled annual performance bonus for the next year.
+
+Next step!
+
+
+If you think you are the right person for this position, then we want to hear from you. Please email us your CV/resume or portfolio",2026-12-01T18:03:32
+js-96084711,jobstreet,https://id.jobstreet.com/id/job/96084711,Reference & Master Data Management Specialist,Bank BTN,"Jakarta Raya, Indonesia",7 hari yang lalu,Data Architect,"Kualifikasi
+
+Pendidikan minimal S1 semua jurusan, diutamakan jurusan Ilmu Komputer, Sistem Informasi, Teknologi Informasi, Teknik, Matematika, Statistika, dan Data Science;
+Memiliki track record dan profil kinerja yang baik;
+Dapat berkomunikasi serta membina hubungan yang efektif dengan pihak-pihak terkait baik internal maupun eksternal;
+Pengalaman kerja minimal 5 tahun dan minimal 3 tahun dalam bidang IT;
+Berpengalaman dalam mengelola data perusahaan, termasuk Data Warehouse, Data Lake, dan Big Data;
+Memiliki pemahaman yang kuat tentang pengolahan data, ETL/ELT, dan teknologi pemrosesan data real-time;
+Berpengalaman dalam menerapkan prinsip-prinsip desain database yang efektif dan efisien serta mengoptimalkan kinerja sistem penyimpanan data;
+Berpengalaman berbagai bahasa pemrograman dan database management seperti SQL (MySQL, SQL Server, Oracle, DB2, PostgreSQL, dll), Python, Spark, Kafka, dan Hadoop.
+
+Job Description
+
+Memastikan kriteria kualitas data terpenuhi dalam data yang terbentuk pada master data management;  
+Mengembangkan dan menerapkan framework integrasi sumber data pada data platform bersama dengan ITPD;
+Melakukan monitoring dan update berkala pada master data untuk menghindari duplikasi dan inkonsistensi;
+Memastikan ketersambungan dengan sumber data baru dan metadata scanning untuk kebutuhan analisa dan pelaporan;  
+Memastikan integrasi data dan penyediaan data untuk kepentingan audit;                 
+Memastikan integrasi data source non sistem melalui data platform upload.",2026-12-01T18:03:32
+js-96200530,jobstreet,https://id.jobstreet.com/id/job/96200530,ETL Developer,PT ABISHAR TECHNOLOGIES INDONESIA,"Jakarta Raya, Indonesia",1 hari yang lalu,Data Architect,"Job Vacancy: ETL Developer
+
+Placement: Jakarta, Indonesia
+
+
+Job Description
+
+We are looking for an experienced ETL Developer to design, develop, and maintain ETL/data integration pipelines for an HR platform implementation. The role will focus on extracting, transforming, cleansing, validating, and migrating data from existing systems, including SAP and other HR data sources, into a new platform while ensuring data accuracy, consistency, and quality.
+
+Key Responsibilities
+
+Design, develop, and maintain ETL/data integration pipelines for HR platform implementation.
+
+Extract and transform data from existing systems, including SAP and other HR-related data sources, into the new platform.
+
+Perform source-to-target data mapping, data transformation, cleansing, validation, and reconciliation.
+
+Develop reusable ETL processes for HR master data, transactional data, and historical data.
+
+Identify and resolve data quality issues, mapping discrepancies, duplicate records, and data migration problems.
+
+Collaborate with BPA, SAP Functional, Database, Backend, and Business teams to validate migrated data.
+
+Perform ETL testing, performance optimization, monitoring, and troubleshooting.
+
+Prepare and maintain documentation covering data mapping, transformation rules, migration results, and reconciliation processes.
+
+Requirements
+
+Bachelor's Degree (S1) in Computer Science, Information Technology, or a related field.
+
+Minimum 3 years of experience in ETL development, data integration, or data engineering.
+
+Strong SQL skills and hands-on experience working with relational databases.
+
+Experience designing, developing, and maintaining ETL/data integration pipelines.
+
+Understanding of data migration processes, source-to-target mapping, data transformation, cleansing, and validation.
+
+Experience handling master data, transactional data, and historical data.
+
+Strong understanding of data quality, data reconciliation, and data integrity.
+
+Familiarity with SAP data structures or SAP data integration is a plus.
+
+Good analytical, problem-solving, and troubleshooting skills.
+
+Ability to collaborate effectively with technical teams and business stakeholders.
+
+Good documentation and communication skills.
+
+Interested candidates are welcome to apply!",2026-12-01T18:03:32
+js-96153781,jobstreet,https://id.jobstreet.com/id/job/96153781,Tech Lead,Bikin Ide Jadi Aksi (Bijak Digital),"Surabaya, Jawa Timur, Indonesia",1 jam yang lalu,Data Architect,"Tech Lead — BIJAK DIGITAL
+
+BIJAK DIGITAL mencari Tech Lead yang masih aktif menulis kode dan pernah membawa SaaS atau aplikasi bisnis hingga digunakan pelanggan. Kamu akan memimpin tim engineering kecil, menerjemahkan kebutuhan bisnis menjadi rancangan teknis, dan ikut membangun produk yang siap dirilis serta dioperasikan.
+
+Tanggung jawab
+
+Menganalisis hasil riset ide produk oleh tim riset, serta membahas lingkup produk dengan pemilik bisnis. Jelaskan estimasi, risiko, dan fitur yang bisa diprioritaskan atau ditunda untuk versi awal.
+
+Bertanggungjawab dalam merancang arsitektur aplikasi, database, API, integrasi, dan hak akses. Turun langsung menulis kode pada bagian yang membutuhkan keterlibatanmu.
+
+Bagi pekerjaan sesuai kemampuan developer dan intern, bimbing mereka, serta tinjau kode sebelum digabung, termasuk kode yang dibuat dengan bantuan AI. Dokumentasikan keputusan teknis penting.
+
+Koordinasikan QA dan pemeriksaan keamanan. Pastikan pemisahan data antar pelanggan, batas izin AI Agent, dan persetujuan manusia saat diperlukan benar-benar diuji.
+
+Nilai kesiapan teknis sebelum rilis, jalankan peluncuran setelah disetujui, dan siapkan pemantauan serta langkah pemulihan bila terjadi gangguan.
+
+Pantau cost penggunaan AI dan integrasi per pelanggan agar tim bisa menilai dampaknya terhadap cost operasional dan harga langganan.
+
+Kualifikasi wajib
+
+Pernah memegang peran utama dalam membangun dan mengoperasikan minimal satu SaaS atau aplikasi web bisnis yang dipakai pengguna nyata. Bisa menjelaskan kontribusi pribadi, keputusan teknis, dan satu gangguan yang kamu tangani setelah rilis.
+
+Kuat di backend dan mampu membangun aplikasi web dari antarmuka hingga database. Menguasai desain data, API, autentikasi, pengaturan hak akses, integrasi, pengujian, deployment dan security.
+
+Pernah mengintegrasikan model AI ke aplikasi yang digunakan pengguna atau dalam pilot nyata. Bisa menjelaskan cara menguji hasil AI Agent, membatasi tindakannya sesuai izin, dan mencatat aktivitasnya agar dapat ditelusuri.
+
+Mampu merancang SaaS untuk banyak pelanggan dengan pemisahan data yang teruji. Bisa menangani koneksi putus dan proses ulang tanpa menggandakan data atau tindakan.
+
+Mampu memimpin tim kecil sambil tetap terlibat dalam coding, code review, dan mentoring. Bisa menjelaskan pilihan teknis, cost dan efisiensinya, dan risiko dalam bahasa yang dipahami tim bisnis.
+
+Nilai tambah
+
+Pernah menjadi engineer awal di SaaS B2B.
+
+Pernah mengelola billing berbasis pemakaian.
+
+Pernah mengintegrasikan CRM, ERP, atau marketplace.",2026-12-01T18:03:32
+js-96012769,jobstreet,https://id.jobstreet.com/id/job/96012769,Cloud & Edge Infrastructure Engineer,PT Mitra Solusi Telematika,"Cilandak, Jakarta Raya, Indonesia",1 hari yang lalu,Data Architect,"Company Description
+
+PT Mitra Solusi Telematika (MST) has over 25 years of experience in the Information Technology sector, providing tailored IT solutions to align with clients’ business goals. Leveraging extensive expertise, MST enables businesses to optimize efficiency and enhance customer acquisition and retention through integrated systems. Committed to delivering high-quality services, MST stands as a trusted partner for businesses seeking innovative and effective IT solutions.
+
+
+Role Description
+
+This is a fulltime role for a Cloud & Edge Infrastructure Engineer, based on-site in Cilandak. The engineer will be responsible for designing, implementing, managing, and optimizing Cloud & Edge Infrastructure to support business operations and customer services. This role involves technical execution, cross‑team collaboration, vendor coordination, and ensuring that the infrastructure remains secure, reliable, and high-performing.
+
+
+
+
+Qualifications
+
+Bachelor’s degree in Computer Science, IT, or related field (or equivalent experience).
+
+Strong understanding of Cloud & Edge Infrastructure protocols (TCP/IP, DNS, DHCP, VLAN, etc.).
+
+Hands-on experience with network hardware (routers, switches, firewalls).
+
+Proven skills in infrastructure design, implementation, and troubleshooting.
+
+Knowledge of network security tools (firewall, VPN, IDS/IPS).
+
+Familiarity with monitoring tools for performance analysis.
+
+Strong analytical, problem-solving, and communication skills.
+
+Relevant certifications (CCNA, Aruba, Fortigate, CompTIA Network+, etc.) are a plus.
+
+
+
+
+Job Descriptions:
+
+Designing and implementing Cloud & Edge Infrastructure solutions.
+
+Deploying, configuring, and managing devices such as servers, routers, switches, APs, and edge equipment.
+
+Providing installation, troubleshooting, and technical support (on-site & remote).
+
+Executing pre-deployment activities (PoC, assessments, etc.).
+
+Coordinating with vendors and third parties, including RMA and Connectivity Services.
+
+Monitoring infrastructure performance, traffic, and security — responding to incidents as needed.
+
+Optimizing infrastructure for improved reliability, performance, and scalability.
+
+Maintaining comprehensive documentation (SID, topology, configurations, procedures).
+
+Collaborating with internal teams (Service Management, SysAdmin, Cybersecurity).
+
+Preparing reports and updating incident tickets via JARVIS – ServiceNow",2026-12-01T18:03:32
+js-95177888,jobstreet,https://id.jobstreet.com/id/job/95177888,JUNIOR OFFICER IT INFRASTRUCTURE & NETWORK STRATEGY,Infomedia Nusantara,"Kebayoran Lama, Jakarta Raya, Indonesia",1 jam yang lalu,Data Architect,"Job Description
+
+Mengelola penyusunan strategi dan perencanaan infrastruktur teknologi informasi Perusahaan secara komprehensif mencakup server, storage, data center, dan cloud untuk memastikan ketersediaan, scalability, dan efisiensi platform teknologi yang mendukung keberlangsungan layanan pelanggan dan operasional internal Perusahaan.
+Mengelola strategi dan perencanaan jaringan (network strategy) serta akselerasi adopsi cloud Perusahaan, untuk memastikan konektivitas yang andal, aman, dan terstandarisasi selaras dengan arah transformasi digital dan IT Strategic Roadmap yang ditetapkan
+Job Requirement
+
+
+Sertifikasi & Kursus Teknis (Hard Skills)
+
+Networking & Infrastructure: Cisco: CCNA, CCNP Enterprise, atau CCNP Data Center (memastikan kemampuan routing, switching, dan arsitektur jaringan skala besar). Network Security: Fortinet NSE 4/7, Palo Alto PCNSA/PCNSE, atau CEH (Certified Ethical Hacker) untuk pemahaman keamanan jaringan.
+Cloud & Virtualization: AWS / Azure / GCP: AWS Certified Solutions Architect (Associate/Professional) atau Microsoft Certified: Azure Solutions Architect Expert. Virtualisasi: VMware Certified Professional (VCP-DCV/VCP-NV) atau Nutanix Certified Professional (NCP).
+
+Sertifikasi & Kursus Tata Kelola & Manajemen (Soft & Process Skills)
+
+IT Governance & Operations: ITIL 4 Foundation / Specialist: Mutlak diperlukan untuk memahami Service Management, pengelolaan incident, problem, dan perubahan (Change Management).
+COBIT / ISO 27001: Kursus pemahaman dasar Information Security Management System (ISMS) dan audit IT.
+Skill Requirement
+
+
+Network - IT
+
+Information Security",2026-12-01T18:03:32
+js-96218528,jobstreet,https://id.jobstreet.com/id/job/96218528,Interior Design,Pengiklan Anonim,"Jakarta Selatan, Jakarta Raya, Indonesia",6 jam yang lalu,Data Architect,"About the role
+
+Join an interior design team delivering thoughtful, functional, and visually engaging spaces for hotel and mall projects. You will contribute to projects from concept development through coordination and delivery, helping create environments that meet customer needs and project objectives.
+
+Key responsibilities
+
+Develop and refine interior design concepts for hotel and mall projects.
+
+Prepare and update detailed AutoCAD drawings and design documentation.
+
+Coordinate and manage multiple projects, ensuring work progresses according to agreed timelines.
+
+Translate customer needs into practical and engaging design solutions.
+
+Collaborate with internal teams, consultants, contractors, and other project stakeholders.
+
+Monitor project details, resolve design issues, and support the successful delivery of projects.
+
+Maintain clear communication and organised project records throughout the design process.
+
+What we're looking for
+
+Bachelor's Degree in Interior Design, Architecture, or a related field.
+
+1–3 years of experience in interior design for hotels or malls.
+
+Advanced knowledge of AutoCAD.
+
+Experience managing multiple projects.
+
+Strong time management and organisational skills.
+
+Strong understanding of customer needs.
+
+Strong communication and interpersonal skills.
+
+Strong problem-solving skills.",2026-12-01T18:03:32
+js-96084705,jobstreet,https://id.jobstreet.com/id/job/96084705,Data Steward & Quality Specialist,Bank BTN,"Jakarta Raya, Indonesia",7 hari yang lalu,Data Architect,"Kualifikasi
+
+Pendidikan minimal S1 diutamakan jurusan Sistem Informasi, Teknik Informatika, Statistika, Matematika, Data Science, atau bidang terkait);
+Memiliki pengalaman minimal 5 tahun kerja dan 3 tahun di bidang Data Quality / Data Stewardship / Data Governance / Data Management;
+Memiliki track record dan profil kinerja yang baik;
+Memiliki kemampuan komunikasi dengan stakeholder yang baik;
+Memahami konsep dimensi kualitas data: Accuracy, Completeness, Consistency, Validity, Timeliness, Uniqueness
+Memahami prinsip tata kelola data, termasuk data classification, data ownership, data stewardship, dan data quality management;
+Memiliki pengalaman dalam:
+Data profiling & analisis kualitas data;
+Data cleansing & data validation;
+Identifikasi, monitoring, dan pelaporan isu kualitas data
+Root Cause Analysis (RCA) atas permasalahan kualitas data dan koordinasi tidan lanjut perbaikannya.
+Mampu menggunakan SQL untuk analisis data;
+Terbiasa menyusun laporan, dashboard, atau monitoring kualitas data;
+Memahami konsep:
+Data Warehouse / Data Lake merupakan nilai tambah;
+ETL/ELT process secara konseptual merupakan nilai tambah;
+Data governance menjadi nilai tambah;
+Pengalaman di industri perbankan/keuangan menjadi nilai tambah.
+
+Job Description 
+
+Melakukan data profiling untuk mengidentifikasi anomali, duplikasi, dan inkonsistensi data;
+Mendefinisikan dan mengimplementasikan data quality rules & validation checks berdasarkan kebutuhan bisnis dan regulasi;
+Melakukan monitoring dan pelaporan data quality metrics secara berkala;
+Melakukan root cause analysis (RCA) atas permasalahan kualitas data serta memberikan rekomendasi perbaikan;
+Berkolaborasi dengan unit bisnis dan IT dalam perbaikan kualitas data (data issue management);
+Mendukung aktivitas data cleansing baik secara reaktif maupun preventif;
+Memastikan kualitas data dalam proses: 
+Integrasi data;
+Migrasi sistem;
+Pelaporan ke regulator;
+Melakukan sosialisasi dan edukasi terkait pentingnya kualitas data (data awareness) kepada stakeholder.",2026-12-01T18:03:32

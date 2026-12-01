@@ -1,0 +1,116 @@
+skill_id,skill_name,skill_category,skill_kind
+SK001,Python,Programming,tool
+SK002,R,Programming,tool
+SK003,SQL,Programming,tool
+SK004,Java,Programming,tool
+SK005,Scala,Programming,tool
+SK006,JavaScript,Programming,tool
+SK007,C/C++,Programming,tool
+SK008,Shell/Bash,Programming,tool
+SK009,Git,Programming,tool
+SK010,MATLAB,Programming,tool
+SK011,SAS/SPSS,Programming,tool
+SK012,Julia,Programming,tool
+SK013,Pemrograman,Programming,konsep
+SK014,Struktur Data dan Algoritma,Programming,konsep
+SK015,Pemrograman Berorientasi Objek,Programming,konsep
+SK016,Software Engineering,Programming,konsep
+SK017,Statistika,Stats/Math,konsep
+SK018,Probabilitas,Stats/Math,konsep
+SK019,Regresi,Stats/Math,konsep
+SK020,Pengujian Hipotesis,Stats/Math,konsep
+SK021,Aljabar Linear,Stats/Math,konsep
+SK022,Kalkulus,Stats/Math,konsep
+SK023,Optimasi,Stats/Math,konsep
+SK024,Analisis Deret Waktu,Stats/Math,konsep
+SK025,Statistika Bayesian,Stats/Math,konsep
+SK026,Analisis Multivariat,Stats/Math,konsep
+SK027,Teknik Sampling,Stats/Math,konsep
+SK028,Perancangan Eksperimen,Stats/Math,konsep
+SK029,Metode Numerik,Stats/Math,konsep
+SK030,Matematika Diskrit,Stats/Math,konsep
+SK031,Pemodelan Stokastik,Stats/Math,konsep
+SK032,Analisis Ketahanan Hidup,Stats/Math,konsep
+SK033,Analisis Spasial,Stats/Math,konsep
+SK034,Simulasi,Stats/Math,konsep
+SK035,Analisis Data Kategorik,Stats/Math,konsep
+SK036,Ekonometrika,Stats/Math,konsep
+SK037,Pengendalian Mutu Statistik,Stats/Math,konsep
+SK038,Statistika Nonparametrik,Stats/Math,konsep
+SK039,Logika Fuzzy,Stats/Math,konsep
+SK040,Machine Learning,ML/AI,konsep
+SK041,Deep Learning,ML/AI,konsep
+SK042,NLP,ML/AI,konsep
+SK043,Computer Vision,ML/AI,konsep
+SK044,Generative AI / LLM,ML/AI,konsep
+SK045,RAG,ML/AI,konsep
+SK046,Data Mining,ML/AI,konsep
+SK047,Clustering,ML/AI,konsep
+SK048,Klasifikasi,ML/AI,konsep
+SK049,Sistem Rekomendasi,ML/AI,konsep
+SK050,Deteksi Anomali,ML/AI,konsep
+SK051,Feature Engineering,ML/AI,konsep
+SK052,Evaluasi Model,ML/AI,konsep
+SK053,Reinforcement Learning,ML/AI,konsep
+SK054,Kecerdasan Buatan,ML/AI,konsep
+SK055,Graph / Knowledge Graph,ML/AI,konsep
+SK056,TensorFlow,ML/AI,tool
+SK057,PyTorch,ML/AI,tool
+SK058,Scikit-learn,ML/AI,tool
+SK059,XGBoost,ML/AI,tool
+SK060,Hugging Face / Transformers,ML/AI,tool
+SK061,LangChain,ML/AI,tool
+SK062,Bioinformatika,ML/AI,konsep
+SK063,Sistem Pendukung Keputusan,ML/AI,konsep
+SK064,Basis Data,Data Eng,konsep
+SK065,NoSQL,Data Eng,tool
+SK066,ETL / ELT,Data Eng,konsep
+SK067,Data Pipeline,Data Eng,konsep
+SK068,Data Warehouse,Data Eng,konsep
+SK069,Data Lake,Data Eng,konsep
+SK070,Apache Spark,Data Eng,tool
+SK071,Hadoop,Data Eng,tool
+SK072,Kafka,Data Eng,tool
+SK073,Airflow,Data Eng,tool
+SK074,dbt,Data Eng,tool
+SK075,Big Data,Data Eng,konsep
+SK076,Pemodelan Data,Data Eng,konsep
+SK077,Data Wrangling / Cleaning,Data Eng,konsep
+SK078,Tata Kelola Data,Data Eng,konsep
+SK079,Snowflake,Data Eng,tool
+SK080,BigQuery,Data Eng,tool
+SK081,Redshift,Data Eng,tool
+SK082,Databricks,Data Eng,tool
+SK083,Pengambilan Data (Scraping),Data Eng,konsep
+SK084,Visualisasi Data,BI/Viz,konsep
+SK085,Tableau,BI/Viz,tool
+SK086,Power BI,BI/Viz,tool
+SK087,Looker,BI/Viz,tool
+SK088,Metabase / Superset,BI/Viz,tool
+SK089,Microsoft Excel,BI/Viz,tool
+SK090,Dashboard,BI/Viz,konsep
+SK091,Business Intelligence,BI/Viz,konsep
+SK092,Analitika Bisnis,BI/Viz,konsep
+SK093,Pelaporan / Reporting,BI/Viz,konsep
+SK094,Data Storytelling,BI/Viz,konsep
+SK095,Eksplorasi Data (EDA),BI/Viz,konsep
+SK096,AWS,MLOps/Cloud,tool
+SK097,Google Cloud,MLOps/Cloud,tool
+SK098,Azure,MLOps/Cloud,tool
+SK099,Cloud Computing,MLOps/Cloud,konsep
+SK100,Docker,MLOps/Cloud,tool
+SK101,Kubernetes,MLOps/Cloud,tool
+SK102,CI/CD,MLOps/Cloud,konsep
+SK103,MLOps,MLOps/Cloud,konsep
+SK104,Deployment Model/Aplikasi,MLOps/Cloud,konsep
+SK105,REST API,MLOps/Cloud,tool
+SK106,Linux,MLOps/Cloud,tool
+SK107,Infrastructure as Code,MLOps/Cloud,tool
+SK108,Keamanan & Privasi Data,MLOps/Cloud,konsep
+SK109,Komputasi Paralel,MLOps/Cloud,konsep
+SK110,Jaringan Komputer,MLOps/Cloud,konsep
+SK111,Internet of Things,MLOps/Cloud,konsep
+SK112,Matematika,Stats/Math,konsep
+SK113,Teori Komputasi,Stats/Math,konsep
+SK114,Analitik Data,BI/Viz,konsep
+SK115,Blockchain,MLOps/Cloud,konsep

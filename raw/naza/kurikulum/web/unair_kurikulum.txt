@@ -1,0 +1,231 @@
+Langsung ke konten
+SMaRT
+Universitas Airlangga
+Beranda
+Fakultas
+Login
+Program studi
+/
+Teknologi Maju dan Multidisiplin
+Sarjana
+S1 Teknologi Sains Data
+
+Teknologi Maju dan Multidisiplin · Universitas Airlangga
+
+Akreditasi nasional
+Baik Sekali
+Koordinator program studi
+Dr. Dwi Rantini, S.Si.
+Jenjang kualifikasi
+Jenjang 6 - Sarjana (S1)
+Tanggal berdiri
+13 September 2019
+Profil prodi
+Profil lulusan dan CPL
+Matriks CPL
+Matriks mata kuliah
+Kurikulum
+Pengukuran
+
+Kurikulum
+
+Tahun kurikulum
+Semua tahun
+2025
+Tingkat semester
+Semua semester
+Semester 1
+Semester 2
+Semester 3
+Semester 4
+Semester 5
+Semester 6
+Semester 7
+Semester 8
+Semester 1
+14 mata kuliah · 26 SKS
+Mata kuliah semester 1
+Kode	Mata kuliah	Tahun	SKS
+UAK25000005	Agama Buddha 1	2025	2
+UAK25000004	Agama Hindu 1	2025	2
+UAK25000001	Agama Islam 1	2025	2
+UAK25000006	Agama Kong Hu Cu 1	2025	2
+UAK25000003	Agama Kristen Katolik 1	2025	2
+UAK25000002	Agama Kristen Protestan 1	2025	2
+UAK25000009	Bahasa Indonesia	2025	2
+UAR25000003	Biologi Dasar	2025	0
+UAK25000008	Kewarganegaraan	2025	2
+UAR25000004	Kimia Dasar	2025	0
+UAK25000007	Pancasila	2025	2
+FTM25601001	Pengantar Sains Data	2025	3
+FTM25601006	Pengantar Teknologi Maju	2025	2
+FTM25601003	Statistika Dasar	2025	3
+Semester 2
+11 mata kuliah · 20 SKS
+Mata kuliah semester 2
+Kode	Mata kuliah	Tahun	SKS
+FTM25601004	Algoritma dan Pemrograman	2025	3
+FTM25601008	Bahasa Inggris I	2025	2
+UAK25000010	Data dan Pustaka	2025	2
+FTM25601002	Domain Pengetahuan Sains Data	2025	2
+FTM25601007	Fisika Dasar	2025	2
+UAK25000013	Inovasi dan Kolaborasi Bisnis	2025	2
+FTM25601005	Kalkulus I	2025	3
+MNM106	Komunikasi dan Pengembangan Diri	2025	0
+UAK25000011	Logika dan Pemikiran Kritis	2025	2
+MNM107	Pengantar Kolaborasi Keilmuan	2025	0
+UAK25000012	Pengembangan Diri Kewirausahaan	2025	2
+Semester 3
+7 mata kuliah · 20 SKS
+Mata kuliah semester 3
+Kode	Mata kuliah	Tahun	SKS
+FTM25601014	Data Acquisition, Management, and Governance	2025	3
+FTM25601013	Eksplorasi dan Visualisasi Data	2025	2
+FTM25601015	Kalkulus II	2025	3
+FTM25601011	Matematika Diskrit	2025	3
+FTM25601010	Pemodelan Statistika	2025	3
+FTM25601009	Probabilitas	2025	3
+FTM25601012	Struktur Data	2025	3
+Semester 4
+12 mata kuliah · 2 SKS
+Mata kuliah semester 4
+Kode	Mata kuliah	Tahun	SKS
+FTM25601018	Aljabar Linier	2025	0
+FTM25601024	Analisis Data Spasial	2025	0
+FTM25601026	Bahasa Inggris II	2025	2
+FTM25601019	Basis Data	2025	0
+FTM25601020	Data Mining	2025	0
+FTM25601021	Komputasi Statistika	2025	0
+FTM25601033	Matriks dan Peubah Kompleks	2025	0
+FTM25601022	Official Statistics	2025	0
+FTM25601025	Pemodelan Data Eksperimen	2025	0
+FTM25601017	Pemodelan Stokastik	2025	0
+FTM25601023	Regresi Terapan	2025	0
+FTM25601016	Statistika Matematika	2025	0
+Semester 5
+11 mata kuliah · 0 SKS
+Mata kuliah semester 5
+Kode	Mata kuliah	Tahun	SKS
+FTM25601034	Analisis Ketahanan Hidup	2025	0
+FTM25601027	Analisis Multivariat	2025	0
+FTM25601032	Data Privacy and Security	2025	0
+FTM25601030	Data Warehouse	2025	0
+FTM25601036	Ekonometrika	2025	0
+FTM25601029	Machine Learning	2025	0
+FTM25601037	Manajemen Jaringan	2025	0
+FTM25601028	Metode Optimasi	2025	0
+FTM25601038	Pengolahan Citra	2025	0
+FTM25601035	Regresi Nonparametrik	2025	0
+FTM25601031	Software Development and Maintenance	2025	0
+Semester 6
+19 mata kuliah · 0 SKS
+Mata kuliah semester 6
+Kode	Mata kuliah	Tahun	SKS
+FTM25601049	Agama Budha II	2025	0
+FTM25601048	Agama Hindu II	2025	0
+FTM25601045	Agama Islam II	2025	0
+FTM25601046	Agama Katolik II	2025	0
+FTM25601050	Agama Konghucu II	2025	0
+FTM25601047	Agama Protestan II	2025	0
+FTM25601053	Analisis Data Kategorik	2025	0
+FTM25601054	Analisis Data Medis	2025	0
+FTM25601040	Analitika Bisnis	2025	0
+FTM25601039	Big Data Analytics	2025	0
+FTM25601055	Integrasi Aplikasi Korporasi	2025	0
+FTM25601044	Kewirausahaan	2025	0
+FTM25601057	Komunikasi Komputasional	2025	0
+FTM25601051	Metode Numerik	2025	0
+FTM25601042	Metodologi Penelitian	2025	0
+FTM25601056	Natural Language Processing	2025	0
+FTM25601052	Pemodelan Runtun Waktu	2025	0
+FTM25601043	Praktik Kerja Lapangan	2025	0
+FTM25601041	Sains Data Consulting	2025	0
+Semester 7
+11 mata kuliah · 0 SKS
+Mata kuliah semester 7
+Kode	Mata kuliah	Tahun	SKS
+FTM25601058	Etika Profesi Sains Data	2025	0
+FTM25601062	Kapita Selekta Sains Data	2025	0
+FTM25601060	KKN	2025	0
+FTM25601066	Magang Industri dan Penerapan Keilmuan	2025	0
+FTM25601067	Pengalaman Industri dan Rekognisi Pembelajaran	2025	0
+FTM25601064	Pengendalian Mutu Statistik	2025	0
+FTM25601063	Pengolahan Sinyal	2025	0
+FTM25601068	Praktik Dunia Usaha dan Dunia Industri	2025	0
+FTM25601061	Proposal Skripsi	2025	0
+FTM25601059	Proyek Sains Data	2025	0
+FTM25601065	Studi Lapangan dan Integrasi Kompetensi	2025	0
+Semester 8
+1 mata kuliah · 0 SKS
+Mata kuliah semester 8
+Kode	Mata kuliah	Tahun	SKS
+FTM25601069	Skripsi	2025	0
+Data akademik: SMaRT Universitas Airlangga
+SMaRT
+Universitas Airlangga
+Program studi
+Situs UNAIR
+Fakultas dan unit akademik
+Ekonomi dan Bisnis
+14
+, 14 program studi
+Farmasi
+5
+, 5 program studi
+Hukum
+4
+, 4 program studi
+Ilmu Budaya
+7
+, 7 program studi
+Ilmu Kesehatan, Kedokteran dan Ilmu Alam
+6
+, 6 program studi
+Ilmu Sosial dan Ilmu Politik
+14
+, 14 program studi
+Kedokteran
+49
+, 49 program studi
+Kedokteran Gigi
+13
+, 13 program studi
+Kedokteran Hewan
+7
+, 7 program studi
+Keperawatan
+5
+, 5 program studi
+Kesehatan Masyarakat
+8
+, 8 program studi
+Perikanan dan Kelautan
+4
+, 4 program studi
+Psikologi
+6
+, 6 program studi
+Sains dan Teknologi
+13
+, 13 program studi
+Sekolah Pascasarjana
+9
+, 9 program studi
+Teknologi Maju dan Multidisiplin
+5
+, 5 program studi
+Vokasi
+22
+, 22 program studi
+Program studi
+Semua program studi (191)
+Diploma 3 (D3)
+Sarjana Terapan (D4)
+Sarjana (S1)
+Magister (S2)
+Doktor (S3)
+Profesi
+Spesialis
+Subspesialis (Sub Spesialis)
+
+Universitas Airlangga · Kurikulum berbasis capaian pembelajaran

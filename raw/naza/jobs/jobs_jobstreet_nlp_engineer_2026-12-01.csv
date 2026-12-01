@@ -1,0 +1,425 @@
+id,site,job_url,title,company,location,date_posted,search_keyword,description,scraped_at
+js-96172918,jobstreet,https://id.jobstreet.com/id/job/96172918,AI Engineer,PT Autopedia Sukses Lestari Tbk.,"Jakarta Selatan, Jakarta Raya, Indonesia",4 hari yang lalu,NLP Engineer,"Job Description
+
+Develop, implement, and maintain AI/ML models and solutions to support business processes and operational efficiency.
+
+Build AI-powered applications using Generative AI, Large Language Models (LLM), NLP, and machine learning technologies.
+
+Develop AI integration with internal systems, APIs, databases, and business applications.
+
+Conduct data processing, model testing, evaluation, deployment, and performance optimization.
+
+Implement prompt engineering, RAG (Retrieval-Augmented Generation), and AI agents for business use cases.
+
+Collaborate with cross-functional teams to identify business needs and develop AI-driven solutions.
+
+Requirements
+
+Bachelor's degree in Computer Science, Informatics, Information Technology, Data Science, AI, or a related field.
+
+Minimum 1 year of experience as an AI Engineer, Machine Learning Engineer, Data Scientist, or related role.
+
+Proficient in Python and familiar with AI/ML frameworks such as TensorFlow, PyTorch, or Scikit-learn.
+
+Familiar with Generative AI, LLM, prompt engineering, RAG, and AI agent development.
+
+Experience working with APIs, databases (SQL/NoSQL), and data processing.
+
+Strong analytical thinking, problem-solving skills, and ability to collaborate with cross-functional teams.",2026-12-01T17:59:39
+js-95471791,jobstreet,https://id.jobstreet.com/id/job/95471791,Data Scientist (Product Analytics) - Financial Services,PT Solusi Transportasi Indonesia,"Jakarta Raya, Indonesia",30+ hari yang lalu,NLP Engineer,"Company Description
+
+
+About Grab and Our Workplace
+
+Grab is Southeast Asia's leading superapp. From getting your favourite meals delivered to helping you manage your finances and getting around town hassle-free, we've got your back with everything. In Grab, purpose gives us joy and habits build excellence, while harnessing the power of Technology and AI to deliver the mission of driving Southeast Asia forward by economically empowering everyone, with heart, hunger, honour, and humility.
+
+Job Description
+
+
+Get to Know the Team
+
+GrabFin Analytics team supports the GFin product and business organisations, across Payments, Lending, Insurance, and Kios. As a Senior Data Scientist (Analytics), you will be part of the Lending tech family where we strive to be the best FinTech company in the region. Our team is focused on understanding user experiences and partnering with Business, Product, Design, and Tech teams to achieve the right outcomes. We are integral to product development, from understanding user journeys with UX designers, to developing hypotheses, through to post-rollout optimisation.
+
+Get to Know the Role
+
+In this role, you'll partner closely with Product Managers to turn product and business questions into clear hypotheses, thoughtfully designed experiments, and actionable insights. You'll build a deep understanding of users—their needs, pain points, and behaviours—while keeping business goals in view. As a strategic analytics partner throughout the product development lifecycle, you'll support teams from early ideation through execution, helping shape product direction and prioritize features based on evidence and expected impact.
+
+The Critical Tasks You Will Perform
+
+Partner with cross-functional teams to identify data requirements and design innovative analytical solutions or insights to address complex challenges effectively.
+Conduct in-depth analyses of operational data, including business/impact analysis and text analysis, to identify areas for improvement and process optimization.
+Develop dashboards to monitor the performance of Grab Support operations, support specialists, and the business overall.
+Utilize advanced statistical and machine learning techniques, such as quasi-experimental methods, NLP & LLM, to analyze large datasets and derive meaningful insights that drive business decisions, improve support performance, and mitigate risks.
+Stay up-to-date with industry trends, emerging technologies, and best practices in analytics and data science, leveraging this knowledge to enhance the organization's data-driven capabilities.
+Collaborate with data engineering teams to ensure data quality, integrity, and accessibility, while building data pipelines and infrastructure for analytics projects.
+Communicate complex analytical findings to all stakeholders, including senior management, through concise reports, presentations, and visualizations.
+Qualifications
+
+
+What Essential Skills You Will Need
+
+A minimum of Bachelor's degree in Analytics, Statistics, or Engineering or any related field.
+At least 2+ years of experience in Analytics, Business Intelligence, or Data Science roles, preferably in an Internet or ""Direct-to-Consumer"" company with large, complex, high-velocity data.
+Proficiency in Big Data technologies such as Spark, PySpark, and Databricks.
+Strong foundation in data query/manipulation using SQL and data visualization tools like Power BI.
+Experience in Snowflake and multidimensional modeling .
+Additional Information
+
+
+Life at Grab
+
+We care about your well-being at Grab, here are some of the global benefits we offer:
+
+We have your back with Term Life Insurance and comprehensive Medical Insurance.
+With GrabFlex, create a benefits package that suits your needs and aspirations.
+Celebrate moments that matter in life with loved ones through Parental and Birthday leave, and give back to your communities through Love-all-Serve-all (LASA) volunteering leave
+We have a confidential Grabber Assistance Programme to guide and uplift you and your loved ones through life's challenges.
+Balancing personal commitments and life's demands are made easier with our FlexWork arrangements such as differentiated hours
+
+What We Stand For At Grab
+
+We are committed to building an inclusive and equitable workplace that provides equal opportunity for Grabbers to grow and perform at their best. We consider all candidates fairly and equally regardless of nationality, ethnicity, race, religion, age, gender, family commitments, physical and mental impairments or disabilities, and other attributes that make them unique.",2026-12-01T17:59:39
+js-95768140,jobstreet,https://id.jobstreet.com/id/job/95768140,Senior Data Scientist,PT Home Credit Indonesia,"Jakarta Selatan, Jakarta Raya, Indonesia",22 hari yang lalu,NLP Engineer,"In this role, you will work with large amount of data and information and provide other departments with modelling, advance analytics, and automation support with focus on Big Data and Scoring.
+
+
+
+
+Key responsibilities:
+
+Build machine learning model and monitor the result for various internal departments and external partners.
+
+Deploy predictors or machine learning model in Real Time Decision Engine (Python based).
+
+Knowledge sharing with teammates and be expert consultant for assigned area of knowledge. The assigned area will be connected to Big data and Scoring.
+
+
+
+
+We welcome talents with these qualities:
+
+Bachelor's or Master's degree, majoring in Statistics, IT, Applied Mathematics, Physics, Engineering or equivalent and/or quantitative fields (eg. algebra, probability theory, operational research, machine learning).
+
+Minimum 3 years in a modelling/data science team.
+
+Proficient with Python for data science (scikit-learn, xgboost, lgbm, etc.), PySpark, Power BI, Apache Airflow, Git, and SQL queries.
+
+Have a solid understanding of predictive model using both statistical (classical) and machine learning models.
+
+Familiar with risk credit scoring, NLP, and hadoop ecosystem will be an advantage.
+
+Adaptable to work in a dynamic and agile environment.
+
+Excellent communication in English, both written and spoken.",2026-12-01T17:59:39
+js-95840989,jobstreet,https://id.jobstreet.com/id/job/95840989,Machine Learning Engineer,PT SEDAAP SEJAHTERA BERSAMA,"Karanganyar, Jawa Tengah, Indonesia",21 hari yang lalu,NLP Engineer,"Description
+
+Job Description
+
+• Mengembangkan dan mengelola pipeline data (ETL) yang mendukung pelatihan dan inferensi model AI.
+• Berkoordinasi dengan Supervisor Software dalam integrasi model AI ke dalam aplikasi dan sistem SSB.
+• Mengidentifikasi dan memetakan use case AI yang bernilai tinggi bagi bisnis SSB bersama Manager Digital Transformation.
+• Menyusun dokumentasi teknis: model card, pipeline documentation, dan user guide solusi AI.
+• Mengikuti perkembangan teknologi AI terkini dan merekomendasikan adopsi teknologi yang relevan kepada Manager.
+• Merancang, mengembangkan, dan melatih model machine learning untuk prediksi demand, forecast penjualan, dan analitik outlet.
+• Berkoordinasi dengan Supervisor Data Management dalam pengelolaan data training dan data pipeline.
+• Mengimplementasikan solusi Natural Language Processing (NLP) untuk chatbot, analisis ulasan pelanggan, dan asisten digital.
+• Mengeksplorasi penerapan computer vision untuk quality control produk dan monitoring outlet.
+• Melakukan evaluasi performa model secara berkala dan melakukan retraining apabila diperlukan.
+
+Job Requirement
+
+Job Requirement
+
+• Pendidikan minimal S1
+• Min. S1 Informatika atau bidang terkait.
+• Jurusan pendidikan salah satu dari: Informatika
+• Memahami framework AI seperti TensorFlow, PyTorch, atau sejenisnya.
+• Menguasai bahasa pemrograman dan memahami konsep AI/Machine Learning.
+
+Nilai Plus : 
+• Memiliki portofolio atau pengalaman di bidang AI menjadi nilai tambah.
+• Familiar dengan ekosistem teknologi Generative AI (LLM, Ollama, LangChain, dll.) dan pengembangan API menjadi nilai tambah.
+
+""HiredToday adalah situs lowongan kerja terpercaya di Indonesia sejak 2016, yang telah membantu ribuan orang mencari kerja melalui kolaborasi dengan ratusan perusahaan dari berbagai industri. HiredToday menawarkan lowongan kerja eksklusif yang mendukung aspirasi karier Anda""
+
+""Pihak HiredToday.com dan Perusahaan tidak akan meminta biaya dalam bentuk apapun pada saat melakukan proses recruitment. Mohon segera melaporkan kepada kami, apabila Anda jika pada saat diundang untuk interview dan diminta untuk melakukan pembayaran dengan sejumlah uang.""
+
+""HiredToday.com and the Company will not ask for any form of payment during the recruitment process. Please report to us immediately, if you are invited for an interview and asked to make a payment with a sum of money.""",2026-12-01T17:59:39
+js-95637469,jobstreet,https://id.jobstreet.com/id/job/95637469,IT Project Manager (Junior),PT Asia Leader Unlimited,"Jakarta Selatan, Jakarta Raya, Indonesia","29 hari yang lalu
+•
+Segera ditutup",NLP Engineer,"Minimal S1 Teknik Informatika, Sistem Informasi, Ilmu Komputer, atau bidang terkait.
+
+Memiliki pengalaman minimal 1-2 tahun sebagai IT Project Manager dan minimal 1 tahun menangani proyek berbasis Agile.
+
+Memimpin dan mengelola proyek pengembangan solusi Artificial Intelligence (AI), Machine Learning (ML), Generative AI, dan Digital Transformation dari tahap perencanaan hingga implementasi.
+
+Menyusun dan mengelola Project Charter, Project Plan, timeline, budget, resource plan, serta risk register untuk memastikan proyek berjalan sesuai target.
+
+Berkolaborasi dengan Product Owner, Business Analyst, Data Scientist, AI Engineer, Data Engineer, Software Developer, dan stakeholder bisnis dalam menentukan kebutuhan serta prioritas proyek.
+
+Memastikan seluruh hasil pekerjaan proyek memenuhi standar kualitas, keamanan, dan kepatuhan perusahaan.
+
+Mengelola komunikasi dan hubungan dengan stakeholder internal maupun eksternal, termasuk vendor, partner teknologi, dan manajemen.
+
+Menyusun laporan perkembangan proyek secara berkala kepada Steering Committee, Executive Management, dan stakeholder terkait.
+
+Memastikan solusi AI yang dikembangkan sesuai dengan kebutuhan bisnis, regulasi perusahaan, dan prinsip Responsible AI Governance.
+
+Melakukan evaluasi setelah implementasi proyek (Post Implementation Review) serta mengidentifikasi lesson learned untuk meningkatkan proses dan pelaksanaan proyek berikutnya.
+
+
+
+
+Kualifikasi:
+
+Menguasai framework Agile seperti scrum, kanban, SAFe (Scaled Agile Framework) dan Lean Agile Practices.
+
+Memiliki pengalaman sebagai Scrum Master, Product Owner, atau Agile Project Manager menjadi nilai tambah.
+
+Memahami siklus pengembangan perangkat lunak (SDLC) dan DevOps Lifecycle.
+
+Berpengalaman menggunakan tools manajemen proyek Jira, Confluence, Azure DevOps, Microsoft Project dan Trello / Asana.
+
+Memahami konsep Artificial Intelligence (AI), Machine Learning (ML), dan Generative AI.
+
+Memiliki pengalaman memimpin implementasi salah satu atau lebih teknologi seperti AI Chatbot, Large Language Models (LLM), Predictive Analytics, Computer Vision, Natural Language Processing (NLP) dan Intelligent Automation.
+
+Memahami proses AI Project Lifecycle seperti Data Collection, Data Preparation, Model Training, Model Validation, Deployment dan Monitoring & Continuous Improvement
+
+Memahami integrasi AI dengan platform cloud seperti Microsoft Azure AI Services, Azure OpenAI, AWS AI/ML Services dan Google Cloud AI.
+
+Memiliki kemampuan dalam penyusunan seperti Project Charter, Business Requirement Document (BRD), Functional Specification, Project Plan, Risk Register dan Project Status Report
+
+Berpengalaman mengelola proyek dengan anggaran dan tim lintas fungsi (Cross Functional Team).
+
+Memahami manajemen risiko, kualitas, perubahan (Change Management), serta tata kelola proyek IT.
+
+Memiliki kemampuan stakeholder management dan executive reporting yang baik.
+
+Memahami prinsip keamanan informasi, data privacy, dan AI Governance.",2026-12-01T17:59:39
+js-94900114,jobstreet,https://id.jobstreet.com/id/job/94900114,Lowongan Kerja Senior Data Scientist,Kredivo Group,"Jakarta Raya, Indonesia",30+ hari yang lalu,NLP Engineer,"Info Terbaru Lowongan Kerja Senior Data Scientist Jakarta Oktober 2026 di Kredivo Group. Selamat Siang bagi kawan-kawan yang sedang berburu pekerjaan. Semoga tidak berhenti untuk mencari pekerjaan yang cocok dengan keinginan Anda. Memang kadangkala mencari pekerjaan yang pas sangatlah tidak mudah di tahun 2026 ini. Pada kesempatan ini admin akan memberikan info Lowongan Kerja Senior Data Scientist Jakarta Oktober 2026 di Kredivo Group. Berikut ini informasi lebih lengkap mengenai Lowongan Kerja Senior Data Scientist Jakarta Oktober 2026 Kredivo Group.
+
+Lowongan Kerja Senior Data Scientist Jakarta Oktober 2026 Kredivo Group
+
+
+Berikut ini adalah deskripsi kerja yang harus Anda penuhi untuk memenuhi Lowongan Kerja Senior Data Scientist Jakarta Oktober 2026 Kredivo Group yang dibuka pada bulan Oktober 2026 ini:
+
+As a Data Scientist you'll be part of a team that is working on cutting edge machine learning models. You will work side by side with Analysts and Machine Learning Engineers and take full ownership of your work – from the initial idea-generation phase to the implementation of the final product. Our ideal candidate is result-focused, innovative, has a solid quantitative background and a good business understanding.
+
+About the role:
+
+Working in a multi-disciplined team across different countries. Take full ownership of turning discoveries and ideas into machine learning models.
+Prototyping diverse machine learning models, from credit risk to growth related models.
+Researching & Development on how to improve our models, by using our vast amount and unique set of data.
+Actively contribute to taking Data Science at Kredivo to the next level.
+
+About you:
+
+Minimum >5 years of relevant work experience.
+Masters, PhD or equivalent experience in a quantitative field (i.e). Computer Science, Mathematics, Statistics, Econometrics, Engineering, Artificial Intelligence).
+Capable of building robust end-to-end predictive models using the latest Machine Learning techniques and methodologies.
+Proficiency in Python or R.
+Exposure to RDBMS (i.e. MySQL, PostgreSQL) and No-SQL platforms (i.e. S3).
+Excellent English communication skills.
+
+Bonus points (optional) for:
+
+Experience with alternate data to evaluate credit risk.
+Experience in building end-to-end Deep Learning and/or NLP models.
+
+NON NEGOTIABLE - Deep risk domain expertise, building credit risk modelling (3-4yrs)
+Independent and good communication skills
+Strong in statistics and math
+Good to have: Experience working in finance institute
+
+
+#LI-AL1
+
+Hanya kandidat yang memenuhi ketentuan di atas yang akan dipanggil untuk melakukan interview. Untuk itu jika Anda berminat dan memenuhi kandidat Lowongan Kerja Senior Data Scientist Jakarta Oktober 2026 Kredivo Group di atas, silahkan kirimkan lamaran Anda sebelum batas pendaftaran.
+
+Demikian info Lowongan Kerja Senior Data Scientist Jakarta Oktober 2026 Kredivo Group yang dapat kami sampaikan. Semoga info lowongan kerja hari ini membantu Anda sekalian yang sedang mencari pekerjaan. Jika Info lowongan kerja di atas tidak cocok dengan impian Anda, tidak ada salahnya untuk membaca informasi lowongan kerja lainnya di bawah ini. Akhir kata kami ucapkan thank you sudah mengunjungi website ini, jangan lupa untuk membagikan info bermanfaat ini melalui facebook. Selamat mencari kerja dan berkarya!
+
+Jika Anda berminat mendaftar Lowongan Kerja Senior Data Scientist Jakarta Oktober 2026 Kredivo Group, segera siapkan berkas dan dokumen yang dipersyaratkan untuk mendaftar Lowongan Kerja Senior Data Scientist Jakarta Oktober 2026 Kredivo Group tersebut. Silakan klik tombol ""Kirim Lamaran"" di bawah ini.
+
+  Kirim Lamaran",2026-12-01T17:59:39
+js-95492419,jobstreet,https://id.jobstreet.com/id/job/95492419,AI Transformation Senior Manager,PT Asthanesia Global Investama,"Bogor, Jawa Barat, Indonesia","30+ hari yang lalu
+•
+Segera ditutup",NLP Engineer,"AI Strategy & Discovery
+
+Analyze current business processes across departments to identify opportunities for AI-based optimization (e.g., Generative AI, Predictive Analytics, NLP, Computer Vision).
+
+Collaborate with stakeholders to understand pain points, inefficiencies, and automation opportunities.
+
+Develop and maintain an AI roadmap aligned with the company’s strategic goals.
+
+Solution Design & Evaluation
+
+Recommend suitable AI approaches for identified use cases (build vs buy).
+
+Evaluate and compare available AI solutions, tools, platforms, or vendors.
+
+Prepare feasibility assessments, ROI projections, and implementation plans.
+
+Implementation & Oversight
+
+Lead or support the deployment of selected AI solutions.
+
+Coordinate with internal teams, vendors, and third-party providers to ensure successful rollout.
+
+Monitor performance, user adoption, and business impact post-implementation.
+
+AI Awareness & Enablement
+
+Educate teams on AI capabilities and create internal awareness about AI-driven transformation.
+
+Stay updated with emerging AI trends and technologies relevant to the business.
+
+
+
+
+Qualification
+
+Bachelor's degree in Computer Science, Data Science, Engineering, Business IT, or a related field. (Master’s preferred)
+
+3+ years experience in AI, data science, or digital transformation roles in retail companies preferred. Experience in Agentic AI is a must
+
+Knowledge of different AI domains such as Generative AI (e.g., LLMs), Predictive Modeling, NLP, and automation technologies (e.g., RPA, Machine Vision).
+
+Experience in solution evaluation, vendor comparison, and project implementation.
+
+Strong analytical and business process mapping skills.
+
+Excellent communication and stakeholder management abilities.",2026-12-01T17:59:39
+js-95736690,jobstreet,https://id.jobstreet.com/id/job/95736690,Dosen Ilmu Komputer,ESQ Group,"Jakarta Raya, Indonesia","25 hari yang lalu
+•
+Segera ditutup",NLP Engineer,"Kualifikasi
+
+Pendidikan minimal S2 Ilmu Komputer atau bidang terkait (Artificial Intelligence, Machine Learning, Computer Engineering, atau bidang relevan lainnya).
+
+Memiliki pengalaman kerja minimal 1 tahun di industri IT, khususnya dalam pengembangan sistem berbasis AI, Machine Learning, atau Data Analytics.
+
+Memiliki pemahaman dan kemampuan teknis dalam bidang:
+
+Artificial Intelligence (AI) dan Machine Learning.
+
+Large Language Models (LLM) dan Generative AI.
+
+Deep Learning dan Natural Language Processing (NLP).
+
+Computer Vision.
+
+API Development dan Integration.
+
+Retrieval-Augmented Generation (RAG).
+
+AI Agent / Agentic AI Development.
+
+Menguasai bahasa pemrograman Python serta framework AI/ML seperti TensorFlow dan PyTorch.
+
+Memahami pengembangan, implementasi, dan integrasi model AI ke dalam aplikasi atau sistem berbasis teknologi digital.
+
+Memiliki kemampuan mengajar, komunikasi, dan presentasi yang baik.
+
+Mampu bekerja sama dalam tim serta aktif dalam kegiatan akademik dan organisasi kampus.
+
+Memiliki etos kerja yang tinggi, integritas, dan semangat membangun karakter mahasiswa sesuai nilai-nilai ESQ.
+
+Tanggung Jawab
+
+Melaksanakan Tridharma Perguruan Tinggi (Pendidikan, Penelitian, dan Pengabdian kepada Masyarakat).
+
+Menyiapkan, menyusun, dan menyampaikan materi perkuliahan di bidang Ilmu Komputer, khususnya Artificial Intelligence dan teknologi terkait, meliputi:
+
+Pemrograman berbasis Python.
+
+Algoritma dan Struktur Data.
+
+Artificial Intelligence dan Machine Learning.
+
+Deep Learning dan Natural Language Processing.
+
+Large Language Models (LLM) dan Generative AI.
+
+Computer Vision.
+
+API Development dan Integration.
+
+Retrieval-Augmented Generation (RAG).
+
+AI Agent dan Agentic AI Development.
+
+Data Mining dan Big Data Analytics.
+
+Desain dan Analisis Sistem Cerdas.
+
+Melaksanakan praktikum dan membimbing mahasiswa dalam pengembangan proyek berbasis AI serta implementasi teknologi terkini.
+
+Melakukan bimbingan akademik dan penelitian kepada mahasiswa.
+
+Melaksanakan administrasi akademik, termasuk penilaian, dokumentasi kegiatan belajar, dan laporan akademik.
+
+Mengembangkan penelitian dan publikasi ilmiah di bidang AI, Machine Learning, dan teknologi digital.
+
+Berpartisipasi aktif dalam kegiatan Universitas Ary Ginanjar dan ESQ Corps, termasuk pelatihan karakter, seminar, dan program pengembangan kampus.
+
+Berkontribusi dalam pengembangan kurikulum dan inovasi pembelajaran digital.",2026-12-01T17:59:39
+js-93760276,jobstreet,https://id.jobstreet.com/id/job/93760276,"Lowongan Kerja Senior ML Engineer LLMs, AWS",Provectus,"Jakarta Raya, Indonesia",30+ hari yang lalu,NLP Engineer,"Info Terbaru Lowongan Kerja Senior ML Engineer LLMs AWS Jakarta Agustus 2026 di Provectus. Selamat Sore bagi sahabat yang sedang berburu pekerjaan. Semoga tidak path arang untuk mencari pekerjaan yang cocok dengan ijazah Anda. Memang kadang mencari pekerjaan yang sesuai sangatlah susah di tahun 2026 ini. Pada kesempatan ini admin akan memberikan informasi Lowongan Kerja Senior ML Engineer LLMs AWS Jakarta Agustus 2026 di Provectus. Berikut ini info lebih detail mengenai Lowongan Kerja Senior ML Engineer LLMs AWS Jakarta Agustus 2026 Provectus.
+
+Lowongan Kerja Senior ML Engineer LLMs AWS Jakarta Agustus 2026 Provectus
+
+
+Berikut ini adalah deskripsi kerja yang harus Anda penuhi untuk mendaftar Lowongan Kerja Senior ML Engineer LLMs AWS Jakarta Agustus 2026 Provectus yang dibuka pada 31 Juli 2026 ini:
+
+About the role:
+
+Join us at Provectus to be a part of a team that is dedicated to building cutting-edge technology solutions that have a positive impact on society. Our company specializes in AI and ML technologies, cloud services, and data engineering, and we take pride in our ability to innovate and push the boundaries of what's possible. As an ML Engineer, you’ll be provided with all opportunities for development and growth. Let's work together to build a better future for everyone!
+
+Requirements:
+
+Comfortable with standard ML algorithms and underlying math.
+Strong hands-on experience with LLMs in production, RAG architecture, and agentic systems
+AWS Bedrock experience strongly preferred
+Practical experience with solving classification and regression tasks in general, feature engineering.
+Practical experience with ML models in production.
+Practical experience with one or more use cases from the following: NLP, LLMs, and Recommendation engines.
+Solid software engineering skills (i.e., ability to produce well-structured modules, not only notebook scripts).
+Python expertise, Docker.
+English level - strong upper- intermediate.
+Excellent communication and problem-solving skills.
+
+Will be a plus:
+
+Practical experience with cloud platforms (AWS stack is preferred, e.g. Amazon SageMaker, ECR, EMR, S3, AWS Lambda).
+Practical experience with deep learning models.
+Experience with taxonomies or ontologies.
+Practical experience with machine learning pipelines to orchestrate complicated workflows.
+Practical experience with Spark/Dask, Great Expectations.
+
+Responsibilities:
+
+Create ML models from scratch or improve existing models.
+Collaborate with the engineering team, data scientists, and product managers on production models.
+Develop experimentation roadmap.
+Set up a reproducible experimentation environment and maintain experimentation pipelines.
+Monitor and maintain ML models in production to ensure optimal performance.
+Write clear and comprehensive documentation for ML models, processes, and pipelines.
+Stay updated with the latest developments in ML and AI and propose innovative solutions.
+
+We may use artificial intelligence (AI) tools to support parts of the hiring process, such as reviewing applications, analyzing resumes, or assessing responses and identifying potential inconsistencies or verification signals in application materials based on available information. These tools assist our recruitment team but do not replace human judgment. Final hiring decisions are ultimately made by humans. If you would like more information about how your data is processed, please contact us.
+
+Hanya calon karyawan yang memenuhi ketentuan di atas yang akan dipanggil untuk melakukan interview. Untuk itu jika Anda berminat dan memenuhi kandidat Lowongan Kerja Senior ML Engineer LLMs AWS Jakarta Agustus 2026 Provectus di atas, silahkan kirimkan lamaran Anda sebelum batas pendaftaran.
+
+Demikian informasi Lowongan Kerja Senior ML Engineer LLMs AWS Jakarta Agustus 2026 Provectus yang dapat kami sampaikan. Semoga info lowongan kerja hari ini membantu Anda sekalian yang sedang mencari pekerjaan. Jika Info lowongan kerja di atas tidak cocok dengan kualifikasi Anda, tidak ada salahnya untuk membaca informasi lowongan kerja lainnya di bawah ini. Akhir kata kami ucapkan kam sia sudah mengunjungi website ini, jangan lupa untuk membagikan informasi bermanfaat ini melalui facebook. Selamat mencari kerja dan berkarya!
+
+Jika sahabat tertarik mendaftar Lowongan Kerja Senior ML Engineer LLMs AWS Jakarta Agustus 2026 Provectus, segera siapkan persyaratan dan dokumen yang dibutuhkan untuk mendaftar Lowongan Kerja Senior ML Engineer LLMs AWS Jakarta Agustus 2026 Provectus tersebut. Silakan klik tombol ""Kirim Lamaran"" di bawah ini.
+
+  Kirim Lamaran",2026-12-01T17:59:39
+js-96002999,jobstreet,https://id.jobstreet.com/id/job/96002999,Fullstack AI Developer (Dotnet & React Js),PT. SIGMA GLOBAL TEKNOLOGI (SIGMATECH),"Jakarta Raya, Indonesia",12 hari yang lalu,NLP Engineer,"- Bachelor’s Degree in Computer Science, Informatics Engineering, or a related field.
+- Minimum 4 years of experience as a Developer, with 1–2 years in Full Stack Development.
+- Strong proficiency in C#, .NET Core/.NET Framework, RESTful API, and SOAP Web Services.
+- Hands-on experience with React.js or Next.js.
+- Strong knowledge of Microsoft SQL Server, T-SQL, Stored Procedures, and Query Optimization.
+- Experience with Microsoft Azure (especially AKS) and Linux VM deployment.
+- Hands-on experience with n8n workflow automation and web chat/omnichannel integration (e.g., Chatwoot).
+- Understanding of chatbot development and basic AI solutions.
+- Familiarity with PostgreSQL, Docker, DevOps practices, and AI/NLP platforms is a plus.
+- Willing to Fully WFO Jakarta Selatan",2026-12-01T17:59:39

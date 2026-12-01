@@ -1,0 +1,13 @@
+univ_id,univ_name,prodi_name,curriculum_year,univ_short
+U01,Universitas Negeri Surabaya,S1 Sains Data,2026,UNESA
+U02,Institut Teknologi Sepuluh Nopember,S1 Sains Data,2023,ITS
+U03,Universitas Airlangga,S1 Teknologi Sains Data,2025,UNAIR
+U04,IPB University,S1 Statistika dan Sains Data,2025,IPB
+U05,UPN Veteran Jawa Timur,S1 Sains Data,2022,UPN
+U06,Institut Teknologi Sumatera,S1 Sains Data,2025,ITERA
+U07,Universitas Sebelas Maret,S1 Sains Data,2023,UNS
+U08,Universitas Terbuka,S1 Sains Data,2024,UT
+U09,UIN Salatiga,S1 Sains Data,2023,UIN Salatiga
+U10,Universitas Brawijaya,S1 Sains Data,,UB
+U11,Telkom University Kampus Surabaya,S1 Sains Data,,Telkom Surabaya
+U12,Telkom University,S1 Sains Data,,Telkom Bandung

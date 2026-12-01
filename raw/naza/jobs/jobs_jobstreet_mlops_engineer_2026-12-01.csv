@@ -1,0 +1,595 @@
+id,site,job_url,title,company,location,date_posted,search_keyword,description,scraped_at
+js-96225543,jobstreet,https://id.jobstreet.com/id/job/96225543,Senior Machine Learning Engineer – Sports Prediction & Odds Modeling,Box Billiards,"Jakarta Utara, Jakarta Raya, Indonesia",2 jam yang lalu,MLOps,"About Us and the Role
+
+TRUESCORE provides sports data and AI platforms to B2B partners. We are looking for a Senior Machine Learning Engineer to design, build and operate the company's core probabilistic prediction system.
+
+You will own the full model lifecycle: data, research, training and evaluation through to real-time deployment in production. The models serve both pre-match and in-play markets, with the goal of well-calibrated probabilities that beat the market closing line.
+
+Key Responsibilities
+
+1. Predictive ML models (pre-match)
+
+Build match outcome probability models across multiple markets (1X2, Asian Handicap, Over/Under, etc.)
+
+Develop rating systems (Elo, Glicko, Pi-rating) and expected goals models
+
+Engineer features from event data, lineups, injuries, fixture congestion and weather
+
+Calibrate probabilities and evaluate models with log-loss, Brier score and CLV
+
+2. Real-time models (in-play)
+
+Build models that update probabilities as the match unfolds, with sub-second latency
+
+Automate market suspension and reopening on key events (goals, red cards, penalties)
+
+3. Market analysis and anomaly detection
+
+Remove bookmaker margins, build sharp reference lines and monitor odds movements
+
+Build anomaly detection models that flag integrity risks
+
+Design leakage-free backtesting workflows
+
+4. LLM / GenAI
+
+Apply LLMs to generate match previews and explain predictions
+
+Build grounding/RAG mechanisms with strict hallucination controls
+
+5. Data pipelines and MLOps
+
+Build pipelines that ingest and normalize data from multiple providers
+
+Set up CI/CD for models: automated testing, validation and versioning before each release
+
+Roll out new models safely through shadow deployment and A/B testing against the current production model
+
+Monitor models in production (data and concept drift, latency, calibration, accuracy) and set up alerting
+
+Run scheduled retraining and recalibration as new matches and seasons come in
+
+Work with Backend, Data and Trading teams to ship models into the product
+
+6. Technical leadership
+
+Own the architecture of the modeling platform and make key technical decisions on model design, tooling and trade-offs
+
+Mentor junior and mid-level engineers; set standards for code, model and experiment reviews
+
+Translate business and trading needs into a modeling roadmap together with Product, Trading and Data leads
+
+Drive best practices in reproducibility, documentation and model governance
+
+Requirements
+
+Experience
+
+4+ years as an AI/ML Engineer or Data Scientist, including 2+ years in sports prediction or odds pricing
+
+A portfolio of models backtested over at least 2 seasons of data
+
+Proven experience shipping and operating models in production
+
+ML and statistics foundations
+
+Bachelor's degree or higher in Mathematics, Statistics, Computer Science or a related field
+
+Strong probability and statistics: Poisson variants, Bayesian methods, calibration
+
+Solid understanding of evaluating probabilistic models and preventing data leakage
+
+Technical skills
+
+Advanced Python and SQL
+
+Hands-on with ML libraries such as scikit-learn, XGBoost/LightGBM, PyTorch and statsmodels/PyMC
+
+Experience with MLOps tooling: experiment tracking and model registry (e.g. MLflow), workflow orchestration (e.g. Airflow), CI/CD for models
+
+Experience building LLM-powered features in production, including RAG, prompt design, output evaluation and hallucination control
+
+Time-series databases, streaming (e.g. Kafka) and low-latency APIs (e.g. FastAPI)
+
+Docker, Kubernetes, Git, Linux; experience with a major cloud (AWS or GCP)
+
+Strong English reading skills for technical material
+
+Domain knowledge
+
+Deep understanding of betting markets: odds formats, margin removal, EV, Kelly, CLV
+
+Strong knowledge of top European and Asian football leagues
+
+Nice to Have
+
+Experience with in-play pricing or direct data feed integration
+
+Multi-sport modeling experience
+
+Experience in anomaly detection / integrity monitoring
+
+LLM fine-tuning on sports data
+
+Published research, technical blog posts or open-source projects
+
+Sports data visualization skills
+
+
+
+
+Benefits
+
+Top-of-market salary
+
+Performance bonus tied to model accuracy and CLV, year-end bonus, on-call allowance
+
+Access to premium data, compute resources and an AI model budget
+
+Sponsorship for industry conferences
+
+Statutory insurance plus private healthcare
+
+12+ days of paid leave per year
+
+Career path to Lead Quant / Head of Modeling
+
+Hiring Process
+
+CV and portfolio screening
+
+60-minute technical assessment: odds conversion, margin removal, EV, Asian Handicap settlement
+
+5-day take-home: build a predictive model with a calibration report
+
+Technical interview: take-home defense, real-time system design, football deep-dive
+
+Interview with the CTO/leadership, then offer",2026-12-01T17:50:05
+js-95682932,jobstreet,https://id.jobstreet.com/id/job/95682932,AI Presales Engineer,PT. Lintas Teknologi Indonesia,"Jakarta Selatan, Jakarta Raya, Indonesia","27 hari yang lalu
+•
+Segera ditutup",MLOps,"Responsibilities :
+
+Identifying business needs and customer pain points that can be addressed through AI
+
+Designing AI solutions tailored to the customer’s specific requirements, infrastructure, security standards, and budget
+
+Developing high-level and low-level architecture for AI implementation
+
+Presenting AI products, technologies, and solutions to customers
+
+Preparing and demonstrating AI Proofs of Concept (PoC) or prototypes
+
+Creating technical proposals, solution designs, Bills of Quantities (BoQ), and responses to RFPs/RFIs
+
+Evaluating technologies, platforms, AI models, and vendors
+
+Serving as a technical advisor to customers and the sales team
+
+Calculating ROI, TCO, business benefits, and the feasibility of AI solutions
+
+Assisting the sales team throughout the tender process, technical negotiations, and deal closure
+
+Technical Qualifications :
+
+AI & Machine Learning Fundamentals
+
+Understanding of AI, Machine Learning, and Deep Learning concepts.
+
+Knowledge of model training, inference, fine-tuning, and evaluation.
+
+Understanding of AI applications for automation, prediction, classification, and recommendation.
+
+Generative AI, Agentic AI & LLM
+
+Knowledge of LLMs (GPT, Claude, Gemini, Llama, Mistral).
+
+Understanding of Generative AI, Prompt Engineering, and RAG architecture.
+
+Knowledge of embeddings, vector databases, and semantic search.
+
+Understanding of AI Agents, multi-agent systems, LLM orchestration, and API integration.
+
+AI Platform & Infrastructure
+
+Understanding of GPU servers, computing resources, and AI infrastructure.
+
+Knowledge of cloud AI platforms and on-premise deployment.
+
+Familiarity with Docker, Kubernetes, GPU acceleration, MLOps, and LLMOps.
+
+Understanding of scalability, performance, availability, and capacity planning.
+
+Data Engineering & Database
+
+Knowledge of SQL, database architecture, data warehouses, and data lakes.
+
+Understanding of data pipelines and ETL/ELT processes.
+
+Familiarity with vector databases such as Milvus and Pinecone.
+
+Understanding of data governance, quality, and security.
+
+AI Security & Governance
+
+Understanding of AI security, data privacy, and responsible AI.
+
+Knowledge of AI governance and model risk management.
+
+Awareness of prompt injection, data leakage, and security threats.
+
+Understanding of access control, audit trails, and regulatory compliance.
+
+
+
+
+Preferred Qualifications:
+
+Bachelor's degree in Computer Science, Information Technology, Engineering, or a related field.
+
+Experience in IT solution architecture, technical consulting, cloud infrastructure, AI/ML, or technical pre-sales.
+
+Strong analytical, problem-solving, and customer-facing skills.
+
+Relevant AI, Cloud, or Infrastructure certifications are an advantage
+
+Strong communication, presentation, customer engagement, technical documentation, and business development suppor",2026-12-01T17:50:05
+js-95832737,jobstreet,https://id.jobstreet.com/id/job/95832737,AI Engineer,PT Indonesia Epson Industry,"Bekasi, Jawa Barat, Indonesia",20 hari yang lalu,MLOps,"Requirements
+
+Minimum 3 years in AI/ML engineering with at least 1 AI/ML solution deployed to production
+
+D4/S1 Informatic/Computer Science/IT/Electrical or Telecommunication Engineering
+
+Strong Phyton experience with PyTorch or TensorFlow scikit learn pandas
+
+Hands on with LLM APIs and frameworks (e.g. OpenAI/Azure OpenAI, LangChain/LIamaIndex) vector databases and promt engineering 
+
+Computer vision experience (OpenCV, YOLO or similar) is strongly preferred 
+
+Understanding of MLOps basics: Git Docker, REST APIs, Linux, Kubernetes or cloud ML service (Azure/AWS) is a plus
+
+Understanding SQL and data handling of manufacturing (MES, sensors/PLC) is a plus
+
+Has senses of Awareness of data privacy and AI security (Prompt injection, data leakage)
+
+Good in English communication and clear documentation skills.
+
+Able to speak Japanese would be advantageous 
+
+Job Description
+
+Design and build LLM applications: retrieval augmented generation (RAG) oveer internal documents chat assistants, workflow automation and AI agents.
+
+Develop and train ML models on production data: defect detection (computer vision), predictive maintenance, yield and quality analytics.
+
+Prepare data pipeline with IT, production and engineering teams (collection, labelling, cleansing, future engineering)
+
+Deploy models to production (containers/APIs) and monitor accuracy, drift, latency and cost operate the AI platform, whether on prem GPU servers or cloud AI services, including capacity and cost control.
+
+Apply data security and AI governance: no confidential data sent to unapproved AI services, access control, logging and model evaluation before go live.
+
+Evaluate AI vendors and tools and run proofs of concept with measurable business KPIs document solution and train key users.
+
+Important Information“Our company is highly committed to be not engaged with discrimination practices, all applicants have the same opportunities. We only select and verify the employee candidates genuinely based on their qualifications and competences that meet with the job requirements.
+
+Be aware: Our selection process is free of charge.",2026-12-01T17:50:05
+js-95785845,jobstreet,https://id.jobstreet.com/id/job/95785845,"Senior Security Engineer, Red Team & Threat Intel",PT Solusi Transportasi Indonesia,"Jakarta Raya, Indonesia",21 hari yang lalu,MLOps,"Company Description
+
+
+About Grab and Our Workplace
+
+Grab is Southeast Asia's leading superapp. From getting your favourite meals delivered to helping you manage your finances and getting around town hassle-free, we've got your back with everything. In Grab, purpose gives us joy and habits build excellence, while harnessing the power of Technology and AI to deliver the mission of driving Southeast Asia forward by economically empowering everyone, with heart, hunger, honour, and humility.
+
+Job Description
+
+
+Get to Know the Team
+
+Join Grab's Red Team & Threat Intel team, which helps improve the security posture of Grab's products, platforms, cloud environments, AI systems, and enterprise technology across Southeast Asia.
+
+The team partners with Security, Engineering, Infrastructure, IT, and business teams. This partnership enables the team to emulate real-world adversaries, identify the highest-impact risks, and help Grab strengthen its preventive, detective, and response capabilities. The Threat Intel function brings external incident trends, adversary behaviours, and internal improvement opportunities into Grab's security priorities. This helps the team plan intelligence-led Purple Team exercises, advise leadership, and support risk prioritisation with the Vulnerability Management team. We work with curiosity, technical depth, and responsibility, using offensive security techniques and threat intelligence to make Grab safer for our users, partners, and Grabbers.
+
+Get to Know the Role
+
+You will report to the Red Team & Threat Intel team leader and perform complex red team operations across cloud, CI/CD, endpoint, identity, application, and AI environments. You will design realistic attack simulations, develop offensive tooling, apply threat intelligence to Purple Team planning, and turn findings into practical improvements for engineering and security teams.
+
+This role is based in Jakarta, Indonesia. You will help shaping Grab's Red Team and Threat Intel capabilities, and influence how we use AI and automation to scale offensive security work responsibly. If you enjoy building tools, testing assumptions, and helping defenders get sharper, we will give you the platform to make a regional impact.
+
+The Critical Tasks You Will Perform
+
+You will lead end-to-end red team operations, and intelligence-led Purple Team exercises with the Blue Team. These exercises will emulate realistic adversary behaviour across multiple environments, including cloud infrastructure, CI/CD pipelines, identity systems, endpoints, and applications.
+You will develop command-and-control tooling, implants, payload delivery mechanisms, and operator workflows for authorised security exercises.
+You will red team AI systems, including internal copilots, agentic workflows, AI-assisted operational tools, and MLOps environments.
+You will use AI tools to improve research, automation, payload development, reporting, operational planning, and analysis of defensive coverage.
+You will translate red team findings and threat intelligence into clear engineering actions. You will partner with defenders, platform teams, and the Vulnerability Management team to improve detection, response, hardening, security architecture, and risk prioritisation.
+You will work with other team members on offensive security tradecraft, tool development, operational safety, documentation, and responsible execution of adversary simulations.
+You will contribute to the Red Team and Threat Intel roadmap. Your contributions will involve identifying the latest attack techniques and evaluating new tooling.
+You will produce Threat Intel assessments from security incidents observed in the wild or improvement opportunities identified internally. Additionally, you will advise leadership on likely impact, priority, and next actions.
+Qualifications
+
+
+What Essential Skills You Will Need
+
+Min. Bachelor's degree
+You will have 4 or more years of experience in offensive security, red teaming, security engineering, exploit development, cloud security, or adjacent technical security roles.
+You will have hands-on experience developing command-and-control tooling, implants, loaders, payloads, or offensive automation.
+You will have practical experience assessing CI/CD systems, source control platforms, build pipelines, artefact repositories, secrets handling, and deployment workflows.
+You will have firm knowledge of cloud environments, including identity, networking, logging, container platforms, and common privilege escalation paths.
+You will have experience assessing AI-enabled products, internal AI platforms, or agentic systems in adversarial scenarios, and using AI tools to improve security research, workflows, and output quality.
+You will have experience producing or using Threat Intel to connect external incident trends, adversary tradecraft, and internal security signals to practical security decisions.
+Knowledge of the major 3 operating systems (Windows/Linux/macOS), endpoint internals, enterprise management, and defensive controls would be an added value
+Additional Information
+
+
+Life at Grab
+
+We care about your well-being at Grab, here are some of the global benefits we offer:
+
+We have your back with Term Life Insurance and comprehensive Medical Insurance.
+With GrabFlex, create a benefits package that suits your needs and aspirations.
+Celebrate moments that matter in life with loved ones through Parental and Birthday leave, and give back to your communities through Love-all-Serve-all (LASA) volunteering leave
+We have a confidential Grabber Assistance Programme to guide and uplift you and your loved ones through life's challenges.
+Balancing personal commitments and life's demands are made easier with our FlexWork arrangements such as differentiated hours
+
+What We Stand For At Grab
+
+We are committed to building an inclusive and equitable workplace that provides equal opportunity for Grabbers to grow and perform at their best. We consider all candidates fairly and equally regardless of nationality, ethnicity, race, religion, age, gender, family commitments, physical and mental impairments or disabilities, and other attributes that make them unique.",2026-12-01T17:50:05
+js-95743207,jobstreet,https://id.jobstreet.com/id/job/95743207,"Assistant Manager, PMO IT (AI Projects)",PT Asix Indonesia Cerdas,"Jakarta Pusat, Jakarta Raya, Indonesia","25 hari yang lalu
+•
+Segera ditutup",MLOps,"Assistant Manager, PMO IT (AI Projects)
+
+Role summary
+We are looking for an Assistant Manager, PMO IT to lead our project portfolio, with a focus on AI-driven initiatives. You will manage project managers and coordinators, enforce governance standards, and be the key link between technical teams, business units, and leadership. This role reports to the PMO Manager / Head of IT.
+
+Key Responsibilities
+
+Portfolio and delivery
+
+Oversee multiple concurrent IT and AI projects, ensuring delivery within agreed scope, timeline, budget, quality, and compliance requirements.
+
+Monitor schedules, milestones, budgets, risks, and resource allocation across the portfolio, and step in on at-risk projects.
+
+Lead project meetings, steering committee sessions, and stakeholder escalations to drive timely decisions.
+
+AI initiatives
+
+Govern the AI project lifecycle, from use-case prioritization and PoC through production, with clear stage gates and success metrics.
+
+Coordinate Data/AI engineers, Engineering, Infrastructure, and business teams to turn AI use cases into measurable deliverables.
+
+Manage AI-specific risks: data quality and privacy, model accuracy and bias, vendor/API dependency, compute and licensing costs, and compliance with Indonesia’s PDP Law.
+
+PMO governance
+
+Establish, maintain, and improve PMO frameworks, standards, templates, and reporting structures.
+
+Drive continuous improvement of delivery methodologies and project governance.
+
+Prepare regular progress reports, dashboards, and recommendations for management and leadership.
+
+People and stakeholders
+
+Supervise, coach, and review the work of Project Managers / Project Coordinators (team of 2-5).
+
+Manage stakeholder communication, and facilitate business-technical alignment on requirements and solutions.
+
+Respond to urgent operational or business needs, including outside regular working hours when necessary.
+
+Qualifications
+
+Must have
+
+Bachelor’s degree in Information Systems, Computer Science, Engineering, or a related field.
+
+6-9 years in IT project management or PMO, including at least 2 years managing AI/ML, data, or automation projects through to production.
+
+At least 2 years supervising or mentoring project managers or a project team.
+
+Experience owning project or portfolio budgets and presenting to senior management.
+
+Solid understanding of the AI lifecycle (data preparation, model evaluation, deployment, monitoring/MLOps basics).
+
+Proficiency in Agile, Waterfall, and hybrid methods, plus tools such as Jira, MS Project, or similar.
+
+Strong communication skills, especially explaining AI trade-offs to non-technical leaders.
+
+Nice to have
+
+PMP, PMI-ACP, PRINCE2, or AI/data certifications.
+
+Hands-on exposure to GenAI/LLM tools, cloud AI platforms (Azure, AWS, GCP), or RPA.
+
+Familiarity with AI governance, responsible AI, or data privacy frameworks.
+
+Experience setting up or improving a PMO function.",2026-12-01T17:50:05
+js-95066636,jobstreet,https://id.jobstreet.com/id/job/95066636,AI/ML Engineer,"PT Allo Bank Indonesia, Tbk","Jakarta Raya, Indonesia","30+ hari yang lalu
+•
+Segera ditutup",MLOps,"Key Responsibilities:
+
+Design, develop, and deploy machine learning models and pipelines for various business use cases.
+Preprocess, clean, and validate large datasets for use in training and inference.
+Conduct research and stay updated on the latest AI/ML trends, frameworks, and best practices.
+Optimize models for performance, scalability, and efficiency.
+Collaborate with data engineers and software developers to integrate ML models into production systems.
+Monitor model performance and retrain models as needed.
+Document your work, write clean and maintainable code, and follow best practices in software development and MLOps.
+
+Key Requirements
+
+Proficient in Python and ML frameworks (e.g. TensorFlow, PyTorch, scikit-learn)
+Solid understanding of machine learning and deep learning concepts
+Experience in data preprocessing and model deployment
+Familiar with Git; Docker or MLOps tools are a plus
+Strong problem-solving and teamwork skills
+Bachelor’s in Computer Science or related field",2026-12-01T17:50:05
+js-95703578,jobstreet,https://id.jobstreet.com/id/job/95703578,Forward Deployed Engineer,PT Sea Group,"Indonesia, Indonesia",26 hari yang lalu,MLOps,"SeaCloud helps customers build and run AI workloads through serverless model APIs, dedicated model hosting, GPU virtual machines, and bare metal GPU infrastructure, and adopt enterprise AI applications for collaboration and workflow automation.
+
+As a Forward Deployed Engineer, you will work directly with customer engineers to turn these capabilities into working applications and production workloads. You will understand customer goals, configure and integrate the appropriate services, troubleshoot technical blockers, and help customers operate successfully after launch.
+
+Your work will span API integration, model evaluation, GPU workload deployment, performance validation, and customer onboarding. For customer-managed environments, you may also help configure Kubernetes, storage access, monitoring, and supporting software within an agreed delivery scope.
+
+This role combines hands-on engineering with customer empathy, clear communication, and ownership of practical outcomes.
+
+Work Side by Side with Customers
+
+Understand customers’ business goals, workloads, technical constraints, budgets, security requirements, and operational capabilities.
+Listen carefully, confirm your understanding, and translate broad requests into measurable success criteria and actionable technical steps.
+Explain recommendations and trade-offs clearly to customer engineers and business stakeholders.
+Maintain clear updates on progress, risks, dependencies, next steps, and decisions needed from the customer.
+
+Integrate and Validate AI Workloads
+
+Drive customer onboarding and integration of enterprise AI applications into existing IT environments, including identity and access management, enterprise systems, data sources, and business workflows. Partner with customers and internal engineering teams to resolve implementation challenges and support the transition from proof of concept to production adoption.
+Help customers adopt SeaCloud APIs, including authentication, streaming, timeouts, retries, rate limits, and usage reporting.
+Build sample applications, integration scripts, and migration guides, validating compatibility rather than assuming identical behavior across providers.
+Compare supported models using representative customer evaluation datasets, considering quality, latency, capabilities, and cost.
+Configure and validate inference workloads in dedicated or customer-managed GPU environments using supported tools such as vLLM or SGLang.
+Assist with container packaging, model storage access, networking, permissions, and Kubernetes workload configuration.
+Support agreed bare metal onboarding and acceptance activities alongside lead engineers and infrastructure teams.
+
+Troubleshoot and Improve Production Readiness
+
+Investigate failures across APIs, Linux, containers, Kubernetes, GPU runtime dependencies, networking, and storage.
+Use logs, metrics, and reproducible tests to distinguish customer configuration issues from application or platform problems.
+Establish workload baselines and measure latency, throughput, error rates, GPU memory use, and resource utilization.
+Help customers understand resource sizing and consumption costs, making recommendations supported by workload evidence.
+Complete agreed readiness checks, document operational procedures, and support launch and stabilization before handing over to the designated operating team.
+
+Make Delivery Repeatable
+
+Create reusable scripts, deployment templates, troubleshooting guides, and customer-facing documentation.
+Apply least-privilege access, secure credential handling, and approved customer-data practices.
+Coordinate escalations with Support, Product, Platform Engineering, and Infrastructure teams.
+Turn recurring customer problems into structured product feedback with clear impact, evidence, and proposed improvements.
+Typically 3+ years of relevant experience in cloud engineering, platform engineering, DevOps, SRE, MLOps, solutions engineering, or customer engineering, or equivalent demonstrated capability.
+Practical Linux troubleshooting skills and working knowledge of TCP/IP, DNS, HTTP, authentication, and storage access.
+Ability to write and debug Python and Bash scripts, use APIs, and maintain code in Git.
+Hands-on experience with Docker and Kubernetes workload deployment, including configuration, resource requests, persistent storage, logs, and common failure modes.
+Experience deploying or integrating an AI/ML application or inference service, with an understanding of GPU memory and runtime dependencies.
+A structured approach to troubleshooting, testing, documentation, and safe changes.
+Strong customer communication and empathy, including the ability to understand the customer’s perspective and work jointly toward a solution.
+Ability to communicate technical findings clearly in written and spoken English.
+Willingness to work at customer sites and travel when an engagement requires it.
+
+Useful Additional Experience
+
+OpenAI-compatible model APIs, model evaluation, or multilingual AI applications.
+vLLM, SGLang, PyTorch, Hugging Face, or similar tools.
+Helm, Ansible, or Terraform where supported by the target environment.
+Prometheus, Grafana, NVIDIA DCGM, or comparable observability tools.
+Multi-GPU workloads, NCCL testing, Slurm, or GPU cluster acceptance.
+ARM64 and x86 container compatibility.
+
+#LI-EO1",2026-12-01T17:50:05
+js-95700769,jobstreet,https://id.jobstreet.com/id/job/95700769,Senior Site Reliability Engineer,StraitsX,"Jakarta Raya, Indonesia",26 hari yang lalu,MLOps,"About The Role
+
+The Site Reliability Engineering (SRE) team architects, builds, and maintains the rock-solid infrastructure that applications rely on. At the Senior Level, you own reliability, performance, and cost outcomes for the systems under your area end-to-end, not just executing well-defined tasks, but deciding between tradeoffs, scoping ambiguous problems, and driving process and system improvements that span teams. You'll work closely with development, security, and product teams, and mentor other engineers as a technical point of reference for the team.
+
+What You Will Do
+
+Own the availability, performance, scalability, and security of production systems end-to-end, across cloud (AWS/GCP) and on-premises environments.
+Design and evolve Kubernetes deployment strategy for production workloads.
+Own CI/CD and GitOps pipelines in production (ArgoCD or equivalent) and the Terraform that provisions the infrastructure behind them.
+Diagnose and resolve database performance issues.
+Build and maintain observability that surfaces problems before they become incidents.
+Seek out and implement process and system improvements affecting performance and security, coordinating with multiple stakeholders.
+Scope and lead medium-to-large infrastructure initiatives: gather requirements, prioritize by business impact, and communicate impact to stakeholders.
+Negotiate technical tradeoffs with stakeholders to meet business SLAs.
+Provide technical guidance and mentorship to peers and junior engineers; promote best practices and standards across the team.
+Maintain documentation and process discipline for the systems and incidents you own.
+Lead structured incident investigation, isolating server, database, and application layers with a metrics-first approach, including on-call during high-traffic events.
+
+What Are We Looking For
+
+At least 4 years of experience in either SRE, DevOps, MLOps, or platform engineering, including senior-level scope at a high-traffic company.
+Deep expertise in one major cloud provider (preferably AWS), with a proven ability to ramp up on the other quickly.Production experience & expertise with Kubernetes & Linux fundamentals
+CI/CD & GitOps (ArgoCD or other equivalent stacks)
+Database performance analysis & monitoring (MySQL, Postgres)
+Observability tooling & standards (Datadog, OpenTelemetry)
+Infrastructure as Code (Terraform)
+Strong working English, verbal & written communication. Strong documentation and process discipline.
+On-call & incident handling experience during high-traffic events.
+Comfortable negotiating with stakeholders to propose technical compromises that meet business SLAs.
+Demonstrated growth mindset and proven ability to own ambiguous scope.",2026-12-01T17:50:05
+js-95531587,jobstreet,https://id.jobstreet.com/id/job/95531587,ML Ops Engineers,IM3,"Kebayoran Lama, Jakarta Raya, Indonesia",30+ hari yang lalu,MLOps,"As a Senior AI/MLOps Engineer specializing in ML Pipeline & Platform Engineering, you will play a pivotal role in scaling Indosat Ooredoo Hutchison's AI and data intelligence capabilities across our digital ecosystem. In this role, you will be responsible for the end-to-end design, automation, and operational management of high-throughput machine learning pipelines and cloud platform environments on Google Cloud Platform (GCP). You will empower data scientists and AI engineers by building robust CI/CD deployment automation, optimizing high-scale BigQuery workflows, enforcing zero-trust platform security guardrails, and supporting emerging Agentic AI platform integrations to accelerate Indonesia's digital transformation.
+
+Key Responsibilities
+
+Architect and Operate ML Pipelines: Design, build, compile, and maintain enterprise-grade Kubeflow Pipelines (KFP) and Vertex AI Pipelines for automated training, evaluation, continuous batch inference, and automated retraining.
+Optimize High-Scale Data Workflows: Engineer and optimize large-scale BigQuery data extraction, partitioned and clustered dataset transformations, and automated data pipelines handling multi-million row operational datasets.
+Drive Platform Provisioning & Governance: Review Architectural Requirement Specifications (ARS) and execute infrastructure provisioning across GCP services (Vertex AI, BigQuery, Cloud Run, Cloud Spanner, Cloud Storage, and GKE).
+Enforce Platform Security & Guardrails: Implement least-privileged Identity & Access Management (IAM), per-pipeline service account bindings, and VPC Service Controls (VPC-SC) perimeters to prevent unauthorized data access and egress leaks.
+Champion Blast Radius Governance: Conduct comprehensive pre-deployment verification checklists for IAM policies, dependencies, and external partner integrations to guarantee zero service disruption.
+Standardize CI/CD Automation: Build and maintain reusable GitLab CI/CD runner pipelines for pipeline compilation, automated testing, container image packaging, and progressive environment promotion.
+Secure AI Tooling & Developer Harnesses: Establish security guardrails and governance policies for internal AI tooling, CLI assistants, and IDE developer harnesses, ensuring secret isolation, token sanitization, and auditability.
+Support Emerging Agentic AI Integrations: Enable operational runtime configurations and backend service connectivity for Agentic AI frameworks, Model Context Protocol (MCP) integrations, and conversational agent deployments.
+Lead Technical Problem Resolution: Troubleshoot complex container dependency builds, private package repository configurations (Google Artifact Registry), and runtime environment discrepancies across Workbench and Cloud Build runners.
+Foster Cross-Functional Collaboration: Partner closely with Data Governance, Cloud Operations, Enterprise Security, and external technology partners to ensure platform compliance, high availability, and rapid time-to-market.",2026-12-01T17:50:05
+js-94313386,jobstreet,https://id.jobstreet.com/id/job/94313386,Lowongan Kerja KF BO - Production Administration,PT Karsa Lintas Buwana (Kalbe E-Health),"Bekasi, Jawa Barat, Indonesia",30+ hari yang lalu,MLOps,"Info Terbaru Lowongan Kerja KF BO Production Administration Bekasi September 2026 di Kalbe Farma. Selamat Pagi bagi kawan-kawan yang sedang berburu pekerjaan. Semoga tidak path arang untuk mencari pekerjaan yang pas dengan spesialisasi Anda. Memang kadang mencari pekerjaan yang cocok sangatlah tidak gampang di tahun 2026 ini. Pada kesempatan ini admin akan memberikan informasi Lowongan Kerja KF BO Production Administration Bekasi September 2026 di Kalbe Farma. Berikut ini info lebih detail mengenai Lowongan Kerja KF BO Production Administration Bekasi September 2026 Kalbe Farma.
+
+Lowongan Kerja KF BO Production Administration Bekasi September 2026 Kalbe Farma
+
+
+Berikut ini adalah kriteria yang harus Anda penuhi untuk melamar Lowongan Kerja KF BO Production Administration Bekasi September 2026 Kalbe Farma yang dibuka pada 26 Agustus 2026 ini:
+
+Interested? Send your CV to:
+••••@quadteknologi.com
+Subject: Data Scientist – [Your Name]
+
+Job Summary
+
+Data Scientist bertanggung jawab mengolah dan menganalisis data serta mengembangkan solusi Machine Learning, Artificial Intelligence, dan Predictive Analytics untuk kebutuhan internal maupun customer.
+
+Bekerja sama dengan Data Engineer, AI/ML Engineer, Software Engineer, Presales, dan Project Manager dalam menerjemahkan business problem menjadi solusi berbasis data dan AI.
+
+Responsibilities
+
+Melakukan data collection, cleaning, preprocessing, EDA, feature engineering, dan statistical analysis.
+Mengembangkan dan mengevaluasi model Machine Learning untuk classification, regression, clustering, forecasting, recommendation, dan anomaly detection.
+Melakukan model selection, validation, hyperparameter tuning, dan performance evaluation.
+Mengembangkan solusi AI/Generative AI/LLM, termasuk chatbot, RAG, document intelligence, intelligent search, text classification, dan summarization.
+Melakukan data visualization dan menyampaikan insight serta rekomendasi kepada stakeholder.
+Berkolaborasi dalam proses model deployment, API integration, Docker/containerization, dan ML lifecycle.
+Terlibat dalam requirement gathering, customer workshop, POC, dan prototype development.
+Membuat dokumentasi dataset, preprocessing, model, eksperimen, evaluasi, dan technical methodology.
+Menggunakan version control dan menerapkan best practice dalam pengembangan model dan code.
+
+Requirements
+
+Minimal S1 Computer Science, Data Science, Statistics, Mathematics, Informatics, Computer Engineering, Physics, Industrial Engineering, atau bidang terkait.
+8–10 tahun pengalaman sebagai Data Scientist, Machine Learning Engineer, Data Analyst, atau posisi terkait.
+Berpengalaman mengerjakan project AI/Data untuk enterprise atau customer menjadi nilai tambah.
+Menguasai Python dan SQL serta library seperti Pandas, NumPy, Scikit-learn, Matplotlib, dan Seaborn.
+Memahami Machine Learning, Statistics, Feature Engineering, Model Evaluation, Cross Validation, dan Hyperparameter Tuning.
+Memahami database seperti PostgreSQL, MySQL, SQL Server, Oracle, atau MongoDB.
+Memiliki analytical thinking, problem solving, communication, dan presentation skills yang baik.
+Mampu menerjemahkan business problem menjadi data/AI solution dan menjelaskan hasil teknis kepada stakeholder non-teknis.
+
+Preferred Skills
+
+Pengalaman dengan salah satu atau beberapa teknologi berikut menjadi nilai tambah:
+
+Deep Learning: PyTorch, TensorFlow, Keras
+Generative AI/LLM: OpenAI, Hugging Face, LangChain, LlamaIndex, Llama, Qwen, DeepSeek, Mistral
+RAG & Vector Database: Milvus, Qdrant, Weaviate, Elasticsearch, FAISS, pgvector
+Big Data: Spark, Hadoop, Databricks
+Visualization: Power BI, Tableau, Looker, Streamlit, Plotly
+Cloud: AWS, Azure, Google Cloud, Alibaba Cloud
+MLOps: MLflow, Docker, Kubernetes, Git, CI/CD, Model Monitoring
+
+Ideal Candidate
+
+Kami mencari Data Scientist yang tidak hanya mampu membangun model, tetapi juga memahami proses:
+
+Business Problem → Data → Analysis → Model → Evaluation → Deployment → Business Impact
+
+Memiliki ketertarikan terhadap Machine Learning, Generative AI, LLM, RAG, AI Agent, Document Intelligence, dan Enterprise AI.
+
+Work Location: In person
+
+Hanya kandidat yang memenuhi kualifikasi di atas yang akan dipanggil untuk melakukan tes lanjutan. Untuk itu jika Anda berminat dan memenuhi calon karyawan Lowongan Kerja KF BO Production Administration Bekasi September 2026 Kalbe Farma di atas, silahkan kirimkan lamaran Anda sebelum closing date.
+
+Demikian info Lowongan Kerja KF BO Production Administration Bekasi September 2026 Kalbe Farma yang dapat kami sampaikan. Semoga info lowongan kerja hari ini membantu Anda sekalian yang sedang mencari pekerjaan. Jika Info lowongan kerja di atas tidak pas dengan impian Anda, tidak ada salahnya untuk membaca informasi lowongan kerja lainnya di bawah ini. Akhir kata kami ucapkan thank you sudah mengunjungi website ini, jangan lupa untuk membagikan info bermanfaat ini melalui facebook dan twitter. Selamat mencari kerja dan berkarya!
+
+Jika sahabat tertarik melamar Lowongan Kerja KF BO Production Administration Bekasi September 2026 Kalbe Farma, segera siapkan persyaratan dan dokumen yang dipersyaratkan untuk mengisi Lowongan Kerja KF BO Production Administration Bekasi September 2026 Kalbe Farma tersebut. Silakan klik tombol ""Kirim Lamaran"" di bawah ini.
+
+  Kirim Lamaran",2026-12-01T17:50:05

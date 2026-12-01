@@ -1,0 +1,257 @@
+univ,course_code,course_name,reason
+UNESA,001,Pancasila,umum (tanpa hard skill)
+UNESA,002,Literasi Digital,umum (tanpa hard skill)
+UNESA,008,Pendidikan Agama,umum (tanpa hard skill)
+UNESA,009,Pendidikan Kewarganegaraan,umum (tanpa hard skill)
+UNESA,015,Konservasi Sumber Daya Alam dan Lingkungan,umum (tanpa hard skill)
+UNESA,023,Bahasa Indonesia,umum (tanpa hard skill)
+UNESA,024,Pendidikan Jasmani dan Kebugaran,umum (tanpa hard skill)
+UNESA,031,Kewirausahaan,umum (tanpa hard skill)
+UNESA,032,Bahasa Inggris,umum (tanpa hard skill)
+UNESA,034,Tata Tulis Ilmiah,umum (tanpa hard skill)
+UNESA,036,MBKM Studi Independen (MK Konversi/Pilihan),placeholder
+UNESA,039,Komunikasi Publik,umum (tanpa hard skill)
+UNESA,041,MBKM Magang Industri (MK Konversi/Pilihan),placeholder
+UNESA,042,Proposal Tugas Akhir,administratif/praktik/tugas akhir
+UNESA,043,Pilihan 1,placeholder
+UNESA,044,Pilihan 2,placeholder
+UNESA,045,Pilihan 3,placeholder
+UNESA,046,Pilihan 4,placeholder
+UNESA,047,Pilihan 5,placeholder
+UNESA,048,Tugas Akhir,administratif/praktik/tugas akhir
+UNESA,058,Berpikir Kreatif,umum (tanpa hard skill)
+UNESA,060,Sains Kognitif,umum (tanpa hard skill)
+UNESA,076,Etika Profesi,umum (tanpa hard skill)
+UNESA,081,Manajemen Event,umum (tanpa hard skill)
+UNESA,083,Softskill,placeholder
+UNESA,084,Komunikasi dan Kerja Tim,umum (tanpa hard skill)
+ITS,SB234101,Biologi,umum (tanpa hard skill)
+ITS,SF234103,Fisika Mekanika,umum (tanpa hard skill)
+ITS,UG234911,Pancasila,umum (tanpa hard skill)
+ITS,UG234914,Bahasa Inggris,umum (tanpa hard skill)
+ITS,UG234915,Teknopreneur,umum (tanpa hard skill)
+ITS,UG234912,Bahasa Indonesia,umum (tanpa hard skill)
+ITS,nan,Mata Kuliah Pengayaan,placeholder
+ITS,SD2346--,MK Pilihan I,placeholder
+ITS,UG23490X,Agama,umum (tanpa hard skill)
+ITS,UG234913,Kewarganegaraan,umum (tanpa hard skill)
+ITS,SD234701,Metodologi Penelitian Ilmiah,administratif/praktik/tugas akhir
+ITS,SD234702,Kerja Praktik,administratif/praktik/tugas akhir
+ITS,SD2347--,MK Pilihan II,placeholder
+ITS,SD234801,Tugas Akhir,administratif/praktik/tugas akhir
+ITS,UG234902,Agama Kristen,umum (tanpa hard skill)
+ITS,UG234903,Agama Katolik,umum (tanpa hard skill)
+ITS,UG234904,Agama Hindu,umum (tanpa hard skill)
+ITS,UG234905,Agama Buddha,umum (tanpa hard skill)
+ITS,UG234906,Agama Khonghucu,umum (tanpa hard skill)
+ITS,SD234715,Topik Khusus,administratif/praktik/tugas akhir
+ITS,SD234716,Magang,administratif/praktik/tugas akhir
+UNAIR,UAK25000005,Agama Buddha 1,umum (tanpa hard skill)
+UNAIR,UAK25000004,Agama Hindu 1,umum (tanpa hard skill)
+UNAIR,UAK25000001,Agama Islam 1,umum (tanpa hard skill)
+UNAIR,UAK25000006,Agama Kong Hu Cu 1,umum (tanpa hard skill)
+UNAIR,UAK25000003,Agama Kristen Katolik 1,umum (tanpa hard skill)
+UNAIR,UAK25000002,Agama Kristen Protestan 1,umum (tanpa hard skill)
+UNAIR,UAK25000009,Bahasa Indonesia,umum (tanpa hard skill)
+UNAIR,UAR25000003,Biologi Dasar,umum (tanpa hard skill)
+UNAIR,UAK25000008,Kewarganegaraan,umum (tanpa hard skill)
+UNAIR,UAR25000004,Kimia Dasar,umum (tanpa hard skill)
+UNAIR,UAK25000007,Pancasila,umum (tanpa hard skill)
+UNAIR,FTM25601006,Pengantar Teknologi Maju,umum (tanpa hard skill)
+UNAIR,FTM25601008,Bahasa Inggris I,umum (tanpa hard skill)
+UNAIR,UAK25000010,Data dan Pustaka,umum (tanpa hard skill)
+UNAIR,FTM25601007,Fisika Dasar,umum (tanpa hard skill)
+UNAIR,UAK25000013,Inovasi dan Kolaborasi Bisnis,umum (tanpa hard skill)
+UNAIR,MNM106,Komunikasi dan Pengembangan Diri,umum (tanpa hard skill)
+UNAIR,UAK25000011,Logika dan Pemikiran Kritis,umum (tanpa hard skill)
+UNAIR,MNM107,Pengantar Kolaborasi Keilmuan,umum (tanpa hard skill)
+UNAIR,UAK25000012,Pengembangan Diri Kewirausahaan,umum (tanpa hard skill)
+UNAIR,FTM25601026,Bahasa Inggris II,umum (tanpa hard skill)
+UNAIR,FTM25601049,Agama Budha II,umum (tanpa hard skill)
+UNAIR,FTM25601048,Agama Hindu II,umum (tanpa hard skill)
+UNAIR,FTM25601045,Agama Islam II,umum (tanpa hard skill)
+UNAIR,FTM25601046,Agama Katolik II,umum (tanpa hard skill)
+UNAIR,FTM25601050,Agama Konghucu II,umum (tanpa hard skill)
+UNAIR,FTM25601047,Agama Protestan II,umum (tanpa hard skill)
+UNAIR,FTM25601044,Kewirausahaan,umum (tanpa hard skill)
+UNAIR,FTM25601057,Komunikasi Komputasional,umum (tanpa hard skill)
+UNAIR,FTM25601042,Metodologi Penelitian,administratif/praktik/tugas akhir
+UNAIR,FTM25601043,Praktik Kerja Lapangan,administratif/praktik/tugas akhir
+UNAIR,FTM25601058,Etika Profesi Sains Data,umum (tanpa hard skill)
+UNAIR,FTM25601062,Kapita Selekta Sains Data,administratif/praktik/tugas akhir
+UNAIR,FTM25601060,KKN,umum (tanpa hard skill)
+UNAIR,FTM25601066,Magang Industri dan Penerapan Keilmuan,administratif/praktik/tugas akhir
+UNAIR,FTM25601067,Pengalaman Industri dan Rekognisi Pembelajaran,administratif/praktik/tugas akhir
+UNAIR,FTM25601068,Praktik Dunia Usaha dan Dunia Industri,administratif/praktik/tugas akhir
+UNAIR,FTM25601061,Proposal Skripsi,administratif/praktik/tugas akhir
+UNAIR,FTM25601065,Studi Lapangan dan Integrasi Kompetensi,administratif/praktik/tugas akhir
+UNAIR,FTM25601069,Skripsi,administratif/praktik/tugas akhir
+IPB,IPB2101,Agama Kristen,umum (tanpa hard skill)
+IPB,IPB2102,Agama Katolik,umum (tanpa hard skill)
+IPB,IPB2103,Agama Hindu,umum (tanpa hard skill)
+IPB,IPB2104,Agama Buddha,umum (tanpa hard skill)
+IPB,IPB210A,Agama Islam,umum (tanpa hard skill)
+IPB,IPB210B,Agama Khonghucu,umum (tanpa hard skill)
+IPB,IPB210C,Pertanian Inovatif,umum (tanpa hard skill)
+IPB,IPB210D,Pendidikan Pancasila,umum (tanpa hard skill)
+IPB,IPB210E,Pendidikan Kewarganegaraan,umum (tanpa hard skill)
+IPB,IPB210H,Kepercayaan,umum (tanpa hard skill)
+IPB,KIM2100,Kimia Umum,umum (tanpa hard skill)
+IPB,BIO2101,Biologi Umum,umum (tanpa hard skill)
+IPB,EKO2101,Ekonomi Dasar,umum (tanpa hard skill)
+IPB,FIS2105,Fisika Umum,umum (tanpa hard skill)
+IPB,IPB2106,Bahasa Indonesia,umum (tanpa hard skill)
+IPB,IPB210F,Bahasa Inggris,umum (tanpa hard skill)
+IPB,KPM2131,Sosiologi,umum (tanpa hard skill)
+IPB,STA2391,Metode Penelitian dan Telaah Pustaka,administratif/praktik/tugas akhir
+IPB,IPB1400,Kuliah Kerja Nyata Tematik,umum (tanpa hard skill)
+IPB,STA2492,Ujian Komprehensif,administratif/praktik/tugas akhir
+IPB,STA2493,Praktik Lapang,administratif/praktik/tugas akhir
+IPB,STA2494,Magang,administratif/praktik/tugas akhir
+IPB,STA2495,Capstone Project,administratif/praktik/tugas akhir
+IPB,STA2497,Kolokium,administratif/praktik/tugas akhir
+IPB,STA2498,Seminar,administratif/praktik/tugas akhir
+IPB,STA2499,Tugas Akhir,administratif/praktik/tugas akhir
+UPN,UV21007,Pancasila,umum (tanpa hard skill)
+UPN,UV21010,Bahasa Inggris,umum (tanpa hard skill)
+UPN,UV21008,Kewarganegaraan,umum (tanpa hard skill)
+UPN,UV2100X,Agama,umum (tanpa hard skill)
+UPN,UV21011,Bela Negara,umum (tanpa hard skill)
+UPN,UV21013,Kepemimpinan,umum (tanpa hard skill)
+UPN,UV21009,Bahasa Indonesia,umum (tanpa hard skill)
+UPN,SD211133,Praktik Kerja Lapangan,administratif/praktik/tugas akhir
+UPN,SD211127,Kuliah Kerja Nyata,umum (tanpa hard skill)
+UPN,SD2212XX,Mata Kuliah Pilihan I,placeholder
+UPN,SD2212XX,Mata Kuliah Pilihan II,placeholder
+UPN,SD2212XX,Mata Kuliah Pilihan III,placeholder
+UPN,SD2212XX,Mata Kuliah Pilihan IV,placeholder
+UPN,SD2212XX,Mata Kuliah Pilihan V,placeholder
+UPN,SD2212XX,Mata Kuliah Pilihan VI,placeholder
+UPN,SD2111XX,Mata Kuliah Wajib Tambahan,placeholder
+UPN,SD211133,Praktik Kerja Lapangan,administratif/praktik/tugas akhir
+UPN,SD211127,Kuliah Kerja Nyata,umum (tanpa hard skill)
+UPN,SD2212XX,Mata Kuliah Pilihan I,placeholder
+UPN,SD2212XX,Mata Kuliah Pilihan II,placeholder
+UPN,SD2212XX,Mata Kuliah Pilihan III,placeholder
+UPN,SD2212XX,Mata Kuliah Pilihan IV,placeholder
+UPN,SD2212XX,Mata Kuliah Pilihan V,placeholder
+UPN,SD2212XX,Mata Kuliah Pilihan VI,placeholder
+UPN,SD2111XX,Mata Kuliah Wajib Tambahan,placeholder
+UPN,SD211134,Etika Profesi,umum (tanpa hard skill)
+UPN,SD211135,Seminar Proposal,administratif/praktik/tugas akhir
+UPN,UV21012,Kewirausahaan,umum (tanpa hard skill)
+UPN,SD2111XX,Mata Kuliah Wajib Tambahan,placeholder
+UPN,SD211136,Skripsi,administratif/praktik/tugas akhir
+UPN,SD211131,Metodologi Penelitian Sains Data,administratif/praktik/tugas akhir
+UPN,SD221204,Kapita Selekta,administratif/praktik/tugas akhir
+ITERA,WT25-00003,Fisika Dasar,umum (tanpa hard skill)
+ITERA,WT25-00004,Kimia Dasar,umum (tanpa hard skill)
+ITERA,WT25-00002,Biologi Dasar,umum (tanpa hard skill)
+ITERA,WI25-00001,Transformasi Keberlanjutan Sumatera,umum (tanpa hard skill)
+ITERA,SD25-11001,Studium Generale,umum (tanpa hard skill)
+ITERA,WI25-00005,Pola Hidup Sehat dan Kebugaran Fisik,umum (tanpa hard skill)
+ITERA,WU25-00001,Bahasa Indonesia,umum (tanpa hard skill)
+ITERA,WU25-00003,Kewarganegaraan,umum (tanpa hard skill)
+ITERA,WI25-00003,Bahasa Inggris Interdisipliner,umum (tanpa hard skill)
+ITERA,WU25-00002,Pancasila,umum (tanpa hard skill)
+ITERA,WU25-00004,Agama,umum (tanpa hard skill)
+ITERA,WI25-00007,"Karier, Etika, dan Kewirausahaan",umum (tanpa hard skill)
+ITERA,SD25-30002,Metode Penelitian,administratif/praktik/tugas akhir
+ITERA,WI25-00006,Kuliah Kerja Nyata,umum (tanpa hard skill)
+ITERA,SD25-40003,Kerja Praktik,administratif/praktik/tugas akhir
+ITERA,SD25-40004,Proposal Penelitian,administratif/praktik/tugas akhir
+ITERA,SD25-40002,Tugas Akhir,administratif/praktik/tugas akhir
+UNS,001,Pendidikan Agama,umum (tanpa hard skill)
+UNS,005,Bahasa Inggris I,umum (tanpa hard skill)
+UNS,007,Bahasa Indonesia,umum (tanpa hard skill)
+UNS,013,Pendidikan Kewarganegaraan,umum (tanpa hard skill)
+UNS,019,Pancasila,umum (tanpa hard skill)
+UNS,028,Etika Profesi Sains Data,umum (tanpa hard skill)
+UNS,034,Pilihan Minat 1,placeholder
+UNS,035,Pilihan Minat 2,placeholder
+UNS,036,Metode Penelitian,administratif/praktik/tugas akhir
+UNS,040,Capstone Project,administratif/praktik/tugas akhir
+UNS,041,Pilihan Minat 3,placeholder
+UNS,042,Pilihan Minat 4,placeholder
+UNS,043,KKN,umum (tanpa hard skill)
+UNS,044,kewirausahaan,umum (tanpa hard skill)
+UNS,045,Pilihan Bebas 1,placeholder
+UNS,046,Pilihan Bebas 2,placeholder
+UNS,047,Pilihan Bebas 3,placeholder
+UNS,048,Pilihan Bebas 4,placeholder
+UNS,049,Pilihan Bebas 5,placeholder
+UNS,050,Skripsi/KM,administratif/praktik/tugas akhir
+UT,MKWN4108,Bahasa Indonesia,umum (tanpa hard skill)
+UT,MKWN4109,Pendidikan Kewarganegaraan,umum (tanpa hard skill)
+UT,MKDI4202,Belajar di Era Digital,umum (tanpa hard skill)
+UT,MKDI4201,Bahasa Inggris,umum (tanpa hard skill)
+UT,MKDI4203,Kewirausahaan di Era Digital,umum (tanpa hard skill)
+UT,MSIM4312,Metodologi Penelitian,administratif/praktik/tugas akhir
+UT,MKKI4301,Pemberdayaan Masyarakat,umum (tanpa hard skill)
+UT,STDA4301,Solusi TI untuk Masyarakat Pilihan (Pilih Salah Satu),placeholder
+UT,MKWN4110,Pancasila,umum (tanpa hard skill)
+UIN Salatiga,UIN62001,Al-Quran Hadis,umum (tanpa hard skill)
+UIN Salatiga,UIN62002,Ilmu Tauhid,umum (tanpa hard skill)
+UIN Salatiga,UIN62007,Bahasa Indonesia dan Penulisan Artikel,umum (tanpa hard skill)
+UIN Salatiga,UIN62009,Bahasa Arab,umum (tanpa hard skill)
+UIN Salatiga,UIN62010,Bahasa Inggris,umum (tanpa hard skill)
+UIN Salatiga,UIN62006,Kewarganegaraan,umum (tanpa hard skill)
+UIN Salatiga,UIN62003,Fiqh,umum (tanpa hard skill)
+UIN Salatiga,UIN62005,Pancasila,umum (tanpa hard skill)
+UIN Salatiga,UIN62004,Akhlak Tasawuf,umum (tanpa hard skill)
+UIN Salatiga,UIN62008,Wasathiyah Islam,umum (tanpa hard skill)
+UIN Salatiga,SND62527,Metodologi penelitian,administratif/praktik/tugas akhir
+UIN Salatiga,SND62532,Komunikasi dan Presentasi,umum (tanpa hard skill)
+UIN Salatiga,TIK62002,Etika Profesi,umum (tanpa hard skill)
+UIN Salatiga,TIK620A1,Kewirausahaan,umum (tanpa hard skill)
+UIN Salatiga,TIK620B1,Desain Grafis dan Media Animasi,umum (tanpa hard skill)
+UIN Salatiga,TIK620C1,Literasi Digital Kritis,umum (tanpa hard skill)
+UIN Salatiga,UIN64011,Praktikum Pengabdian Masyarakat,umum (tanpa hard skill)
+UIN Salatiga,TIK620B2,Sinematografi,umum (tanpa hard skill)
+UIN Salatiga,TIK620A2,Digital Marketing,umum (tanpa hard skill)
+UB,001,Kewarganegaraan,umum (tanpa hard skill)
+UB,002,Agama,umum (tanpa hard skill)
+UB,003,Pancasila,umum (tanpa hard skill)
+UB,004,Bahasa Indonesia,umum (tanpa hard skill)
+UB,005,Bahasa Inggris,umum (tanpa hard skill)
+UB,024,Kewirausahaan,umum (tanpa hard skill)
+UB,030,Komunikasi Data,umum (tanpa hard skill)
+UB,033,Pengabdian Kepada Masyarakat,umum (tanpa hard skill)
+UB,041,Skripsi,administratif/praktik/tugas akhir
+UB,042,Komunikasi dan Inisiasi,umum (tanpa hard skill)
+Telkom Surabaya,001,Bahasa Indonesia,umum (tanpa hard skill)
+Telkom Surabaya,002,Pancasila,umum (tanpa hard skill)
+Telkom Surabaya,003,Pendidikan Karakter,umum (tanpa hard skill)
+Telkom Surabaya,009,Agama,umum (tanpa hard skill)
+Telkom Surabaya,015,Bahasa Inggris,umum (tanpa hard skill)
+Telkom Surabaya,022,Wawasan Global TIK,umum (tanpa hard skill)
+Telkom Surabaya,036,Kewarganegaraan,umum (tanpa hard skill)
+Telkom Surabaya,037,Kewirausahaan,umum (tanpa hard skill)
+Telkom Surabaya,041,Proyek Sains Data (Capstone),administratif/praktik/tugas akhir
+Telkom Surabaya,043,Penulisan Proposal,administratif/praktik/tugas akhir
+Telkom Surabaya,044,Kerja Praktik,administratif/praktik/tugas akhir
+Telkom Surabaya,045,Bahasa Inggris Komunikasi Tertulis,umum (tanpa hard skill)
+Telkom Surabaya,046,Tata Tulis Ilmiah dan Metode Penelitian,umum (tanpa hard skill)
+Telkom Surabaya,047,Mata Kuliah Pilihan 1 / MBKM 1,placeholder
+Telkom Surabaya,048,Mata Kuliah Pilihan 2 / MBKM 2,placeholder
+Telkom Surabaya,049,Tugas Akhir,administratif/praktik/tugas akhir
+Telkom Surabaya,050,Mata Kuliah Pilihan 3 / MBKM 3,placeholder
+Telkom Surabaya,051,Mata Kuliah Pilihan 4 / MBKM 4,placeholder
+Telkom Bandung,UBK1CCB2,Bahasa Indonesia,umum (tanpa hard skill)
+Telkom Bandung,UBK1BCB2,Pancasila,umum (tanpa hard skill)
+Telkom Bandung,CDK1ADB3,Pendidikan Karakter,umum (tanpa hard skill)
+Telkom Bandung,UAK1WCB2,Agama,umum (tanpa hard skill)
+Telkom Bandung,UCK2ADB2,Bahasa Inggris,umum (tanpa hard skill)
+Telkom Bandung,CDK2GDB2,Wawasan Global TIK,umum (tanpa hard skill)
+Telkom Bandung,UBK3ACB2,Kewarganegaraan,umum (tanpa hard skill)
+Telkom Bandung,UCK3ADB2,Kewirausahaan,umum (tanpa hard skill)
+Telkom Bandung,CDK3KAC3,Proyek Sains Data (Capstone),administratif/praktik/tugas akhir
+Telkom Bandung,CDK4AAA2,Penulisan Proposal,administratif/praktik/tugas akhir
+Telkom Bandung,CDK4BAB3,Kerja Praktik,administratif/praktik/tugas akhir
+Telkom Bandung,CDK4CAB3,Bahasa Inggris Komunikasi Tertulis,umum (tanpa hard skill)
+Telkom Bandung,CDK4DAB3,Tata Tulis Ilmiah dan Metode Penelitian,umum (tanpa hard skill)
+Telkom Bandung,CDK4EBB3,MK Pilihan 1,placeholder
+Telkom Bandung,CDK4FBB3,MK Pilihan 2,placeholder
+Telkom Bandung,CDK4GAA4,Tugas Akhir,administratif/praktik/tugas akhir
+Telkom Bandung,CDK4HBB3,MK Pilihan 3,placeholder
+Telkom Bandung,CDK4IBB3,MK Pilihan 4,placeholder

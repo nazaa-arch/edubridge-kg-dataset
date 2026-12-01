@@ -1,0 +1,104 @@
+﻿Kategori,Semester,Kode_MK,Nama_MK_Indonesia,Nama_MK_Inggris,Kode_Lama,SKS_Teori,SKS_Praktik,Total_SKS,Prasyarat_Keterangan,Rekognisi_BKP_MBKM
+Wajib,I,UV21007,Pancasila,Pancasila,,2,0,2,,
+Wajib,I,UV21010,Bahasa Inggris,English,,2,0,2,,
+Wajib,I,SD211101,Matematika Sains Data I,Mathematics for Data Science I,,2,1,3,,
+Wajib,I,SD211102,Pengantar Statistika,Introduction to Statistics,,2,1,3,,
+Wajib,I,SD211103,Algoritma dan Pemrograman Dasar,Basic Programming and Algorithms,,2,2,4,,
+Wajib,I,SD211105,Pengantar Sains Data,Introduction to Data Science,,2,1,3,,
+Wajib,I,SD211110,Elemen Kecerdasan Buatan,Elements of Artificial Intelligence,,2,1,3,,
+Wajib,II,UV21008,Kewarganegaraan,Civic Education,,2,0,2,,
+Wajib,II,UV2100X,Agama,Religion,,2,0,2,,
+Wajib,II,SD211106,Matematika Sains Data II,Mathematics for Data Science II,,2,1,3,Matematika Sains Data I,
+Wajib,II,SD211108,Algoritma dan Pemrograman Lanjut,Advanced Programming and Algorithms,,2,2,4,Algoritma dan Pemrograman Dasar,
+Wajib,II,SD211109,Konsep Basis Data,Introduction to Database Concepts,,2,1,3,Algoritma dan Pemrograman Dasar,
+Wajib,II,SD221137,Data Wrangling,Data Wrangling,,2,1,3,Algoritma dan Pemrograman Dasar,
+Wajib,II,SD211113,Komputasi Statistika,Statistical Computing,,2,1,3,Pengantar Statistika,
+Wajib,III,UV21011,Bela Negara,State Defense,,3,0,3,,
+Wajib,III,SD211111,Matematika Diskrit,Discrete Mathematics,,3,0,3,Algoritma dan Pemrograman Dasar,
+Wajib,III,SD211112,Aljabar Linier,Linear Algebra,,2,1,3,Matematika Sains Data II,
+Wajib,III,SD211123,Analisis Data Eksploratif,Exploratory Data Analysis,,2,1,3,Data Wrangling,
+Wajib,III,SD211114,Statistika Regresi,Regression Statistics,,2,1,3,Komputasi Statistika,
+Wajib,III,SD211115,Basis Data Lanjut,Advanced Database,,2,1,3,Konsep Basis Data,
+Wajib,III,SD211118,Analisis dan Visualisasi Data,Data Analysis and Visualization,,2,1,3,Analisis Data Eksploratif,
+Wajib,IV,UV21013,Kepemimpinan,Leadership,,2,0,2,,
+Wajib,IV,UV21009,Bahasa Indonesia,Indonesian Language,,2,0,2,,
+Wajib,IV,SD211119,Statistika Multivariat,Multivariate Statistics,,2,1,3,Aljabar Linear,
+Wajib,IV,SD211120,Big Data,Big Data,,2,1,3,Basis Data Lanjut,
+Wajib,IV,SD211124,Machine Learning I,Machine Learning I,,2,1,3,Statistika Regresi,
+Wajib,IV,SD211125,Data Mining I,Data Mining I,,2,1,3,Analisis dan Visualisasi Data,
+Wajib,IV,SD211126,Komputasi Awan,Cloud Computing,,2,1,3,Big Data,
+Wajib / MBKM,V,SD211133,Praktik Kerja Lapangan [Kondisional],Internship [Conditional],,,,,Sesuai ketentuan BKP MBKM SMT V,BKP MBKM
+Wajib / MBKM,V,SD211127,Kuliah Kerja Nyata [Kondisional],Community Service Program [Conditional],,,,,Sesuai ketentuan BKP MBKM SMT V,BKP MBKM
+Pilihan,V,SD2212XX,Mata Kuliah Pilihan I,Elective Courses I,,,,3,,Rekognisi BKP MBKM
+Pilihan,V,SD2212XX,Mata Kuliah Pilihan II,Elective Courses II,,,,3,,Rekognisi BKP MBKM
+Pilihan,V,SD2212XX,Mata Kuliah Pilihan III,Elective Courses III,,,,3,,Rekognisi BKP MBKM
+Pilihan,V,SD2212XX,Mata Kuliah Pilihan IV,Elective Courses IV,,,,3,,Rekognisi BKP MBKM
+Pilihan,V,SD2212XX,Mata Kuliah Pilihan V,Elective Courses V,,,,3,,Rekognisi BKP MBKM
+Pilihan,V,SD2212XX,Mata Kuliah Pilihan VI [Kondisional],Elective Courses VI [Conditional],,,,3,Dapat ditambah/dikonversi jika PKL & KKN tidak diambil di SMT V,Rekognisi BKP MBKM
+Soft Skills,V,SD2213XX,Mata Kuliah Soft Skills I [Kondisional],Soft Skills Courses I [Conditional],,,,,Menyesuaikan pemilihan PKL dan/atau KKN di SMT V,Rekognisi BKP MBKM
+Soft Skills,V,SD2213XX,Mata Kuliah Soft Skills II [Kondisional],Soft Skills Courses II [Conditional],,,,,Menyesuaikan pemilihan PKL dan/atau KKN di SMT V,Rekognisi BKP MBKM
+Wajib Tambahan,V,SD2111XX,Mata Kuliah Wajib Tambahan,Additional Compulsory Courses,,,,,Sesuai Prasyarat Mata Kuliah Wajib,
+Wajib / MBKM,VI,SD211133,Praktik Kerja Lapangan [Kondisional],Internship [Conditional],,,,,Sesuai ketentuan BKP MBKM SMT VI,BKP MBKM
+Wajib / MBKM,VI,SD211127,Kuliah Kerja Nyata [Kondisional],Community Service Program [Conditional],,,,,Sesuai ketentuan BKP MBKM SMT VI,BKP MBKM
+Pilihan,VI,SD2212XX,Mata Kuliah Pilihan I,Elective Courses I,,,,3,,Rekognisi BKP MBKM
+Pilihan,VI,SD2212XX,Mata Kuliah Pilihan II,Elective Courses II,,,,3,,Rekognisi BKP MBKM
+Pilihan,VI,SD2212XX,Mata Kuliah Pilihan III,Elective Courses III,,,,3,,Rekognisi BKP MBKM
+Pilihan,VI,SD2212XX,Mata Kuliah Pilihan IV,Elective Courses IV,,,,3,,Rekognisi BKP MBKM
+Pilihan,VI,SD2212XX,Mata Kuliah Pilihan V,Elective Courses V,,,,3,,Rekognisi BKP MBKM
+Pilihan,VI,SD2212XX,Mata Kuliah Pilihan VI [Kondisional],Elective Courses VI [Conditional],,,,3,Dapat ditambah/dikonversi jika PKL & KKN telah diambil di SMT V,Rekognisi BKP MBKM
+Soft Skills,VI,SD2213XX,Mata Kuliah Soft Skills I [Kondisional],Soft Skills Courses I [Conditional],,,,,Menyesuaikan pemilihan PKL dan/atau KKN di SMT VI,Rekognisi BKP MBKM
+Soft Skills,VI,SD2213XX,Mata Kuliah Soft Skills II [Kondisional],Soft Skills Courses II [Conditional],,,,,Menyesuaikan pemilihan PKL dan/atau KKN di SMT VI,Rekognisi BKP MBKM
+Wajib Tambahan,VI,SD2111XX,Mata Kuliah Wajib Tambahan,Additional Compulsory Courses,,,,,Sesuai Prasyarat Mata Kuliah Wajib,
+Wajib,VII,SD211134,Etika Profesi,Professional Ethics,,2,0,2,Pernah/Sedang Menempuh 110 SKS,BKP MBKM
+Wajib,VII,SD211135,Seminar Proposal,Proposal Seminar,,0,2,2,Telah Menempuh 120 SKS,
+Wajib,VII,UV21012,Kewirausahaan,Entrepreneurship,,3,0,3,,BKP MBKM
+Wajib Tambahan,VII,SD2111XX,Mata Kuliah Wajib Tambahan,Additional Compulsory Courses,,,,,Sesuai Prasyarat Mata Kuliah Wajib,
+Wajib,VIII,SD211136,Skripsi,Undergraduate Thesis,,0,6,6,Telah Menempuh 135 SKS dan Seminar Proposal,
+Wajib Tambahan,V/VI/VII,SD211128,Data Mining II,Data Mining II,,2,1,3,Data Mining I,
+Wajib Tambahan,V/VI/VII,SD211129,Machine Learning II,Machine Learning II,,2,1,3,Machine Learning I,
+Wajib Tambahan,V/VI/VII,SD211132,Dasar Perencanaan Proyek Sains Data,Data Science Project Planning Basis,,2,1,3,,
+Wajib Tambahan,V/VI/VII,SD211131,Metodologi Penelitian Sains Data,Data Science Research Methodology,,2,1,3,,
+Wajib Tambahan,V/VI/VII,SD211130,Deep Learning,Deep Learning,,2,1,3,"Elements of Artificial Intelligence, Machine Learning I",
+Pilihan,V/VI,SD221201,Statistika Nonparametrik,Nonparametric Statistics,SD211237,2,1,3,,
+Pilihan,V/VI,SD221202,Manajemen dan Kebijakan Big Data,Big Data Management and Policy,SD211238,3,0,3,,
+Pilihan,V/VI,SD221203,Perangkat Lunak Open Source Big Data,Big Data Open Source Software,SD211239,2,1,3,,
+Pilihan,V/VI,SD221204,Kapita Selekta,Capita Selecta,SD211240,3,0,3,,
+Pilihan,V/VI,SD221205,Proyek Basis Data,Database Project,SD211242,2,1,3,,
+Pilihan,V/VI,SD221206,Analitik Media Sosial (SDS),Social Media Analytics (SDS),SD211243,2,1,3,,
+Pilihan,V/VI,SD221207,People Analytics (SDS),People Analytics (SDS),SD211244,2,1,3,,
+Pilihan,V/VI,SD221208,Natural Language Processing (SDS),Natural Language Processing (SDS),SD211245,2,1,3,,
+Pilihan,V/VI,SD221209,Kecerdasan Bisnis (FDS),Business Intelligence (FDS),SD211246,2,1,3,,
+Pilihan,V/VI,SD221210,Analisis Segmentasi Pelanggan (FDS),Customer Segmentation Analysis (FDS),SD211247,2,1,3,,
+Pilihan,V/VI,SD221211,Pemodelan Data Bisnis (FDS),Business Data Modelling (FDS),SD211248,2,1,3,,
+Pilihan,V/VI,SD221212,Machine Learning dalam Bioinformatika (MDS),Machine Learning in Bioinformatics (MDS),SD211249,2,1,3,,
+Pilihan,V/VI,SD221213,Sistem Cerdas Medis (MDS),Medical Intelligent Systems (MDS),SD211250,2,1,3,,
+Pilihan,V/VI,SD221214,Sains Data Perawatan Kesehatan (MDS),Healthcare Data Science (MDS),SD211251,2,1,3,,
+Pilihan,V/VI,SD221218,Analitik Data Kota Cerdas (SDS),Data Analytics for Sustainable Smart Cities (SDS),SD211255,2,1,3,,
+Pilihan,V/VI,SD221219,Statistika Iklim dan Kebencanaan (SDS),Climate and Disaster Statistics (SDS),SD211256,2,1,3,,
+Pilihan,V/VI,SD221220,Data Mining Investigasi Kriminalitas (SDS),Data Mining for Crime Investigation (SDS),SD211257,2,1,3,,
+Pilihan,V/VI,SD221221,Statistika Sains Data dan Analisis Kebijakan (SDS),Statistics for Data Science and Policy Analysis (SDS),SD211258,2,1,3,,
+Pilihan,V/VI,SD221222,Integrasi Aplikasi Korporasi (FDS),Enterprise Application Integration (FDS),SD211259,2,1,3,,
+Pilihan,V/VI,SD221223,Analisis Deret Waktu (FDS),Time Series Analysis (FDS),SD211260,2,1,3,,
+Pilihan,V/VI,SD221224,Blockchain dan Cryptocurrency (FDS),Blockchain and Cryptocurrency (FDS),SD211261,2,1,3,,
+Pilihan,V/VI,SD221225,Sains Data untuk Ekonometrika Keuangan (FDS),Data Science for Financial Econometrics (FDS),SD211262,2,1,3,,
+Pilihan,V/VI,SD221227,Deep Learning Pengolahan Citra Medis (MDS),Deep Learning for Medical Image Processing (MDS),SD211264,2,1,3,,
+Pilihan,V/VI,SD221228,Analisis Geospasial Kesehatan Masyarakat (MDS),Geospatial Analysis of Public Health (MDS),SD211265,2,1,3,,
+Pilihan,V/VI,SD221229,Pengenalan Suara Medis (MDS),Medical Voice Recognition (MDS),SD211266,2,1,3,,
+Pilihan,V/VI,SD221234,Keamanan Data dan Aplikasi,Data and Application Security,,2,1,3,,
+Pilihan,V/VI,SD221235,Deployment Aplikasi,Application Deployment,,2,1,3,,
+Pilihan,V/VI,SD221236,Data Storytelling,Data Storytelling,,2,1,3,,
+Pilihan,V/VI,SD221237,Wawasan Data,Data Intuition and Insight,,2,1,3,,
+Pilihan,V/VI,SD221238,Pengenalan Pola,Pattern Recognition,,2,1,3,,
+Pilihan,V/VI,SD221239,Pengolahan Citra Digital / Computer Vision,Digital Image Processing / Computer Vision,,2,1,3,,
+Pilihan,V/VI,SD221240,Internet of Things dan Aplikasinya,Internet of Things and Its Application,,2,1,3,,
+Pilihan,V/VI,SD221241,Kerangka Pengembangan Perangkat Lunak,Software Development Framework,,2,1,3,,
+Soft Skills & Free Form,V/VI,KM2213XX,Kepemimpinan,Leadership,,,,,,
+Soft Skills & Free Form,V/VI,KM2213XX,Berpikir Kritis,Critical Thinking,,,,,,
+Soft Skills & Free Form,V/VI,KM2213XX,"Literasi Baru: Data, Digital, dan Manusia","New Literacy: Data, Digital, and Human",,,,,,
+Soft Skills & Free Form,V/VI,KM221314,Manajemen Diri dan Pemecahan Masalah,Self-Management and Problem Solving,,,,,,
+MBKM Universitas,V/VI,XXXXXXX,Aplikasi Teknologi Informasi,Information Technology Application,,,,,,
+MBKM Universitas,V/VI,XXXXXXX,Komunikasi dan Kerjasama,Communication and Teamwork,,,,,,
+MBKM Universitas,V/VI,XXXXXXX,Diseminasi MBKM,MBKM Dissemination,,,,,,
+MBKM Universitas,V/VI,XXXXXXX,Integritas dan Pendidikan Karakter,Integrity and Character Education,,,,,,
+MBKM Universitas,V/VI,XXXXXXX,Pengembangan Inovasi Digital,Digital Innovation Development,,,,,,
+MBKM Universitas,V/VI,XXXXXXX,Teknologi Rekayasa,Engineering Technology,,,,,,

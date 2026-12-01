@@ -1,0 +1,811 @@
+(https://statistika.ub.ac.id/s1-sainsdata/)
+Profil  (https://statistika.ub.ac.id/s1-sainsdata/profil/)
+Akademik  (https://statistika.ub.ac.id/s1-sainsdata/akademik/)
+Laboratorium (https://statistika.ub.ac.id/s1-sainsdata/laboratorium/)
+Jaminan Mutu  (https://statistika.ub.ac.id/s1-sainsdata/jaminan-mutu/)
+Pendaftaran (https://statistika.ub.ac.id/s1-sainsdata/pendaftaran/)
+ (https://statistika.ub.ac.id/s1-sainsdata/#)
+ (//sistat.ub.ac.id)
+
+=====PAGE=====
+Daftar Mata Kuliah Wajib
+Semester
+Nama Mata Kuliah
+Bobot SKS
+Teori
+Praktikum
+I
+Kewarganegaraan
+2
+0
+Agama
+2
+0
+Pancasila
+2
+0
+Bahasa Indonesia
+2
+0
+Bahasa Inggris
+2
+0
+Matematika Diskrit
+3
+0
+Pemrograman Dasar
+2
+1
+Metode Statistika I
+2
+1
+Dasar-dasar Sistem Komputer
+2
+1
+1
+2
+
+=====PAGE=====
+Semester
+Nama Mata Kuliah
+Bobot SKS
+Teori
+Praktikum
+II
+Aljabar Linier
+3
+0
+Metode Statistika II
+2
+1
+Pengantar Teori Peluang
+3
+0
+Metode Sains Data I
+2
+1
+Manajemen Bisnis
+3
+0
+Basis Data
+2
+1
+Teknik Visualisasi Data
+2
+1
+III
+Metode Sains Data II
+2
+1
+Kalkulus
+3
+0
+Pengantar Pembelajaran Mesin
+2
+1
+SIM
+2
+1
+Pemrosesan dan Akuisisi Data
+2
+1
+Pemrograman Lanjut
+2
+1
+Proses Stokastik
+3
+0
+1
+2
+
+=====PAGE=====
+Semester
+Nama Mata Kuliah
+Bobot SKS
+Teori
+Praktikum
+IV
+Kewirausahaan
+2
+0
+Analisis Prediksi dan Prognosis
+2
+1
+Manajemen Kualitas Perangkat
+Lunak
+2
+1
+Teknik Optimasi
+3
+0
+Data Warehousing
+2
+1
+Teknik Sampling dan Survei
+3
+0
+Komunikasi Data
+2
+1
+Pembelajaran Mesin
+2
+1
+Teori Pengkodean dan Informasi
+2
+1
+Antara IV dan
+V
+Pengabdian Kepada Masyarakat /
+KKNT
+4
+0
+V
+Data Mining
+2
+1
+Kecerdasan Buatan / Artificial
+Intelligence
+2
+1
+Sistem Operasi / Operating System
+2
+1
+Pemrosesan Sinyal / Signal
+Procesing
+2
+1
+Analisis Big Data
+2
+1
+1
+2
+
+=====PAGE=====
+
+Semester
+Nama Mata Kuliah
+Bobot SKS
+Teori
+Praktikum
+E-commerce
+2
+1
+VII
+PKL
+4
+0
+VIII
+Skripsi
+6
+0
+Daftar Mata Kuliah Pilihan dalam Program Studi
+Semester
+Nama Mata Kuliah
+Bobot SKS
+Teori
+Praktikum
+V
+Komunikasi dan Inisiasi
+2
+0
+Software Engineering
+2
+0
+Manajemen Proyek
+2
+0
+Risk Management
+2
+0
+1
+2
+1
+2
+
+=====PAGE=====
+Semester
+Nama Mata Kuliah
+Bobot SKS
+Teori
+Praktikum
+VI
+Struktur Data
+2
+1
+Business Intelligent
+2
+1
+Time Series
+3
+0
+Analisis Regresi
+3
+0
+Analisis Numerik
+3
+0
+Analisis Data Kategorik
+2
+1
+Analisis Multivariat
+2
+1
+Deep Learning
+3
+0
+Medical Image Analysis
+3
+0
+Text Mining
+3
+0
+Model Logika Fuzzy
+3
+0
+Natural Language Procesing
+3
+0
+Model Jaringan Syaraf Tiruan
+3
+0
+Cloud Computing
+2
+1
+Smart City
+3
+0
+Internet of Thing (kasus pertanian)
+2
+1
+1
+2
+
+=====PAGE=====
+
+Semester
+Nama Mata Kuliah
+Bobot SKS
+Teori
+Praktikum
+VII
+E-commerce
+2
+0
+Software Testing
+2
+0
+GLM
+3
+0
+Pemodelan Statistik (Structural
+Equation Modeling)
+2
+1
+Statistical Learning
+3
+0
+Bayesian Modelling
+3
+0
+Any Function Modelling
+3
+0
+Daftar Mata Kuliah Pilihan Luar Program Studi dalam UB
+1
+2
+
+=====PAGE=====
+Semes-
+ter
+Nama Mata
+Kuliah
+Bobot SKS
+Prodi/
+Fakultas
+Prasyarat
+Teori
+Prakti-
+kum
+Genap
+Analisis
+Variansi
+3
+0
+Statistika –
+FMIPA
+Statistika
+Dasar /
+Pengantar
+Statistika
+Pengantar
+Komputasi
+Cerdas
+3
+0
+Matematika –
+FMIPA
+Telah
+menempuh
+mata kuliah /
+materi
+pemrograman
+dan kalkulus
+Sistem
+Cerdas
+2
+0
+Teknologi
+Industri
+Pertanian –
+FTP
+–
+Analisis data
+kategorik
+3
+0
+Statistika –
+FMIPA
+Teori Peluang
+/ Matematika
+Metode
+Peramalan
+3
+0
+Statistika –
+FMIPA
+Statistika
+Dasar /
+Pengantar
+Statistika
+Analisis
+Survival
+3
+0
+Statistika –
+FMIPA
+Statistika
+Dasar /
+Pengantar
+Statistika
+Pemrogra-
+man Web
+3
+0
+Sistem
+Informasi –
+FILKOM
+Dasar Basis
+Data
+1
+2
+
+=====PAGE=====
+Semes-
+ter
+Nama Mata
+Kuliah
+Bobot SKS
+Prodi/
+Fakultas
+Prasyarat
+Teori
+Prakti-
+kum
+Mitigasi dan
+Manajemen
+Bencana
+2
+0
+Teknik
+Lingkungan –
+FTP
+–
+Sistem
+Pendukung
+Keputusan
+3
+0
+Teknik
+Informatika –
+FILKOM
+–
+Sistem Medis
+berbasis
+Komputer
+3
+0
+Teknik
+Komputer –
+FILKOM
+–
+Kecerdasan
+Bisnis dan
+Analitik
+3
+0
+Sistem
+Informasi –
+FILKOM
+Data
+Warehouse
+Ganjil
+dan
+Genap
+Internet of
+Things
+3
+0
+Teknologi
+Informasi –
+FILKOM
+–
+Mitigasi Dan
+Adaptasi
+Dampak
+Perubahan
+Iklim
+2
+0
+Agroekotekno-
+logi – FP
+–
+e-business
+3
+0
+Administrasi
+Bisnis – FIA
+–
+1
+2
+
+=====PAGE=====
+Semes-
+ter
+Nama Mata
+Kuliah
+Bobot SKS
+Prodi/
+Fakultas
+Prasyarat
+Teori
+Prakti-
+kum
+Ganjil
+Pengantar
+Analisa
+Regresi
+3
+0
+Statistika –
+FMIPA
+Teori Peluang
+/ Matematika
+Analisis
+Bayesian
+3
+0
+Statistika –
+FMIPA
+Teori Peluang
+/ Matematika
+Pengantar
+Pengolahan
+Citra Digital
+3
+0
+Matematika –
+FMIPA
+Telah
+menempuh
+mata kuliah /
+materi
+kakulus dan
+pemrograman
+Analisis Deret
+Waktu
+3
+0
+Statistika –
+FMIPA
+Matematika /
+Statistika
+Dasar
+Analisis
+Spasial
+3
+0
+Statistika –
+FMIPA
+Teori Peluang
+/ Matematika
+Analisis
+Multivariat I
+3
+0
+Statistika –
+FMIPA
+Matematika /
+Statistika
+Dasar
+Ekonometrika
+3
+0
+Statistika –
+FMIPA
+Statistika
+Dasar /
+Pengantar
+Statistika
+Data
+Engineering
+3
+0
+Teknik
+Informatika –
+FILKOM
+–
+1
+2
+
+=====PAGE=====
+
+Semes-
+ter
+Nama Mata
+Kuliah
+Bobot SKS
+Prodi/
+Fakultas
+Prasyarat
+Teori
+Prakti-
+kum
+Dasar
+Pengembang-
+an Sistem
+Informasi
+3
+0
+Sistem
+Informasi –
+FILKOM
+–
+Dasar Desain
+Antarmuka
+Pengguna
+3
+0
+Sistem
+Informasi –
+FILKOM
+–
+Manajemen
+Risiko
+2
+0
+Teknologi
+Industri
+Pertanian –
+FTP
+–
+Ganjil
+Text Mining
+3
+0
+Teknik
+Informatika –
+FILKOM
+–
+Sistem Pakar
+3
+0
+Teknik
+Informatika –
+FILKOM
+–
+Pengolahan
+Citra Digital
+3
+0
+Teknik
+Informatika –
+FILKOM
+–
+Kurikulum MBKM
+Aktualisasi pelaksanaan Merdeka Belajar sangat tergantung kondisi PS
+dilingkungan UB dan semua yang akan terlibat dalam kegiatan pembelajaran
+tersebut. Perencanaan harus dilakukan sangat hati-hati sehingga CPL dapat
+terukur dalam asesmen yang sesuai. Fakultas, jurusan, dan program studi
+1
+2
+
+=====PAGE=====
+
+harus bersinergi menawarkan CPL yang memang dapat dicapai dan dapat
+diukur tingkat keberhasilannya. Standar UB dalam merdeka belajar adalah
+sebagai berikut:
+1)    Beban belajar program pendidikan pada jenis pendidikan program
+akademik sarjana minimal 144 SKS
+2)    Mata kuliah umum: 8 SKS
+1. Agama (2 SKS)
+2. Pancasila (2 SKS)
+3. Kewarganegaraan (2 SKS)
+4. Bahasa Indonesia (2 SKS)
+3)    Mata kuliah muatan universitas: 14 SKS
+1. Tugas Akhir/Skripsi (6 SKS)
+2. Pengabdian Kepada Masyarakat/KKNT (4 SKS)
+3. Kewirausahaan (2 SKS)
+4. Bahasa Inggris (2 SKS)
+4)    Mata kuliah wajib PS maksimum 90 SKS, dan jika ada
+peminatan/konsentrasi, maka dijabarkan sebagai berikut:
+1. MK wajib PS maksimum 66 SKS
+2. MK wajib minat/konsentrasi 24 SKS
+5)    Mata kuliah pilihan PS minimal 28 SKS + PKL 4 SKS wajib bagi yang tidak
+mengambil merdeka belajar di luar PT
+6)    PKL boleh dijadikan MK pilihan bukan MK wajib oleh PS, sehingga 4 SKS
+diganti menjadi MK pilihan
+7)    Paket pilihan merdeka belajar 1 semester, 2 semester dan 3 semester:
+1. Dapat mengambil SKS di program studi yang berbeda di perguruan
+tinggi yang sama sebanyak 1 semester atau setara dengan 20 SKS
+2. Dapat mengambil SKS di luar perguruan tinggi paling lama 2 semester
+atau setara dengan 40 SKS.
+Pohon Kurikulum
+1. Jalur Pendidikan Reguler (Download (https://statistika.ub.ac.id/wp-
+content/uploads/2023/02/Pohon-Kurikulum-1.png))
+2. Jalur Merdeka Belajar 1 Semester di dalam UB (20 SKS) atau MBKM 1
+(Download (https://statistika.ub.ac.id/wp-
+content/uploads/2023/02/Pohon-Kurikulum-2.png))
+3. Jalur Merdeka Belajar 1 Semester di luar UB atau MBKM 2 (Download
+(https://statistika.ub.ac.id/wp-content/uploads/2023/02/Pohon-
+
+=====PAGE=====
+
+Kurikulum-3.png))
+4. Jalur Merdeka Belajar 2 semester di dalam dan di luar UB atau MBKM 3
+(Download (https://statistika.ub.ac.id/wp-
+content/uploads/2023/02/Pohon-Kurikulum-4.png))
+5. Jalur Merdeka Belajar 2 semester di luar UB atau MBKM 4 (Download
+(https://statistika.ub.ac.id/wp-content/uploads/2023/02/Pohon-
+Kurikulum-5.png))
+6. Merdeka Belajar 3 Semester di luar UB (20 SKS luar PS dan 40 SKS luar
+UB) atau MBKM 5 (Download (https://statistika.ub.ac.id/wp-
+content/uploads/2023/02/Pohon-Kurikulum-6.png))
+RPS (Rencana Pembelajaran Semester) 2023
+Semester 1
+No
+Nama MK
+1
+RPS Agama Buddha (https://statistika.ub.ac.id/wp-
+content/uploads/2024/01/RPS-Agama-Buddha.pdf)
+2
+RPS Agama Hindu (https://statistika.ub.ac.id/wp-
+content/uploads/2024/01/RPS-Agama-Hindu.pdf)
+3
+RPS Agama Islam MPK (https://statistika.ub.ac.id/wp-
+content/uploads/2024/01/RPS-Agama-Islam-MPK.pdf)
+4
+RPS Agama Kristen MPK (https://statistika.ub.ac.id/wp-
+content/uploads/2024/01/RPS-Agama-Kristen-MPK.pdf)
+5
+RPS Bahasa Indonesia (https://statistika.ub.ac.id/wp-
+content/uploads/2024/01/RPS-Bahasa-Indonesia.pdf)
+6
+RPS Bahasa Inggris (https://statistika.ub.ac.id/wp-
+content/uploads/2024/01/RPS-Bahasa-Inggris.pdf)
+7
+RPS Dasar-dasar Sistem Komputer
+(https://statistika.ub.ac.id/wp-content/uploads/2024/01/RPS-
+Dasar-dasar-Sistem-Komputer.pdf)
+8
+RPS Kewarganegaraan (https://statistika.ub.ac.id/wp-
+content/uploads/2024/01/RPS-Kewarganegaraan.pdf)
+9
+RPS Matematika Diskrit (https://statistika.ub.ac.id/wp-
+content/uploads/2024/01/RPS-Matematika-Diskrit.pdf)
+
+=====PAGE=====
+10
+RPS Metode Statistika I (https://statistika.ub.ac.id/wp-
+content/uploads/2024/01/RPS-Metode-Statistika-I.pdf)
+11
+RPS Pancasila (https://statistika.ub.ac.id/wp-
+content/uploads/2024/01/RPS-Pancasila.pdf)
+12
+RPS Pemrograman Dasar (https://statistika.ub.ac.id/wp-
+content/uploads/2024/01/RPS-Pemrograman-Dasar.pdf)
+13
+RPS_Agama Katolik (https://statistika.ub.ac.id/wp-
+content/uploads/2024/01/RPS_Agama-Katolik.pdf)
+Semester 2
+No
+Nama MK
+1
+RPS Aljabar Linier (https://statistika.ub.ac.id/wp-
+content/uploads/2024/01/RPS-Aljabar-Linier.pdf)
+2
+RPS Basis Data (https://statistika.ub.ac.id/wp-
+content/uploads/2024/01/RPS-Basis-Data.pdf)
+3
+RPS Manajemen Bisnis (https://statistika.ub.ac.id/wp-
+content/uploads/2024/01/RPS-Manajemen-Bisnis.pdf)
+4
+RPS Metode Sains Data I (https://statistika.ub.ac.id/wp-
+content/uploads/2024/01/RPS-Metode-Sains-Data-I-rev.pdf)
+5
+RPS Metode Statistika II (https://statistika.ub.ac.id/wp-
+content/uploads/2024/01/RPS-Metode-Statistika-II.pdf)
+6
+RPS Pengantar Teori Peluang (https://statistika.ub.ac.id/wp-
+content/uploads/2024/01/RPS-Pengantar-Teori-Peluang.pdf)
+7
+RPS Teknik Visualisasi data (https://statistika.ub.ac.id/wp-
+content/uploads/2024/01/RPS-Teknik-Visualisasi-data.pdf)
+KONTAK
+MAHASISWA
+
+=====PAGE=====
+Program Studi
+Sarjana Sains
+Data
+Departemen
+Statistika
+Fakultas
+Matematika dan
+Ilmu
+Pengetahuan
+Alam
+Universitas
+Brawijaya
+Jl. Veteran,
+Malang 65145
+East Java,
+Indonesia
+Phone/Fax.: 
+0341-55403
+Email
+: sainsdata@ub.
+ac.id
+(mailto:sainsdat
+a@ub.ac.id)
+Kemahasiswaan
+UB
+(https://kemaha
+siswaan.ub.ac.id
+/)
+Informasi
+Beasiswa
+(https://beasisw
+a.ub.ac.id/)
+Pengembangan
+Karier dan
+Alumni
+(https://dpka.ub
+.ac.id/)
+Pendaftaran UB
+(https://selma.u
+b.ac.id/)
+SIAM UB
+(https://siam.ub.
+ac.id/)
+FASILITAS
+KAMPUS
+BITS UB
+(http://bits.ub.a
+c.id/)
+E-complaint UB
+(https://ub-
+care.ub.ac.id/)
+Online Learning
+(https://brone.u
+b.ac.id/)
+E-Library UB
+(https://lib.ub.ac
+.id/en/)
+Jurnal UB
+(https://jurnal.u
+b.ac.id/)
+PPID
+(https://ppid.ub.
+ac.id/)
+AKREDITASI
+Copyright - WordPress Theme by OceanWP
