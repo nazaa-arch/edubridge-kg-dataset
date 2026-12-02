@@ -1,32 +1,32 @@
 univ,course_code,course_name,skill_id,skill_name,relation_type,confidence_weight,match_source
 ITS,SM234101,Kalkulus I,SK022,Kalkulus,teaches_skill,1.0,nama
 ITS,SM234101,Kalkulus I,SK023,Optimasi,teaches_skill,0.6,silabus
-ITS,SD234101,Aljabar Linear,SK017,Statistika,teaches_skill,0.6,silabus
 ITS,SD234101,Aljabar Linear,SK021,Aljabar Linear,teaches_skill,1.0,nama
-ITS,SD234102,Statistika Dasar,SK017,Statistika,teaches_skill,1.0,nama
+ITS,SD234101,Aljabar Linear,SK017,Statistika,teaches_skill,0.6,silabus
 ITS,SD234102,Statistika Dasar,SK038,Statistika Nonparametrik,teaches_skill,0.8,silabus
+ITS,SD234102,Statistika Dasar,SK017,Statistika,teaches_skill,1.0,nama
 ITS,SD234102,Statistika Dasar,SK114,Analitik Data,teaches_skill,0.6,silabus
 ITS,SD234102,Statistika Dasar,SK018,Probabilitas,teaches_skill,0.6,silabus
-ITS,SD234103,Dasar Pemrograman,SK056,TensorFlow,teaches_skill,0.6,silabus
-ITS,SD234103,Dasar Pemrograman,SK106,Linux,teaches_skill,0.6,silabus
 ITS,SD234103,Dasar Pemrograman,SK016,Software Engineering,teaches_skill,0.6,silabus
 ITS,SD234103,Dasar Pemrograman,SK013,Pemrograman,teaches_skill,1.0,nama
+ITS,SD234103,Dasar Pemrograman,SK056,TensorFlow,teaches_skill,0.6,silabus
 ITS,SD234103,Dasar Pemrograman,SK007,C/C++,teaches_skill,0.8,silabus
+ITS,SD234103,Dasar Pemrograman,SK106,Linux,teaches_skill,0.6,silabus
+ITS,SD234104,Pengantar Sains Data,SK090,Dashboard,teaches_skill,0.8,silabus
 ITS,SD234104,Pengantar Sains Data,SK017,Statistika,teaches_skill,0.8,silabus
 ITS,SD234104,Pengantar Sains Data,SK084,Visualisasi Data,teaches_skill,0.6,silabus
-ITS,SD234104,Pengantar Sains Data,SK090,Dashboard,teaches_skill,0.8,silabus
 ITS,SM234201,Kalkulus II,SK022,Kalkulus,teaches_skill,1.0,nama
 ITS,SM234201,Kalkulus II,SK112,Matematika,teaches_skill,0.6,silabus
+ITS,SD234201,Teori Statistika I,SK031,Pemodelan Stokastik,teaches_skill,0.8,silabus
 ITS,SD234201,Teori Statistika I,SK017,Statistika,teaches_skill,1.0,nama
 ITS,SD234201,Teori Statistika I,SK114,Analitik Data,teaches_skill,0.6,silabus
 ITS,SD234201,Teori Statistika I,SK018,Probabilitas,teaches_skill,0.8,silabus
-ITS,SD234201,Teori Statistika I,SK031,Pemodelan Stokastik,teaches_skill,0.8,silabus
-ITS,SD234202,Metode Numerik,SK017,Statistika,teaches_skill,0.6,silabus
-ITS,SD234202,Metode Numerik,SK029,Metode Numerik,teaches_skill,1.0,nama
 ITS,SD234202,Metode Numerik,SK022,Kalkulus,teaches_skill,0.6,silabus
+ITS,SD234202,Metode Numerik,SK029,Metode Numerik,teaches_skill,1.0,nama
+ITS,SD234202,Metode Numerik,SK017,Statistika,teaches_skill,0.6,silabus
 ITS,SD234202,Metode Numerik,SK013,Pemrograman,teaches_skill,0.6,silabus
-ITS,SD234203,Manajemen Basis Data,SK003,SQL,teaches_skill,0.8,silabus
 ITS,SD234203,Manajemen Basis Data,SK014,Struktur Data dan Algoritma,teaches_skill,0.6,silabus
+ITS,SD234203,Manajemen Basis Data,SK003,SQL,teaches_skill,0.8,silabus
 ITS,SD234203,Manajemen Basis Data,SK064,Basis Data,teaches_skill,1.0,nama
 ITS,SD234204,Pemrograman Open Source,SK001,Python,teaches_skill,0.8,silabus
 ITS,SD234204,Pemrograman Open Source,SK002,R,teaches_skill,0.6,silabus
@@ -34,126 +34,126 @@ ITS,SD234204,Pemrograman Open Source,SK114,Analitik Data,teaches_skill,0.6,silab
 ITS,SD234204,Pemrograman Open Source,SK084,Visualisasi Data,teaches_skill,0.6,silabus
 ITS,SD234204,Pemrograman Open Source,SK013,Pemrograman,teaches_skill,1.0,nama
 ITS,SD234205,Visualisasi Data Eksploratori,SK017,Statistika,teaches_skill,0.8,silabus
-ITS,SD234205,Visualisasi Data Eksploratori,SK064,Basis Data,teaches_skill,0.6,silabus
-ITS,SD234205,Visualisasi Data Eksploratori,SK095,Eksplorasi Data (EDA),teaches_skill,1.0,nama
-ITS,SD234205,Visualisasi Data Eksploratori,SK084,Visualisasi Data,teaches_skill,1.0,nama
 ITS,SD234205,Visualisasi Data Eksploratori,SK114,Analitik Data,teaches_skill,0.8,silabus
-ITS,SD234301,Matematika Diskrit,SK030,Matematika Diskrit,teaches_skill,1.0,nama
+ITS,SD234205,Visualisasi Data Eksploratori,SK084,Visualisasi Data,teaches_skill,1.0,nama
+ITS,SD234205,Visualisasi Data Eksploratori,SK095,Eksplorasi Data (EDA),teaches_skill,1.0,nama
+ITS,SD234205,Visualisasi Data Eksploratori,SK064,Basis Data,teaches_skill,0.6,silabus
 ITS,SD234301,Matematika Diskrit,SK021,Aljabar Linear,teaches_skill,0.6,silabus
+ITS,SD234301,Matematika Diskrit,SK030,Matematika Diskrit,teaches_skill,1.0,nama
 ITS,SD234301,Matematika Diskrit,SK018,Probabilitas,teaches_skill,0.8,silabus
-ITS,SD234301,Matematika Diskrit,SK055,Graph / Knowledge Graph,teaches_skill,0.8,silabus
 ITS,SD234301,Matematika Diskrit,SK013,Pemrograman,teaches_skill,0.8,silabus
-ITS,SD234302,Teori Statistika II,SK017,Statistika,teaches_skill,1.0,nama
+ITS,SD234301,Matematika Diskrit,SK055,Graph / Knowledge Graph,teaches_skill,0.8,silabus
 ITS,SD234302,Teori Statistika II,SK020,Pengujian Hipotesis,teaches_skill,0.6,silabus
+ITS,SD234302,Teori Statistika II,SK027,Teknik Sampling,teaches_skill,0.8,silabus
+ITS,SD234302,Teori Statistika II,SK017,Statistika,teaches_skill,1.0,nama
 ITS,SD234302,Teori Statistika II,SK114,Analitik Data,teaches_skill,0.6,silabus
 ITS,SD234302,Teori Statistika II,SK018,Probabilitas,teaches_skill,0.6,silabus
-ITS,SD234302,Teori Statistika II,SK027,Teknik Sampling,teaches_skill,0.8,silabus
-ITS,SD234303,Data Warehouse,SK068,Data Warehouse,teaches_skill,1.0,nama
 ITS,SD234303,Data Warehouse,SK066,ETL / ELT,teaches_skill,0.6,silabus
+ITS,SD234303,Data Warehouse,SK068,Data Warehouse,teaches_skill,1.0,nama
 ITS,SD234303,Data Warehouse,SK046,Data Mining,teaches_skill,0.6,silabus
 ITS,SD234303,Data Warehouse,SK064,Basis Data,teaches_skill,0.8,silabus
-ITS,SD234304,Teknik Sampling dan Data Wrangling,SK017,Statistika,teaches_skill,0.6,silabus
+ITS,SD234304,Teknik Sampling dan Data Wrangling,SK027,Teknik Sampling,teaches_skill,1.0,nama
 ITS,SD234304,Teknik Sampling dan Data Wrangling,SK077,Data Wrangling / Cleaning,teaches_skill,1.0,nama
+ITS,SD234304,Teknik Sampling dan Data Wrangling,SK017,Statistika,teaches_skill,0.6,silabus
 ITS,SD234304,Teknik Sampling dan Data Wrangling,SK001,Python,teaches_skill,0.6,silabus
 ITS,SD234304,Teknik Sampling dan Data Wrangling,SK083,Pengambilan Data (Scraping),teaches_skill,0.6,silabus
-ITS,SD234304,Teknik Sampling dan Data Wrangling,SK027,Teknik Sampling,teaches_skill,1.0,nama
-ITS,SD234305,Pengantar Struktur Data dan Algoritma,SK001,Python,teaches_skill,0.6,silabus
 ITS,SD234305,Pengantar Struktur Data dan Algoritma,SK014,Struktur Data dan Algoritma,teaches_skill,1.0,nama
-ITS,SD234305,Pengantar Struktur Data dan Algoritma,SK007,C/C++,teaches_skill,0.6,silabus
+ITS,SD234305,Pengantar Struktur Data dan Algoritma,SK001,Python,teaches_skill,0.6,silabus
 ITS,SD234305,Pengantar Struktur Data dan Algoritma,SK013,Pemrograman,teaches_skill,1.0,nama
-ITS,SD234306,Pemodelan Statistika,SK017,Statistika,teaches_skill,1.0,nama
+ITS,SD234305,Pengantar Struktur Data dan Algoritma,SK007,C/C++,teaches_skill,0.6,silabus
 ITS,SD234306,Pemodelan Statistika,SK024,Analisis Deret Waktu,teaches_skill,0.8,silabus
-ITS,SD234306,Pemodelan Statistika,SK035,Analisis Data Kategorik,teaches_skill,0.6,silabus
+ITS,SD234306,Pemodelan Statistika,SK017,Statistika,teaches_skill,1.0,nama
 ITS,SD234306,Pemodelan Statistika,SK114,Analitik Data,teaches_skill,0.8,silabus
+ITS,SD234306,Pemodelan Statistika,SK035,Analisis Data Kategorik,teaches_skill,0.6,silabus
 ITS,SD234306,Pemodelan Statistika,SK019,Regresi,teaches_skill,0.8,silabus
 ITS,SD234401,Data Privacy and Security,SK017,Statistika,teaches_skill,0.6,silabus
 ITS,SD234401,Data Privacy and Security,SK108,Keamanan & Privasi Data,teaches_skill,1.0,nama
-ITS,SD234402,Komputasi Sains Data,SK047,Clustering,teaches_skill,0.6,silabus
-ITS,SD234402,Komputasi Sains Data,SK013,Pemrograman,teaches_skill,0.8,silabus
-ITS,SD234402,Komputasi Sains Data,SK084,Visualisasi Data,teaches_skill,0.8,silabus
-ITS,SD234402,Komputasi Sains Data,SK017,Statistika,teaches_skill,0.8,silabus
-ITS,SD234402,Komputasi Sains Data,SK077,Data Wrangling / Cleaning,teaches_skill,0.6,silabus
 ITS,SD234402,Komputasi Sains Data,SK001,Python,teaches_skill,0.8,silabus
+ITS,SD234402,Komputasi Sains Data,SK047,Clustering,teaches_skill,0.6,silabus
 ITS,SD234402,Komputasi Sains Data,SK040,Machine Learning,teaches_skill,0.6,silabus
 ITS,SD234402,Komputasi Sains Data,SK075,Big Data,teaches_skill,0.6,silabus
-ITS,SD234402,Komputasi Sains Data,SK070,Apache Spark,teaches_skill,0.6,silabus
+ITS,SD234402,Komputasi Sains Data,SK017,Statistika,teaches_skill,0.8,silabus
+ITS,SD234402,Komputasi Sains Data,SK077,Data Wrangling / Cleaning,teaches_skill,0.6,silabus
 ITS,SD234402,Komputasi Sains Data,SK114,Analitik Data,teaches_skill,0.8,silabus
+ITS,SD234402,Komputasi Sains Data,SK084,Visualisasi Data,teaches_skill,0.8,silabus
+ITS,SD234402,Komputasi Sains Data,SK013,Pemrograman,teaches_skill,0.8,silabus
+ITS,SD234402,Komputasi Sains Data,SK070,Apache Spark,teaches_skill,0.6,silabus
+ITS,SD234403,Pemodelan Stokastik,SK033,Analisis Spasial,teaches_skill,0.6,silabus
+ITS,SD234403,Pemodelan Stokastik,SK031,Pemodelan Stokastik,teaches_skill,1.0,nama
+ITS,SD234403,Pemodelan Stokastik,SK021,Aljabar Linear,teaches_skill,0.6,silabus
 ITS,SD234403,Pemodelan Stokastik,SK017,Statistika,teaches_skill,0.6,silabus
 ITS,SD234403,Pemodelan Stokastik,SK048,Klasifikasi,teaches_skill,0.6,silabus
-ITS,SD234403,Pemodelan Stokastik,SK021,Aljabar Linear,teaches_skill,0.6,silabus
 ITS,SD234403,Pemodelan Stokastik,SK018,Probabilitas,teaches_skill,0.8,silabus
-ITS,SD234403,Pemodelan Stokastik,SK031,Pemodelan Stokastik,teaches_skill,1.0,nama
-ITS,SD234403,Pemodelan Stokastik,SK033,Analisis Spasial,teaches_skill,0.6,silabus
-ITS,SD234404,Analisis Data Multivariat,SK017,Statistika,teaches_skill,0.8,silabus
 ITS,SD234404,Analisis Data Multivariat,SK026,Analisis Multivariat,teaches_skill,1.0,nama
+ITS,SD234404,Analisis Data Multivariat,SK017,Statistika,teaches_skill,0.8,silabus
 ITS,SD234404,Analisis Data Multivariat,SK114,Analitik Data,teaches_skill,1.0,nama
+ITS,SD234405,Data Mining,SK066,ETL / ELT,teaches_skill,0.6,silabus
 ITS,SD234405,Data Mining,SK047,Clustering,teaches_skill,0.6,silabus
-ITS,SD234405,Data Mining,SK013,Pemrograman,teaches_skill,0.6,silabus
-ITS,SD234405,Data Mining,SK017,Statistika,teaches_skill,0.8,silabus
 ITS,SD234405,Data Mining,SK025,Statistika Bayesian,teaches_skill,0.6,silabus
+ITS,SD234405,Data Mining,SK040,Machine Learning,teaches_skill,0.8,silabus
+ITS,SD234405,Data Mining,SK019,Regresi,teaches_skill,0.6,silabus
+ITS,SD234405,Data Mining,SK017,Statistika,teaches_skill,0.8,silabus
 ITS,SD234405,Data Mining,SK077,Data Wrangling / Cleaning,teaches_skill,0.6,silabus
 ITS,SD234405,Data Mining,SK048,Klasifikasi,teaches_skill,0.8,silabus
-ITS,SD234405,Data Mining,SK066,ETL / ELT,teaches_skill,0.6,silabus
-ITS,SD234405,Data Mining,SK040,Machine Learning,teaches_skill,0.8,silabus
-ITS,SD234405,Data Mining,SK046,Data Mining,teaches_skill,1.0,nama
 ITS,SD234405,Data Mining,SK091,Business Intelligence,teaches_skill,0.6,silabus
-ITS,SD234405,Data Mining,SK051,Feature Engineering,teaches_skill,0.8,silabus
 ITS,SD234405,Data Mining,SK114,Analitik Data,teaches_skill,0.8,silabus
-ITS,SD234405,Data Mining,SK019,Regresi,teaches_skill,0.6,silabus
+ITS,SD234405,Data Mining,SK013,Pemrograman,teaches_skill,0.6,silabus
+ITS,SD234405,Data Mining,SK046,Data Mining,teaches_skill,1.0,nama
+ITS,SD234405,Data Mining,SK051,Feature Engineering,teaches_skill,0.8,silabus
 ITS,SD234406,Desain dan Analisis Simulasi,SK017,Statistika,teaches_skill,0.8,silabus
+ITS,SD234406,Desain dan Analisis Simulasi,SK034,Simulasi,teaches_skill,1.0,nama
 ITS,SD234406,Desain dan Analisis Simulasi,SK114,Analitik Data,teaches_skill,0.6,silabus
 ITS,SD234406,Desain dan Analisis Simulasi,SK013,Pemrograman,teaches_skill,0.6,silabus
-ITS,SD234406,Desain dan Analisis Simulasi,SK034,Simulasi,teaches_skill,1.0,nama
 ITS,SD234407,Metode Optimasi,SK017,Statistika,teaches_skill,0.6,silabus
-ITS,SD234407,Metode Optimasi,SK023,Optimasi,teaches_skill,1.0,nama
 ITS,SD234407,Metode Optimasi,SK114,Analitik Data,teaches_skill,0.6,silabus
+ITS,SD234407,Metode Optimasi,SK023,Optimasi,teaches_skill,1.0,nama
 ITS,SD234407,Metode Optimasi,SK013,Pemrograman,teaches_skill,0.8,silabus
-ITS,SD234501,Pengolahan Citra dan Suara,SK043,Computer Vision,teaches_skill,1.0,nama
 ITS,SD234501,Pengolahan Citra dan Suara,SK013,Pemrograman,teaches_skill,0.6,silabus
+ITS,SD234501,Pengolahan Citra dan Suara,SK043,Computer Vision,teaches_skill,1.0,nama
 ITS,SD234502,Unsupervised Machine Learning,SK017,Statistika,teaches_skill,0.8,silabus
+ITS,SD234502,Unsupervised Machine Learning,SK114,Analitik Data,teaches_skill,0.6,silabus
 ITS,SD234502,Unsupervised Machine Learning,SK047,Clustering,teaches_skill,0.8,silabus
 ITS,SD234502,Unsupervised Machine Learning,SK040,Machine Learning,teaches_skill,1.0,nama
-ITS,SD234502,Unsupervised Machine Learning,SK114,Analitik Data,teaches_skill,0.6,silabus
-ITS,SD234503,Metode Optimasi Metaheuristik,SK017,Statistika,teaches_skill,0.6,silabus
-ITS,SD234503,Metode Optimasi Metaheuristik,SK023,Optimasi,teaches_skill,1.0,nama
 ITS,SD234503,Metode Optimasi Metaheuristik,SK014,Struktur Data dan Algoritma,teaches_skill,0.8,silabus
+ITS,SD234503,Metode Optimasi Metaheuristik,SK017,Statistika,teaches_skill,0.6,silabus
 ITS,SD234503,Metode Optimasi Metaheuristik,SK114,Analitik Data,teaches_skill,0.6,silabus
+ITS,SD234503,Metode Optimasi Metaheuristik,SK023,Optimasi,teaches_skill,1.0,nama
 ITS,SD234503,Metode Optimasi Metaheuristik,SK013,Pemrograman,teaches_skill,0.8,silabus
-ITS,SD234504,S upervised Machine Learning,SK041,Deep Learning,teaches_skill,0.6,silabus
-ITS,SD234504,S upervised Machine Learning,SK013,Pemrograman,teaches_skill,0.8,silabus
-ITS,SD234504,S upervised Machine Learning,SK017,Statistika,teaches_skill,0.8,silabus
 ITS,SD234504,S upervised Machine Learning,SK024,Analisis Deret Waktu,teaches_skill,0.6,silabus
-ITS,SD234504,S upervised Machine Learning,SK048,Klasifikasi,teaches_skill,0.8,silabus
 ITS,SD234504,S upervised Machine Learning,SK040,Machine Learning,teaches_skill,1.0,nama
-ITS,SD234504,S upervised Machine Learning,SK046,Data Mining,teaches_skill,0.6,silabus
-ITS,SD234504,S upervised Machine Learning,SK114,Analitik Data,teaches_skill,0.6,silabus
+ITS,SD234504,S upervised Machine Learning,SK041,Deep Learning,teaches_skill,0.6,silabus
 ITS,SD234504,S upervised Machine Learning,SK019,Regresi,teaches_skill,0.6,silabus
-ITS,SD234505,Analisis Big Data,SK017,Statistika,teaches_skill,0.8,silabus
-ITS,SD234505,Analisis Big Data,SK038,Statistika Nonparametrik,teaches_skill,0.8,silabus
-ITS,SD234505,Analisis Big Data,SK040,Machine Learning,teaches_skill,0.6,silabus
+ITS,SD234504,S upervised Machine Learning,SK017,Statistika,teaches_skill,0.8,silabus
+ITS,SD234504,S upervised Machine Learning,SK048,Klasifikasi,teaches_skill,0.8,silabus
+ITS,SD234504,S upervised Machine Learning,SK114,Analitik Data,teaches_skill,0.6,silabus
+ITS,SD234504,S upervised Machine Learning,SK013,Pemrograman,teaches_skill,0.8,silabus
+ITS,SD234504,S upervised Machine Learning,SK046,Data Mining,teaches_skill,0.6,silabus
 ITS,SD234505,Analisis Big Data,SK075,Big Data,teaches_skill,1.0,nama
+ITS,SD234505,Analisis Big Data,SK038,Statistika Nonparametrik,teaches_skill,0.8,silabus
+ITS,SD234505,Analisis Big Data,SK017,Statistika,teaches_skill,0.8,silabus
 ITS,SD234505,Analisis Big Data,SK114,Analitik Data,teaches_skill,0.6,silabus
+ITS,SD234505,Analisis Big Data,SK040,Machine Learning,teaches_skill,0.6,silabus
 ITS,SD234506,Text Mining,SK017,Statistika,teaches_skill,0.6,silabus
-ITS,SD234506,Text Mining,SK047,Clustering,teaches_skill,0.6,silabus
 ITS,SD234506,Text Mining,SK114,Analitik Data,teaches_skill,0.6,silabus
-ITS,SD234506,Text Mining,SK042,NLP,teaches_skill,1.0,nama
+ITS,SD234506,Text Mining,SK047,Clustering,teaches_skill,0.6,silabus
 ITS,SD234506,Text Mining,SK046,Data Mining,teaches_skill,0.6,silabus
+ITS,SD234506,Text Mining,SK042,NLP,teaches_skill,1.0,nama
 ITS,UG234915,Teknopreneur,SK018,Probabilitas,teaches_skill,0.8,silabus
 ITS,SD234601,Proyek Sains Data,SK017,Statistika,teaches_skill,0.6,silabus
-ITS,SD234601,Proyek Sains Data,SK114,Analitik Data,teaches_skill,0.8,silabus
 ITS,SD234601,Proyek Sains Data,SK040,Machine Learning,teaches_skill,0.6,silabus
+ITS,SD234601,Proyek Sains Data,SK114,Analitik Data,teaches_skill,0.8,silabus
+ITS,SD234602,Analitika Bisnis,SK092,Analitika Bisnis,teaches_skill,1.0,nama
 ITS,SD234602,Analitika Bisnis,SK017,Statistika,teaches_skill,0.6,silabus
 ITS,SD234602,Analitika Bisnis,SK090,Dashboard,teaches_skill,0.6,silabus
-ITS,SD234602,Analitika Bisnis,SK092,Analitika Bisnis,teaches_skill,1.0,nama
 ITS,SD234701,Metodologi Penelitian Ilmiah,SK017,Statistika,teaches_skill,0.6,silabus
 ITS,SD234701,Metodologi Penelitian Ilmiah,SK114,Analitik Data,teaches_skill,0.6,silabus
-ITS,SD234702,Kerja Praktik,SK017,Statistika,teaches_skill,0.8,silabus
 ITS,SD234702,Kerja Praktik,SK013,Pemrograman,teaches_skill,0.6,silabus
+ITS,SD234702,Kerja Praktik,SK017,Statistika,teaches_skill,0.8,silabus
 ITS,SD234702,Kerja Praktik,SK114,Analitik Data,teaches_skill,0.8,silabus
-ITS,SD234801,Tugas Akhir,SK017,Statistika,teaches_skill,0.8,silabus
 ITS,SD234801,Tugas Akhir,SK013,Pemrograman,teaches_skill,0.6,silabus
-ITS,SD234801,Tugas Akhir,SK114,Analitik Data,teaches_skill,0.8,silabus
+ITS,SD234801,Tugas Akhir,SK017,Statistika,teaches_skill,0.8,silabus
 ITS,SD234801,Tugas Akhir,SK040,Machine Learning,teaches_skill,0.6,silabus
+ITS,SD234801,Tugas Akhir,SK114,Analitik Data,teaches_skill,0.8,silabus
 ITERA,WT25-00001,Matematika Dasar,SK112,Matematika,teaches_skill,1.0,nama
 ITERA,SD25-11002,Keamanan dan Data Privasi,SK108,Keamanan & Privasi Data,teaches_skill,1.0,nama
 ITERA,SD25-10004,Aljabar Linier Elementer,SK021,Aljabar Linear,teaches_skill,1.0,nama
