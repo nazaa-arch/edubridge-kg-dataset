@@ -35,7 +35,7 @@ Pipeline hanya membaca `raw/final/`; berkas mentah sumber tidak diubah. PDF dan 
 | `nodes_course.csv` | 533 | `course_id`, `univ_id`, `course_code`, `course_name`, `name_en`, `semester`, `sks`, `category`, `description_text`, `description_source` |
 | `nodes_job.csv` | 294 | `job_id`, `job_title`, `role_cluster`, `company`, `location`, `seniority_level`, `source_portal`, `scraped_date`, `seniority_source`, `job_url`, `description_text` |
 | `nodes_skill.csv` | 115 | `skill_id`, `skill_name`, `skill_category`, `skill_kind` |
-| `edges_course_skill.csv` | 674 | `course_id`, `skill_id`, `relation_type` (`teaches_skill`), `confidence_weight`, `match_source` |
+| `edges_course_skill.csv` | 632 | `course_id`, `skill_id`, `relation_type` (`teaches_skill`), `confidence_weight`, `match_source` |
 | `edges_job_skill.csv` | 3.101 | `job_id`, `skill_id`, `relation_type` (`requires_skill`), `is_mandatory`, `mention_count` |
 | `edges_course_prereq.csv` | 36 | `source_course_id`, `target_course_id`, `relation_type` (`prerequisite_of`) |
 
@@ -84,7 +84,7 @@ Kamus 115 skill (alias Indonesia–Inggris) dengan regex pada nama MK, deskripsi
 
 ## Keterbatasan
 
-- Label `teaches_skill` banyak berasal dari nama MK saja (rata-rata ±1,3 skill/MK); 78 MK tidak punya skill terdeteksi.
+- Label `teaches_skill` banyak berasal dari nama MK saja (rata-rata ±1,2 skill/MK); 80 MK tidak punya skill terdeteksi.
 - Telkom Bandung dan Surabaya hampir identik (37 dari 39 nama MK sama). Jaga agar tidak bocor antara data latih dan uji.
 - UNAIR: SKS kosong sejak semester 4 dan tidak ada kategori wajib/pilihan di sumbernya. UNESA: sebagian MK pilihan tanpa semester.
 - 294 lowongan relevan, jauh dari target awal 500–800. Satu waktu pengambilan; tidak cocok untuk klaim tren.

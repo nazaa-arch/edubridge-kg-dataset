@@ -7,10 +7,10 @@
  },
  "edge": {
   "program_studi|memiliki_mk|mata_kuliah": 533,
-  "mata_kuliah|teaches_skill|skill": 674,
+  "mata_kuliah|teaches_skill|skill": 632,
   "job_role|requires_skill|skill": 3101,
   "mata_kuliah|rev_memiliki_mk|program_studi": 533,
-  "skill|rev_teaches_skill|mata_kuliah": 674,
+  "skill|rev_teaches_skill|mata_kuliah": 632,
   "skill|rev_requires_skill|job_role": 3101,
   "skill|co_occurs_with|skill": 2070,
   "mata_kuliah|prerequisite_of|mata_kuliah": 36,
@@ -24,14 +24,14 @@
  },
  "jumlah_tipe_relasi": 9,
  "sparsity": {
-  "MK x Skill": 0.989,
+  "MK x Skill": 0.9897,
   "Job x Skill": 0.9083
  },
  "tanpa_busur": {
-  "mata_kuliah_tanpa_skill": 78,
+  "mata_kuliah_tanpa_skill": 80,
   "job_tanpa_skill": 4,
   "skill_tanpa_course_maupun_job": 1,
-  "skill_hanya_di_job_bukan_course": 37,
+  "skill_hanya_di_job_bukan_course": 38,
   "skill_hanya_di_course_bukan_job": 16
  },
  "derajat_skill_total": {
@@ -86,5 +86,6 @@
   "job_role": false,
   "skill": false
  },
- "model_teks": "paraphrase-multilingual-MiniLM-L12-v2"
+ "model_teks": "paraphrase-multilingual-MiniLM-L12-v2",
+ "skill_feat": "text_cat"
 }
