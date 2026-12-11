@@ -1,0 +1,151 @@
+﻿pair_id,kampus,mata_kuliah,skill,kategori_skill,match_source,confidence_weight,penilai_1,penilai_2,penilai_3,penilai_4,ya,tidak,yakin_ragu,mayoritas
+G001,UNESA,Kecerdasan Artifisial,Kecerdasan Buatan,ML/AI,nama,1.0,Ya,Ya,Ya,Ya,4,0,0,Ya
+G002,Telkom Bandung,Struktur Data,Struktur Data dan Algoritma,Programming,nama,1.0,Ya,Ya,Ya,Ya,4,0,0,Ya
+G003,ITS,Pengantar Sains Data,Visualisasi Data,BI/Viz,silabus,0.6,Ya,Ya,Ya,Ya,4,0,0,Ya
+G004,UNAIR,Matematika Diskrit,Matematika Diskrit,Stats/Math,nama,1.0,Ya,Ya,Ya,Ya,4,0,0,Ya
+G005,Telkom Surabaya,Tata Kelola Data,Tata Kelola Data,Data Eng,nama,1.0,Ya,Ya,Ya,Tidak,3,1,0,Ya
+G006,UT,Platform Sains Data dan Kecerdasan Artifisial,Kecerdasan Buatan,ML/AI,nama,1.0,Ya,Ya,Ya,Tidak yakin,3,0,1,Ya
+G007,ITS,Metode Numerik,Metode Numerik,Stats/Math,nama,1.0,Ya,Ya,Ya,Ya,4,0,0,Ya
+G008,UPN,Big Data,Apache Spark,Data Eng,silabus,0.6,Ya,Ya,Ya,Tidak,3,1,0,Ya
+G009,IPB,Regresi Spasial,Analisis Spasial,Stats/Math,nama,1.0,Ya,Ya,Ya,Ya,4,0,0,Ya
+G010,UNESA,Data Warehouse,Data Warehouse,Data Eng,nama,1.0,Ya,Ya,Ya,Ya,4,0,0,Ya
+G011,ITS,Proyek Sains Data,Analitik Data,BI/Viz,silabus,0.6,Ya,Ya,Ya,Ya,4,0,0,Ya
+G012,UNS,Metode Visualisasi Data,Visualisasi Data,BI/Viz,nama,1.0,Ya,Ya,Ya,Ya,4,0,0,Ya
+G013,UB,Pembelajaran Mesin,Machine Learning,ML/AI,nama,1.0,Ya,Ya,Ya,Ya,4,0,0,Ya
+G014,Telkom Surabaya,Pembelajaran Mesin Pada Graf,Graph / Knowledge Graph,ML/AI,nama,1.0,Ya,Tidak,Ya,Ya,3,1,0,Ya
+G015,UNAIR,Metode Numerik,Metode Numerik,Stats/Math,nama,1.0,Ya,Ya,Ya,Ya,4,0,0,Ya
+G016,Telkom Surabaya,Statistika,Statistika,Stats/Math,nama,1.0,Ya,Ya,Ya,Ya,4,0,0,Ya
+G017,UPN,Basis Data Lanjut,Big Data,Data Eng,silabus,0.6,Tidak,Tidak,Tidak,Tidak,0,4,0,Tidak
+G018,UNESA,Computer Vision,Computer Vision,ML/AI,nama,1.0,Ya,Tidak,Ya,Ya,3,1,0,Ya
+G019,IPB,Algoritme dan Dasar Pemrograman,Pemrograman,Programming,nama,1.0,Ya,Ya,Ya,Ya,4,0,0,Ya
+G020,ITS,Supervised Machine Learning,Pemrograman,Programming,silabus,0.8,Tidak,Tidak,Ya,Ya,2,2,0,Seri
+G021,ITERA,Aljabar Linier Elementer,Aljabar Linear,Stats/Math,nama,1.0,Ya,Ya,Ya,Ya,4,0,0,Ya
+G022,ITS,Data Warehouse,ETL / ELT,Data Eng,silabus,0.6,Ya,Ya,Ya,Ya,4,0,0,Ya
+G023,ITS,Analisis Data Multivariat,Analitik Data,BI/Viz,nama,1.0,Ya,Ya,Ya,Ya,4,0,0,Ya
+G024,ITS,Analisis Big Data,Machine Learning,ML/AI,silabus,0.6,Ya,Ya,Ya,Ya,4,0,0,Ya
+G025,UPN,Machine Learning I,Pemrograman,Programming,silabus,0.8,Tidak,Tidak,Ya,Ya,2,2,0,Seri
+G026,ITS,Metode Optimasi Metaheuristik,Analitik Data,BI/Viz,silabus,0.6,Tidak,Tidak,Ya,Ya,2,2,0,Seri
+G027,ITS,Pemodelan Statistika,Analisis Data Kategorik,Stats/Math,silabus,0.6,Ya,Ya,Ya,Ya,4,0,0,Ya
+G028,ITS,Proyek Sains Data,Statistika,Stats/Math,silabus,0.6,Tidak,Ya,Ya,Ya,3,1,0,Ya
+G029,IPB,Inferensi Statistika,Statistika,Stats/Math,nama,1.0,Ya,Ya,Ya,Ya,4,0,0,Ya
+G030,UPN,Kerangka Pengembangan Perangkat Lunak,Software Engineering,Programming,nama,1.0,Ya,Ya,Ya,Tidak,3,1,0,Ya
+G031,UNAIR,Analisis Data Spasial,Analisis Spasial,Stats/Math,nama,1.0,Ya,Ya,Ya,Ya,4,0,0,Ya
+G032,UIN Salatiga,Sistem Operasi dan Arsitektur Komputer,Linux,MLOps/Cloud,nama,1.0,Tidak yakin,Tidak yakin,Tidak yakin,Tidak,0,1,3,Tidak
+G033,Telkom Surabaya,Visi Komputer,Computer Vision,ML/AI,nama,1.0,Ya,Ya,Ya,Tidak,3,1,0,Ya
+G034,IPB,Optimisasi Statistika,Statistika,Stats/Math,nama,1.0,Ya,Ya,Ya,Ya,4,0,0,Ya
+G035,UNESA,Teori Antrian,Pemodelan Stokastik,Stats/Math,nama,1.0,Ya,Ya,Ya,Ya,4,0,0,Ya
+G036,UPN,Statistika Multivariat,Aljabar Linear,Stats/Math,silabus,0.6,Tidak,Tidak,Ya,Ya,2,2,0,Seri
+G037,ITERA,Bioinformatika,Bioinformatika,ML/AI,nama,1.0,Ya,Ya,Ya,Tidak,3,1,0,Ya
+G038,Telkom Surabaya,Teori Peluang dan Implementasi,Probabilitas,Stats/Math,nama,1.0,Ya,Ya,Ya,Ya,4,0,0,Ya
+G039,ITS,Visualisasi Data Spasio-Temporal,Visualisasi Data,BI/Viz,nama,1.0,Ya,Ya,Ya,Ya,4,0,0,Ya
+G040,UT,Model Linear Terapan,Regresi,Stats/Math,nama,1.0,Ya,Ya,Ya,Tidak,3,1,0,Ya
+G041,UNS,Pemodelan dan Simulasi,Statistika,Stats/Math,silabus,0.6,Ya,Ya,Ya,Ya,4,0,0,Ya
+G042,UNAIR,Data Warehouse,Data Warehouse,Data Eng,nama,1.0,Ya,Ya,Ya,Tidak,3,1,0,Ya
+G043,UNAIR,Kalkulus I,Kalkulus,Stats/Math,nama,1.0,Ya,Ya,Ya,Tidak,3,1,0,Ya
+G044,UIN Salatiga,Dashboard dan Laporan,Dashboard,BI/Viz,nama,1.0,Ya,Ya,Ya,Tidak,3,1,0,Ya
+G045,UPN,Perangkat Lunak Open Source Big Data,Software Engineering,Programming,nama,1.0,Tidak,Tidak,Ya,Ya,2,2,0,Seri
+G046,UNAIR,Analisis Data Kategorik,Analitik Data,BI/Viz,nama,1.0,Ya,Ya,Ya,Tidak,3,1,0,Ya
+G047,ITS,Matematika Diskrit,Graph / Knowledge Graph,ML/AI,silabus,0.8,Tidak,Tidak,Ya,Tidak,1,3,0,Tidak
+G048,ITS,Visualisasi Data Eksploratori,Analitik Data,BI/Viz,silabus,0.6,Ya,Ya,Ya,Ya,4,0,0,Ya
+G049,UNESA,Analisis Data Eksploratif,Eksplorasi Data (EDA),BI/Viz,nama,1.0,Ya,Ya,Ya,Tidak,3,1,0,Ya
+G050,ITS,Data Mining,Analitik Data,BI/Viz,silabus,0.6,Ya,Ya,Ya,Ya,4,0,0,Ya
+G051,UNAIR,Ekonometrika,Ekonometrika,Stats/Math,nama,1.0,Ya,Ya,Ya,Ya,4,0,0,Ya
+G052,ITS,Metode Optimasi Metaheuristik,Pemrograman,Programming,silabus,0.8,Tidak,Tidak yakin,Ya,Tidak,1,2,1,Tidak
+G053,ITERA,Statistika Non-Parametrik,Statistika,Stats/Math,nama,1.0,Ya,Ya,Ya,Ya,4,0,0,Ya
+G054,ITERA,Komputasi Statistik,Statistika,Stats/Math,nama,1.0,Ya,Ya,Ya,Tidak,3,1,0,Ya
+G055,UNS,Metode Visualisasi Data,Statistika,Stats/Math,silabus,0.6,Tidak,Ya,Tidak,Tidak,1,3,0,Tidak
+G056,ITS,Data Warehouse,Data Warehouse,Data Eng,nama,1.0,Ya,Ya,Ya,Tidak,3,1,0,Ya
+G057,Telkom Bandung,Infrastruktur dan Teknologi Big Data,Big Data,Data Eng,nama,1.0,Ya,Ya,Ya,Tidak,3,1,0,Ya
+G058,ITERA,Matematika Dasar,Matematika,Stats/Math,nama,1.0,Ya,Ya,Ya,Ya,4,0,0,Ya
+G059,Telkom Bandung,Analisis Media Sosial,Analitik Data,BI/Viz,nama,1.0,Ya,Ya,Ya,Ya,4,0,0,Ya
+G060,UB,Matematika Diskrit,Matematika Diskrit,Stats/Math,nama,1.0,Ya,Ya,Ya,Ya,4,0,0,Ya
+G061,ITS,Metode Optimasi Metaheuristik,Statistika,Stats/Math,silabus,0.6,Tidak,Tidak yakin,Ya,Ya,2,1,1,Ya
+G062,UNS,Desain Aplikasi Big Data,Big Data,Data Eng,nama,1.0,Ya,Ya,Ya,Tidak,3,1,0,Ya
+G063,UT,Metode Statistik I,Statistika,Stats/Math,nama,1.0,Ya,Ya,Ya,Ya,4,0,0,Ya
+G064,IPB,Regresi Spasial,Regresi,Stats/Math,nama,1.0,Ya,Ya,Ya,Ya,4,0,0,Ya
+G065,ITERA,Analisis Deret Waktu,Analisis Deret Waktu,Stats/Math,nama,1.0,Ya,Ya,Ya,Ya,4,0,0,Ya
+G066,UNS,Struktur Data dan Algoritma,Pemrograman,Programming,nama,1.0,Ya,Ya,Ya,Ya,4,0,0,Ya
+G067,UT,Inferensi Bayesian,Statistika,Stats/Math,nama,1.0,Ya,Tidak yakin,Ya,Ya,3,0,1,Ya
+G068,ITS,Teori Statistika I,Pemodelan Stokastik,Stats/Math,silabus,0.8,Tidak,Ya,Ya,Ya,3,1,0,Ya
+G069,ITERA,Teori Peluang,Probabilitas,Stats/Math,nama,1.0,Ya,Ya,Ya,Ya,4,0,0,Ya
+G070,UB,Medical Image Analysis,Computer Vision,ML/AI,nama,1.0,Ya,Ya,Ya,Ya,4,0,0,Ya
+G071,UNS,Pemodelan dan Simulasi,Analisis Multivariat,Stats/Math,silabus,0.6,Tidak,Tidak,Ya,Ya,2,2,0,Seri
+G072,UNESA,Etika Kecerdasan Artifisial,Kecerdasan Buatan,ML/AI,nama,1.0,Tidak,Ya,Ya,Ya,3,1,0,Ya
+G073,UPN,Matematika Diskrit,Aljabar Linear,Stats/Math,silabus,0.6,Tidak,Tidak,Ya,Ya,2,2,0,Seri
+G074,UPN,Pengantar Sains Data,Big Data,Data Eng,silabus,0.6,Ya,Tidak,Ya,Tidak,2,2,0,Seri
+G075,Telkom Bandung,Pengenalan Pemrograman,Pemrograman,Programming,nama,1.0,Ya,Ya,Ya,Ya,4,0,0,Ya
+G076,UNAIR,Manajemen Jaringan,Jaringan Komputer,MLOps/Cloud,nama,1.0,Ya,Ya,Ya,Ya,4,0,0,Ya
+G077,ITS,Dasar Pemrograman,C/C++,Programming,silabus,0.8,Ya,Tidak yakin,Ya,Ya,3,0,1,Ya
+G078,Telkom Surabaya,Pengenalan Pemrograman,Pemrograman,Programming,nama,1.0,Ya,Ya,Ya,Ya,4,0,0,Ya
+G079,Telkom Bandung,Pembelajaran Mesin Otomatis,Machine Learning,ML/AI,nama,1.0,Ya,Ya,Ya,Ya,4,0,0,Ya
+G080,IPB,Statistika Pengendalian Mutu,Pengendalian Mutu Statistik,Stats/Math,nama,1.0,Ya,Ya,Ya,Tidak,3,1,0,Ya
+G081,UNS,Kecerdasan Buatan,Logika Fuzzy,Stats/Math,silabus,0.6,Ya,Ya,Ya,Tidak,3,1,0,Ya
+G082,IPB,Statistika Pengendalian Mutu,Statistika,Stats/Math,nama,1.0,Ya,Ya,Ya,Ya,4,0,0,Ya
+G083,ITS,Matematika Diskrit,Matematika Diskrit,Stats/Math,nama,1.0,Ya,Ya,Ya,Ya,4,0,0,Ya
+G084,UPN,Matematika Sains Data I,Matematika,Stats/Math,nama,1.0,Ya,Ya,Ya,Ya,4,0,0,Ya
+G085,Telkom Bandung,Algoritma Pemrograman,Pemrograman,Programming,nama,1.0,Ya,Ya,Ya,Ya,4,0,0,Ya
+G086,ITERA,Pergudangan Data,Data Warehouse,Data Eng,nama,1.0,Ya,Ya,Ya,Ya,4,0,0,Ya
+G087,ITS,Analitika Bisnis,Statistika,Stats/Math,silabus,0.6,Tidak,Tidak,Ya,Ya,2,2,0,Seri
+G088,UPN,Machine Learning dalam Bioinformatika,Bioinformatika,ML/AI,nama,1.0,Ya,Ya,Ya,Ya,4,0,0,Ya
+G089,Telkom Bandung,Analitik Big Data untuk IoT,Internet of Things,MLOps/Cloud,nama,1.0,Ya,Ya,Ya,Ya,4,0,0,Ya
+G090,ITS,Teknik Sampling dan Data Wrangling,Data Wrangling / Cleaning,Data Eng,nama,1.0,Ya,Ya,Ya,Ya,4,0,0,Ya
+G091,Telkom Surabaya,Sistem Manajemen Basis Data,Basis Data,Data Eng,nama,1.0,Ya,Ya,Ya,Ya,4,0,0,Ya
+G092,ITS,Data Warehouse,Data Mining,ML/AI,silabus,0.6,Ya,Ya,Ya,Ya,4,0,0,Ya
+G093,UIN Salatiga,Statistika Deskriptif dan Probabilitas,Probabilitas,Stats/Math,nama,1.0,Ya,Ya,Ya,Ya,4,0,0,Ya
+G094,UNS,Statistika Sains Data,SAS/SPSS,Programming,silabus,0.6,Ya,Tidak,Tidak,Ya,2,2,0,Seri
+G095,UNS,Pemodelan dan Simulasi,Regresi,Stats/Math,silabus,0.6,Tidak,Tidak,Ya,Ya,2,2,0,Seri
+G096,UNESA,Komputasi Numerik,Metode Numerik,Stats/Math,nama,1.0,Ya,Ya,Ya,Ya,4,0,0,Ya
+G097,UPN,Konsep Basis Data,Basis Data,Data Eng,nama,1.0,Ya,Ya,Ya,Ya,4,0,0,Ya
+G098,Telkom Bandung,Penambangan Teks,NLP,ML/AI,nama,1.0,Ya,Ya,Ya,Ya,4,0,0,Ya
+G099,UPN,Big Data,Hadoop,Data Eng,silabus,0.8,Ya,Ya,Ya,Ya,4,0,0,Ya
+G100,ITS,Data Warehouse,Basis Data,Data Eng,silabus,0.8,Tidak,Ya,Ya,Ya,3,1,0,Ya
+G101,IPB,Metode Peramalan Deret Waktu,Analisis Deret Waktu,Stats/Math,nama,1.0,Ya,Ya,Ya,Ya,4,0,0,Ya
+G102,UNESA,Rekayasa Perangkat Lunak berpusat Data,Software Engineering,Programming,nama,1.0,Ya,Tidak,Ya,Ya,3,1,0,Ya
+G103,UIN Salatiga,Deep Learning dan Neural Networks,Deep Learning,ML/AI,nama,1.0,Ya,Ya,Ya,Ya,4,0,0,Ya
+G104,UNESA,Arsitektur Komputer dan Sistem Operasi,Linux,MLOps/Cloud,nama,1.0,Tidak yakin,Ya,Tidak yakin,Ya,2,0,2,Ya
+G105,ITS,Desain dan Analisis Simulasi,Statistika,Stats/Math,silabus,0.6,Tidak,Ya,Ya,Ya,3,1,0,Ya
+G106,UIN Salatiga,Visualisasi Data,Visualisasi Data,BI/Viz,nama,1.0,Ya,Ya,Ya,Ya,4,0,0,Ya
+G107,ITS,Pemrograman Open Source,Visualisasi Data,BI/Viz,silabus,0.6,Ya,Tidak,Tidak,Ya,2,2,0,Seri
+G108,ITS,Metode Numerik,Kalkulus,Stats/Math,silabus,0.6,Tidak,Tidak,Ya,Ya,2,2,0,Seri
+G109,UNESA,Kalkulus Lanjut,Kalkulus,Stats/Math,nama,1.0,Ya,Ya,Ya,Ya,4,0,0,Ya
+G110,ITERA,Kecerdasan Audio dan Visual,Computer Vision,ML/AI,nama,1.0,Ya,Tidak yakin,Ya,Ya,3,0,1,Ya
+G111,UT,Sistem Pendukung Keputusan,Sistem Pendukung Keputusan,ML/AI,nama,1.0,Ya,Ya,Ya,Tidak,3,1,0,Ya
+G112,UPN,Algoritma dan Pemrograman Lanjut,Python,Programming,silabus,0.8,Ya,Ya,Ya,Ya,4,0,0,Ya
+G113,UPN,Data Mining II,Data Mining,ML/AI,nama,1.0,Ya,Ya,Ya,Ya,4,0,0,Ya
+G114,UPN,Algoritma dan Pemrograman Dasar,Python,Programming,silabus,0.8,Ya,Ya,Ya,Ya,4,0,0,Ya
+G115,UPN,People Analytics,Analitik Data,BI/Viz,nama,1.0,Ya,Ya,Ya,Ya,4,0,0,Ya
+G116,ITS,Text Mining,Data Mining,ML/AI,silabus,0.6,Ya,Ya,Ya,Tidak,3,1,0,Ya
+G117,Telkom Bandung,Data Warehouse,Data Warehouse,Data Eng,nama,1.0,Ya,Ya,Ya,Ya,4,0,0,Ya
+G118,ITS,Komputasi Sains Data,Statistika,Stats/Math,silabus,0.6,Tidak,Tidak yakin,Ya,Tidak,1,2,1,Tidak
+G119,ITS,Metode Optimasi,Optimasi,Stats/Math,nama,1.0,Ya,Ya,Ya,Tidak,3,1,0,Ya
+G120,ITS,Pemodelan Stokastik,Pemodelan Stokastik,Stats/Math,nama,1.0,Ya,Ya,Ya,Ya,4,0,0,Ya
+G121,Telkom Surabaya,Kalkulus,Kalkulus,Stats/Math,nama,1.0,Ya,Ya,Ya,Ya,4,0,0,Ya
+G122,UT,Inferensi Bayesian,Statistika Bayesian,Stats/Math,nama,1.0,Ya,Ya,Ya,Ya,4,0,0,Ya
+G123,UNESA,Pemrograman Dasar,Pemrograman,Programming,nama,1.0,Ya,Ya,Ya,Ya,4,0,0,Ya
+G124,UNS,Desain dan Analisis Algoritma,Pemrograman,Programming,nama,1.0,Tidak,Tidak,Ya,Ya,2,2,0,Seri
+G125,IPB,Kalkulus IIA,Kalkulus,Stats/Math,nama,1.0,Ya,Ya,Ya,Ya,4,0,0,Ya
+G126,Telkom Surabaya,Teknologi Cloud Computing untuk Big Data and Data Analytics,Big Data,Data Eng,nama,1.0,Ya,Tidak,Ya,Tidak,2,2,0,Seri
+G127,ITS,Komputasi Sains Data,Big Data,Data Eng,silabus,0.6,Tidak,Tidak,Ya,Tidak,1,3,0,Tidak
+G128,UNS,Metode Visualisasi Data,Analisis Spasial,Stats/Math,silabus,0.6,Tidak,Tidak,Tidak,Ya,1,3,0,Tidak
+G129,ITS,Unsupervised Machine Learning,Machine Learning,ML/AI,nama,1.0,Ya,Ya,Ya,Ya,4,0,0,Ya
+G130,ITS,Pengantar Struktur Data dan Algoritma,Pemrograman,Programming,nama,1.0,Ya,Tidak,Ya,Ya,3,1,0,Ya
+G131,ITS,Teori Statistika II,Pengujian Hipotesis,Stats/Math,silabus,0.6,Ya,Ya,Ya,Ya,4,0,0,Ya
+G132,ITS,Metode Optimasi Metaheuristik,Struktur Data dan Algoritma,Programming,silabus,0.8,Tidak,Tidak,Ya,Ya,2,2,0,Seri
+G133,UPN,Statistika Multivariat,Analisis Multivariat,Stats/Math,nama,1.0,Ya,Ya,Ya,Ya,4,0,0,Ya
+G134,ITS,Teori Statistika I,Probabilitas,Stats/Math,silabus,0.8,Ya,Ya,Ya,Ya,4,0,0,Ya
+G135,ITS,Komputasi Bayesian,Statistika Bayesian,Stats/Math,nama,1.0,Ya,Ya,Ya,Ya,4,0,0,Ya
+G136,ITS,Data Privacy and Security,Keamanan & Privasi Data,MLOps/Cloud,nama,1.0,Ya,Ya,Ya,Ya,4,0,0,Ya
+G137,UNS,Matematika Diskrit dan Teori Graph,Graph / Knowledge Graph,ML/AI,silabus,0.8,Tidak,Tidak,Ya,Ya,2,2,0,Seri
+G138,UPN,Komputasi Statistika,Python,Programming,silabus,0.6,Ya,Ya,Ya,Ya,4,0,0,Ya
+G139,ITS,Teori Statistika II,Statistika,Stats/Math,nama,1.0,Ya,Ya,Ya,Ya,4,0,0,Ya
+G140,UPN,Machine Learning I,Statistika,Stats/Math,silabus,0.6,Tidak,Tidak,Tidak,Ya,1,3,0,Tidak
+G141,UNESA,Analisis Bayesian,Statistika Bayesian,Stats/Math,nama,1.0,Ya,Ya,Ya,Ya,4,0,0,Ya
+G142,UT,Pengantar Kecerdasan Artifisial,Kecerdasan Buatan,ML/AI,nama,1.0,Ya,Ya,Ya,Ya,4,0,0,Ya
+G143,ITS,Komputasi Sains Data,Machine Learning,ML/AI,silabus,0.6,Tidak,Tidak,Ya,Ya,2,2,0,Seri
+G144,ITS,Pengantar Struktur Data dan Algoritma,Python,Programming,silabus,0.6,Tidak yakin,Tidak yakin,Ya,Ya,2,0,2,Ya
+G145,IPB,Statistika dan Analisis Data,Analitik Data,BI/Viz,nama,1.0,Ya,Ya,Ya,Ya,4,0,0,Ya
+G146,ITS,Analisis Data Multivariat,Analisis Multivariat,Stats/Math,nama,1.0,Ya,Ya,Ya,Ya,4,0,0,Ya
+G147,ITS,Pemrograman Open Source,Python,Programming,silabus,0.8,Ya,Ya,Ya,Ya,4,0,0,Ya
+G148,UNESA,Statistika Inferensial,Statistika,Stats/Math,nama,1.0,Ya,Ya,Ya,Ya,4,0,0,Ya
+G149,UIN Salatiga,Teknik Simulasi,Simulasi,Stats/Math,nama,1.0,Ya,Ya,Ya,Ya,4,0,0,Ya
+G150,UNS,Keamanan Data dan Aplikasinya,Cloud Computing,MLOps/Cloud,silabus,0.6,Tidak,Tidak,Ya,Ya,2,2,0,Seri
